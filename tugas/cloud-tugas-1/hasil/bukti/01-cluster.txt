@@ -1,0 +1,14 @@
+Sun Oct 11 22:39:33 UTC 2026
+kind v0.33.0 go1.26.7 linux/amd64
+Client Version: v1.37.1
+Kustomize Version: v5.8.1
+Server Version: v1.37.0
+NAME                    STATUS   ROLES           AGE   VERSION   INTERNAL-IP   EXTERNAL-IP   OS-IMAGE                       KERNEL-VERSION                              CONTAINER-RUNTIME
+mylab99-control-plane   Ready    control-plane   58s   v1.37.0   172.18.0.5    <none>        Debian GNU/Linux 13 (trixie)   6.18.40.1-microsoft-standard-WSL2 (amd64)   containerd://2.3.4
+mylab99-worker          Ready    <none>          47s   v1.37.0   172.18.0.2    <none>        Debian GNU/Linux 13 (trixie)   6.18.40.1-microsoft-standard-WSL2 (amd64)   containerd://2.3.4
+mylab99-worker2         Ready    <none>          47s   v1.37.0   172.18.0.4    <none>        Debian GNU/Linux 13 (trixie)   6.18.40.1-microsoft-standard-WSL2 (amd64)   containerd://2.3.4
+mylab99-worker3         Ready    <none>          47s   v1.37.0   172.18.0.3    <none>        Debian GNU/Linux 13 (trixie)   6.18.40.1-microsoft-standard-WSL2 (amd64)   containerd://2.3.4
+NAME                                        READY   STATUS      RESTARTS      AGE   IP           NODE                    NOMINATED NODE   READINESS GATES
+ingress-nginx-admission-create-468lx        0/1     Completed   0             34s   10.244.2.2   mylab99-worker          <none>           <none>
+ingress-nginx-admission-patch-d6lck         0/1     Completed   2 (29s ago)   34s   10.244.1.2   mylab99-worker3         <none>           <none>
+ingress-nginx-controller-5c7dbcf78c-8qzjd   1/1     Running     0             34s   10.244.0.5   mylab99-control-plane   <none>           <none>

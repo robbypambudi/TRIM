@@ -1,0 +1,25 @@
+Sun Oct 11 22:41:35 UTC 2026
+NAME                            READY   UP-TO-DATE   AVAILABLE   AGE   CONTAINERS      IMAGES                                SELECTOR
+deployment.apps/cpu-bound       2/2     2            2           11s   cpu-bound       cloud-dynamics/cpu-bound:latest       app=cpu-bound
+deployment.apps/stateless-api   2/2     2            2           5s    stateless-api   cloud-dynamics/stateless-api:latest   app=stateless-api
+
+NAME                                 READY   STATUS    RESTARTS   AGE   IP           NODE              NOMINATED NODE   READINESS GATES
+pod/cpu-bound-7745799ccf-rtg7q       1/1     Running   0          11s   10.244.2.5   mylab99-worker    <none>           <none>
+pod/cpu-bound-7745799ccf-s4vbp       1/1     Running   0          11s   10.244.3.4   mylab99-worker2   <none>           <none>
+pod/stateless-api-5ffd76bdc7-wbg97   1/1     Running   0          5s    10.244.2.6   mylab99-worker    <none>           <none>
+pod/stateless-api-5ffd76bdc7-zv6jd   1/1     Running   0          5s    10.244.3.5   mylab99-worker2   <none>           <none>
+
+NAME                    TYPE        CLUSTER-IP    EXTERNAL-IP   PORT(S)    AGE   SELECTOR
+service/cpu-bound       ClusterIP   10.96.65.16   <none>        8080/TCP   11s   app=cpu-bound
+service/stateless-api   ClusterIP   10.96.73.17   <none>        8080/TCP   5s    app=stateless-api
+
+NAME                                      CLASS   HOSTS                              ADDRESS   PORTS   AGE
+ingress.networking.k8s.io/cpu-bound       nginx   cpu-bound.127.0.0.1.sslip.io                 80      11s
+ingress.networking.k8s.io/stateless-api   nginx   stateless-api.127.0.0.1.sslip.io             80      5s
+--- smoke test
+GET http://cpu-bound.127.0.0.1.sslip.io:8080/
+{"application":"cpu-bound","elapsed_ms":6.284727999968709,"work":15000}
+
+GET http://stateless-api.127.0.0.1.sslip.io:8080/
+{"application":"stateless-api","status":"ok","ts":1791758495.8505728,"versi":"0.0.2"}
+

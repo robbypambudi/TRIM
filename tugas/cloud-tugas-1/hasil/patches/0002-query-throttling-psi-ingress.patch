@@ -1,0 +1,18 @@
+diff --git a/kubernetes/research/cloud-dynamics-metrics/queries/metrics.env b/kubernetes/research/cloud-dynamics-metrics/queries/metrics.env
+index d72a89a..a37a8cd 100644
+--- a/kubernetes/research/cloud-dynamics-metrics/queries/metrics.env
++++ b/kubernetes/research/cloud-dynamics-metrics/queries/metrics.env
+@@ -13,3 +13,13 @@ READY_PODS=sum(kube_pod_status_ready{namespace="__NAMESPACE__",pod=~"__APP__.*",
+ LINKERD_REQUEST_RATE=sum(rate(request_total{namespace="__NAMESPACE__",direction="inbound",dst=~"__APP__.*"}[1m]))
+ LINKERD_SUCCESS_RATE=sum(rate(response_total{namespace="__NAMESPACE__",direction="inbound",dst=~"__APP__.*",classification="success"}[1m])) / sum(rate(response_total{namespace="__NAMESPACE__",direction="inbound",dst=~"__APP__.*"}[1m]))
+ LINKERD_LATENCY_P95=histogram_quantile(0.95,sum by (le) (rate(response_latency_ms_bucket{namespace="__NAMESPACE__",direction="inbound",dst=~"__APP__.*"}[1m])))
++
++# --- Tambahan lokal (tugas): cAdvisor versi ini tidak mengekspor container_cpu_cfs_throttled_seconds_total.
++# cAdvisor (kubelet housekeeping) memperbarui sampel tiap ~10-17s walau scrape 5s -> jendela 45s untuk metrik container,
++# 20s untuk metrik ingress-nginx (sampel 5s).
++CPU_USAGE_45S=sum by (pod) (rate(container_cpu_usage_seconds_total{namespace="__NAMESPACE__",pod=~"__APP__.*",container!="",container!="POD"}[45s]))
++CPU_THROTTLED_RATIO=sum by (pod) (rate(container_cpu_cfs_throttled_periods_total{namespace="__NAMESPACE__",pod=~"__APP__.*",container!="",container!="POD"}[45s])) / sum by (pod) (rate(container_cpu_cfs_periods_total{namespace="__NAMESPACE__",pod=~"__APP__.*",container!="",container!="POD"}[45s]))
++CPU_PRESSURE_WAITING=sum by (pod) (rate(container_pressure_cpu_waiting_seconds_total{namespace="__NAMESPACE__",pod=~"__APP__.*",container!="",container!="POD"}[45s]))
++INGRESS_RPS=sum(rate(nginx_ingress_controller_requests{exported_namespace="__NAMESPACE__",ingress=~"__APP__"}[20s]))
++INGRESS_5XX_RPS=sum(rate(nginx_ingress_controller_requests{exported_namespace="__NAMESPACE__",ingress=~"__APP__",status=~"5.."}[20s]))
++INGRESS_LATENCY_P95=histogram_quantile(0.95, sum by (le) (rate(nginx_ingress_controller_request_duration_seconds_bucket{exported_namespace="__NAMESPACE__",ingress=~"__APP__"}[20s])))

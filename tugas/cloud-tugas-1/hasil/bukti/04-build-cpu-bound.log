@@ -1,0 +1,103 @@
+Building cloud-dynamics/cpu-bound:latest
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 201B done
+#1 DONE 0.1s
+
+#2 [internal] load metadata for docker.io/library/python:3.12-alpine
+#2 DONE 2.7s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.1s
+
+#4 [internal] load build context
+#4 transferring context: 705B done
+#4 DONE 0.2s
+
+#5 [1/5] FROM docker.io/library/python:3.12-alpine@sha256:1b668429b3511ab407d8e00648891631b0b1a4d7e15e3ca70f38ab5b91ad4ab4
+#5 resolve docker.io/library/python:3.12-alpine@sha256:1b668429b3511ab407d8e00648891631b0b1a4d7e15e3ca70f38ab5b91ad4ab4 0.1s done
+#5 DONE 0.4s
+
+#5 [1/5] FROM docker.io/library/python:3.12-alpine@sha256:1b668429b3511ab407d8e00648891631b0b1a4d7e15e3ca70f38ab5b91ad4ab4
+#5 sha256:e203d50c86bd38d307585d33fd69e7e7fd91e7535b65af46aa1d663cfb80c0fa 0B / 248B 0.2s
+#5 sha256:e203d50c86bd38d307585d33fd69e7e7fd91e7535b65af46aa1d663cfb80c0fa 248B / 248B 0.3s done
+#5 sha256:283ac05c32e67060aa59f8a841b02df4cc0bd7fbf8d880f67d9b622e1cbd1935 0B / 16.36MB 0.2s
+#5 sha256:bce3d672089f7ccc5125c3f8f95542fa3971138f323fb7f77e338a14396c85aa 0B / 416.28kB 0.2s
+#5 sha256:e2de96513ba9eb53b431787ec8a65cdde380ac4772a3e4c4b714dcfde2a102b5 0B / 3.85MB 0.2s
+#5 sha256:283ac05c32e67060aa59f8a841b02df4cc0bd7fbf8d880f67d9b622e1cbd1935 2.10MB / 16.36MB 0.8s
+#5 sha256:283ac05c32e67060aa59f8a841b02df4cc0bd7fbf8d880f67d9b622e1cbd1935 4.19MB / 16.36MB 0.9s
+#5 sha256:bce3d672089f7ccc5125c3f8f95542fa3971138f323fb7f77e338a14396c85aa 416.28kB / 416.28kB 1.0s done
+#5 sha256:283ac05c32e67060aa59f8a841b02df4cc0bd7fbf8d880f67d9b622e1cbd1935 10.49MB / 16.36MB 1.2s
+#5 sha256:e2de96513ba9eb53b431787ec8a65cdde380ac4772a3e4c4b714dcfde2a102b5 1.05MB / 3.85MB 1.1s
+#5 sha256:283ac05c32e67060aa59f8a841b02df4cc0bd7fbf8d880f67d9b622e1cbd1935 12.58MB / 16.36MB 1.4s
+#5 sha256:e2de96513ba9eb53b431787ec8a65cdde380ac4772a3e4c4b714dcfde2a102b5 3.85MB / 3.85MB 1.2s done
+#5 extracting sha256:e2de96513ba9eb53b431787ec8a65cdde380ac4772a3e4c4b714dcfde2a102b5
+#5 extracting sha256:e2de96513ba9eb53b431787ec8a65cdde380ac4772a3e4c4b714dcfde2a102b5 0.1s done
+#5 extracting sha256:bce3d672089f7ccc5125c3f8f95542fa3971138f323fb7f77e338a14396c85aa 0.1s done
+#5 sha256:283ac05c32e67060aa59f8a841b02df4cc0bd7fbf8d880f67d9b622e1cbd1935 16.36MB / 16.36MB 1.6s done
+#5 extracting sha256:283ac05c32e67060aa59f8a841b02df4cc0bd7fbf8d880f67d9b622e1cbd1935
+#5 extracting sha256:283ac05c32e67060aa59f8a841b02df4cc0bd7fbf8d880f67d9b622e1cbd1935 0.3s done
+#5 DONE 2.3s
+
+#5 [1/5] FROM docker.io/library/python:3.12-alpine@sha256:1b668429b3511ab407d8e00648891631b0b1a4d7e15e3ca70f38ab5b91ad4ab4
+#5 extracting sha256:e203d50c86bd38d307585d33fd69e7e7fd91e7535b65af46aa1d663cfb80c0fa 0.0s done
+#5 DONE 2.3s
+
+#6 [2/5] WORKDIR /app
+#6 DONE 0.5s
+
+#7 [3/5] COPY requirements.txt .
+#7 DONE 0.1s
+
+#8 [4/5] RUN pip install --no-cache-dir -r requirements.txt
+#8 1.727 Collecting flask==3.1.2 (from -r requirements.txt (line 1))
+#8 1.877   Downloading flask-3.1.2-py3-none-any.whl.metadata (3.2 kB)
+#8 1.909 Collecting blinker>=1.9.0 (from flask==3.1.2->-r requirements.txt (line 1))
+#8 1.937   Downloading blinker-1.9.0-py3-none-any.whl.metadata (1.6 kB)
+#8 1.976 Collecting click>=8.1.3 (from flask==3.1.2->-r requirements.txt (line 1))
+#8 2.005   Downloading click-8.5.0-py3-none-any.whl.metadata (2.6 kB)
+#8 2.037 Collecting itsdangerous>=2.2.0 (from flask==3.1.2->-r requirements.txt (line 1))
+#8 2.065   Downloading itsdangerous-2.2.0-py3-none-any.whl.metadata (1.9 kB)
+#8 2.101 Collecting jinja2>=3.1.2 (from flask==3.1.2->-r requirements.txt (line 1))
+#8 2.129   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+#8 2.234 Collecting markupsafe>=2.1.1 (from flask==3.1.2->-r requirements.txt (line 1))
+#8 2.264   Downloading markupsafe-3.0.4-cp312-cp312-musllinux_1_2_x86_64.whl.metadata (2.7 kB)
+#8 2.306 Collecting werkzeug>=3.1.0 (from flask==3.1.2->-r requirements.txt (line 1))
+#8 2.335   Downloading werkzeug-3.1.9-py3-none-any.whl.metadata (4.1 kB)
+#8 2.370 Downloading flask-3.1.2-py3-none-any.whl (103 kB)
+#8 2.439 Downloading blinker-1.9.0-py3-none-any.whl (8.5 kB)
+#8 2.469 Downloading click-8.5.0-py3-none-any.whl (125 kB)
+#8 2.508 Downloading itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+#8 2.537 Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+#8 2.575 Downloading markupsafe-3.0.4-cp312-cp312-musllinux_1_2_x86_64.whl (23 kB)
+#8 2.605 Downloading werkzeug-3.1.9-py3-none-any.whl (228 kB)
+#8 2.642 Installing collected packages: markupsafe, itsdangerous, click, blinker, werkzeug, jinja2, flask
+#8 3.080 Successfully installed blinker-1.9.0 click-8.5.0 flask-3.1.2 itsdangerous-2.2.0 jinja2-3.1.6 markupsafe-3.0.4 werkzeug-3.1.9
+#8 3.081 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#8 3.203 
+#8 3.203 [notice] A new release of pip is available: 25.0.1 -> 26.2.1
+#8 3.203 [notice] To update, run: pip install --upgrade pip
+#8 DONE 3.3s
+
+#9 [5/5] COPY app.py .
+#9 DONE 0.1s
+
+#10 exporting to image
+#10 exporting layers
+#10 exporting layers 0.8s done
+#10 exporting manifest sha256:b271005cbb3f824540edc3da6a6548a8ab66f34cdb67869077a3959893b71c7a 0.0s done
+#10 exporting config sha256:e3f0a4b580c57f0d8824bcdc79437271d33800149b716de129993aeadbfdbf82 0.1s done
+#10 exporting attestation manifest sha256:6352818aad7032e72b6b69c3cb77fdf10207c6aa30b7383908ffc47dd883144f 0.1s done
+#10 exporting manifest list sha256:0095c0aafe98deff61a1d265932804b706c95c72d02284f70814cccb027dc240
+#10 exporting manifest list sha256:0095c0aafe98deff61a1d265932804b706c95c72d02284f70814cccb027dc240 0.0s done
+#10 naming to docker.io/cloud-dynamics/cpu-bound:latest done
+#10 unpacking to docker.io/cloud-dynamics/cpu-bound:latest
+#10 unpacking to docker.io/cloud-dynamics/cpu-bound:latest 0.8s done
+#10 DONE 1.9s
+Loading image into kind cluster: mylab99
+Image: "cloud-dynamics/cpu-bound:latest" with ID "sha256:0095c0aafe98deff61a1d265932804b706c95c72d02284f70814cccb027dc240" not yet present on node "mylab99-control-plane", loading...
+Image: "cloud-dynamics/cpu-bound:latest" with ID "sha256:0095c0aafe98deff61a1d265932804b706c95c72d02284f70814cccb027dc240" not yet present on node "mylab99-worker3", loading...
+Image: "cloud-dynamics/cpu-bound:latest" with ID "sha256:0095c0aafe98deff61a1d265932804b706c95c72d02284f70814cccb027dc240" not yet present on node "mylab99-worker", loading...
+Image: "cloud-dynamics/cpu-bound:latest" with ID "sha256:0095c0aafe98deff61a1d265932804b706c95c72d02284f70814cccb027dc240" not yet present on node "mylab99-worker2", loading...

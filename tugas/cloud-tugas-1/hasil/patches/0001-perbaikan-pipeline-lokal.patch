@@ -1,0 +1,72 @@
+diff --git a/kubernetes/research/cloud-dynamics-experiments/scripts/check-environment.sh b/kubernetes/research/cloud-dynamics-experiments/scripts/check-environment.sh
+index 60a0260..af2b1fa 100755
+--- a/kubernetes/research/cloud-dynamics-experiments/scripts/check-environment.sh
++++ b/kubernetes/research/cloud-dynamics-experiments/scripts/check-environment.sh
+@@ -2,7 +2,11 @@
+ set -eu
+ 
+ ROOT_DIR=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
++CALLER_HOST_IP=${HOST_IP-}
++CALLER_TARGET_URL=${TARGET_URL-}
+ . "$ROOT_DIR/config/experiment.env"
++[ -n "$CALLER_HOST_IP" ] && HOST_IP=$CALLER_HOST_IP
++[ -n "$CALLER_TARGET_URL" ] && TARGET_URL=$CALLER_TARGET_URL
+ 
+ HOST_IP=${HOST_IP:-127.0.0.1}
+ TARGET_HOST=${TARGET_HOST:-app.${HOST_IP}.sslip.io}
+diff --git a/kubernetes/research/cloud-dynamics-experiments/scripts/run-experiment.sh b/kubernetes/research/cloud-dynamics-experiments/scripts/run-experiment.sh
+index 51578eb..2a3d1e9 100755
+--- a/kubernetes/research/cloud-dynamics-experiments/scripts/run-experiment.sh
++++ b/kubernetes/research/cloud-dynamics-experiments/scripts/run-experiment.sh
+@@ -23,6 +23,8 @@ CALLER_HOST_IP=${HOST_IP-}
+ CALLER_TARGET_URL=${TARGET_URL-}
+ CALLER_TARGET_HOST=${TARGET_HOST-}
+ CALLER_REPLICATE=${REPLICATE-}
++CALLER_APPLICATION_NAME=${APPLICATION_NAME-}
++CALLER_APPLICATION_ARCHITECTURE=${APPLICATION_ARCHITECTURE-}
+ 
+ . "$CONFIG"
+ . "$SCENARIO"
+@@ -31,6 +33,8 @@ CALLER_REPLICATE=${REPLICATE-}
+ [ -n "$CALLER_TARGET_URL" ] && TARGET_URL=$CALLER_TARGET_URL
+ [ -n "$CALLER_TARGET_HOST" ] && TARGET_HOST=$CALLER_TARGET_HOST
+ [ -n "$CALLER_REPLICATE" ] && REPLICATE=$CALLER_REPLICATE
++[ -n "$CALLER_APPLICATION_NAME" ] && APPLICATION_NAME=$CALLER_APPLICATION_NAME
++[ -n "$CALLER_APPLICATION_ARCHITECTURE" ] && APPLICATION_ARCHITECTURE=$CALLER_APPLICATION_ARCHITECTURE
+ 
+ HOST_IP=${HOST_IP:-127.0.0.1}
+ TARGET_HOST=${TARGET_HOST:-app.${HOST_IP}.sslip.io}
+@@ -59,7 +63,7 @@ echo "Profile       : $PROFILE"
+ echo "Target        : $TARGET_URL"
+ echo "Result        : $OUT"
+ 
+-"$ROOT_DIR/scripts/check-environment.sh"
++HOST_IP="$HOST_IP" TARGET_URL="$TARGET_URL" "$ROOT_DIR/scripts/check-environment.sh"
+ 
+ echo "Warm-up: ${WARMUP_SECONDS}s at ${WARMUP_RPS} RPS"
+ python3 "$ROOT_DIR/loadgen/loadgen.py" \
+diff --git a/kubernetes/research/cloud-dynamics-metrics/collector/collect.py b/kubernetes/research/cloud-dynamics-metrics/collector/collect.py
+index c99d4bd..209367f 100755
+--- a/kubernetes/research/cloud-dynamics-metrics/collector/collect.py
++++ b/kubernetes/research/cloud-dynamics-metrics/collector/collect.py
+@@ -71,7 +71,7 @@ def main():
+     status=[]
+     outdir=exp/"metrics"; outdir.mkdir(exist_ok=True)
+     for name,q in qenv.items():
+-        q=q.replace("__NAMESPACE__",a.namespace).replace("__APP__",re.escape(app))
++        q=q.replace("__NAMESPACE__",a.namespace).replace("__APP__",re.escape(app).replace("\\","\\\\"))
+         try:
+             rows=flatten(prom_range(a.prometheus_url,q,start,end,step))
+             write_metric(outdir/(name.lower()+".csv"),rows)
+diff --git a/kubernetes/research/cloud-dynamics-metrics/scripts/collect-all.sh b/kubernetes/research/cloud-dynamics-metrics/scripts/collect-all.sh
+index f4da629..f1e946d 100755
+--- a/kubernetes/research/cloud-dynamics-metrics/scripts/collect-all.sh
++++ b/kubernetes/research/cloud-dynamics-metrics/scripts/collect-all.sh
+@@ -8,6 +8,6 @@ for exp in "$RESULTS"/*; do
+   [ -f "$exp/measurement-window.env" ] || continue
+   found=1
+   echo "=== $(basename "$exp") ==="
+-  "$ROOT/scripts/collect-experiment.sh" "$exp"
++  "$ROOT/scripts/collect-experiment.sh" "$exp" ${2-}
+ done
+ [ "$found" -eq 1 ] || { echo "No experiment directories found." >&2; exit 1; }

@@ -1,0 +1,49 @@
+Building cloud-dynamics/stateless-api:latest
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 201B done
+#1 DONE 0.1s
+
+#2 [internal] load metadata for docker.io/library/python:3.12-alpine
+#2 DONE 0.4s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.1s
+
+#4 [internal] load build context
+#4 transferring context: 520B done
+#4 DONE 0.1s
+
+#5 [1/5] FROM docker.io/library/python:3.12-alpine@sha256:1b668429b3511ab407d8e00648891631b0b1a4d7e15e3ca70f38ab5b91ad4ab4
+#5 resolve docker.io/library/python:3.12-alpine@sha256:1b668429b3511ab407d8e00648891631b0b1a4d7e15e3ca70f38ab5b91ad4ab4 0.1s done
+#5 DONE 0.1s
+
+#6 [2/5] WORKDIR /app
+#6 CACHED
+
+#7 [3/5] COPY requirements.txt .
+#7 CACHED
+
+#8 [4/5] RUN pip install --no-cache-dir -r requirements.txt
+#8 CACHED
+
+#9 [5/5] COPY app.py .
+#9 DONE 0.2s
+
+#10 exporting to image
+#10 exporting layers 0.1s done
+#10 exporting manifest sha256:97e2a51006b4244a6c2defa430edb76ec6e60c9bd97538159891e456d8cdb7a4 0.0s done
+#10 exporting config sha256:52b222d96dd6a72cc0f2f4500485bfe8e8c59475ad7c26a6133d2a073899f3dd 0.0s done
+#10 exporting attestation manifest sha256:c824102a95f73d4b7962b1a39510856052a8a9601996fd18cdaaa3336bd9e82a 0.0s done
+#10 exporting manifest list sha256:1a59341f5a5532908cc9852044152d3fde61fcc7fcd72df0d6a9ec46412ae399
+#10 exporting manifest list sha256:1a59341f5a5532908cc9852044152d3fde61fcc7fcd72df0d6a9ec46412ae399 0.0s done
+#10 naming to docker.io/cloud-dynamics/stateless-api:latest done
+#10 unpacking to docker.io/cloud-dynamics/stateless-api:latest 0.0s done
+#10 DONE 0.4s
+Loading image into kind cluster: mylab99
+Image: "cloud-dynamics/stateless-api:latest" with ID "sha256:1a59341f5a5532908cc9852044152d3fde61fcc7fcd72df0d6a9ec46412ae399" not yet present on node "mylab99-control-plane", loading...
+Image: "cloud-dynamics/stateless-api:latest" with ID "sha256:1a59341f5a5532908cc9852044152d3fde61fcc7fcd72df0d6a9ec46412ae399" not yet present on node "mylab99-worker3", loading...
+Image: "cloud-dynamics/stateless-api:latest" with ID "sha256:1a59341f5a5532908cc9852044152d3fde61fcc7fcd72df0d6a9ec46412ae399" not yet present on node "mylab99-worker", loading...
+Image: "cloud-dynamics/stateless-api:latest" with ID "sha256:1a59341f5a5532908cc9852044152d3fde61fcc7fcd72df0d6a9ec46412ae399" not yet present on node "mylab99-worker2", loading...

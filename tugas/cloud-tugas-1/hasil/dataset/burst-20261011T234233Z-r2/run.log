@@ -1,0 +1,4 @@
+started_utc=2026-10-11T23:42:33Z
+experiment_id=burst-20261011T234233Z-r2
+profile=burst
+target_url=http://cpu-bound.127.0.0.1.sslip.io:8080/

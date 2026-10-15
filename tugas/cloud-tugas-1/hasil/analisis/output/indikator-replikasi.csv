@@ -1,0 +1,10 @@
+experiment_id,profil,replikasi,p95_sebelum_ms,p95_saat_burst_ms,throughput_saat_burst_rps,backlog_akhir_burst_req,waktu_pulih_s,throughput_rps,cpu_total_core,cpu_ms_per_request,p95_median_ms,knee_t_s,knee_target_rps,throughput_jenuh_rps,p95_awal_ms,p95_jenuh_ms
+burst-20261011T230746Z-r1,burst,1,13.8,3261.6,118.0,15698.0,187.0,,,,,,,,,
+burst-20261011T234233Z-r2,burst,2,15.8,2637.6,102.0,17609.0,263.0,,,,,,,,,
+burst-20261012T001635Z-r3,burst,3,12.8,2341.9,117.0,15718.0,186.0,,,,,,,,,
+constant-20261011T224511Z-r1,constant,1,,,,,,100.0,0.775,7.75,14.8,,,,,
+constant-20261011T231903Z-r2,constant,2,,,,,,100.0,0.789,7.89,17.3,,,,,
+constant-20261011T235350Z-r3,constant,3,,,,,,97.6,0.977,10.01,3750.1,,,,,
+ramp-20261011T225128Z-r1,ramp,1,,,,,,,,,,234.0,123.1,113.0,14.1,4354.8
+ramp-20261011T232519Z-r2,ramp,2,,,,,,,,,,231.0,121.7,108.0,14.4,4361.3
+ramp-20261012T000014Z-r3,ramp,3,,,,,,,,,,229.0,120.7,114.0,15.7,2699.6
