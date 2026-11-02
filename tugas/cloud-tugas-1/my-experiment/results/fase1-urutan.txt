@@ -1,0 +1,4 @@
+seed=20261020 urutan=A1:1 A1:2 A3:1 A3:2 mulai=2026-10-20T00:18:47Z
+selesai=2026-10-20T00:43:17Z
+skenario=scenarios/f1-ramp-4pod.env urutan=A1:1 A3:1 A3:2 A1:2 mulai=2026-10-20T00:49:13Z
+selesai=2026-10-20T01:27:48Z

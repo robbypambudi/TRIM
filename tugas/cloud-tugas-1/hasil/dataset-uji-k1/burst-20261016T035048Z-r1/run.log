@@ -1,0 +1,5 @@
+started_utc=2026-10-16T03:50:48Z
+experiment_id=burst-20261016T035048Z-r1
+profile=burst
+target_url=http://cpu-bound.127.0.0.1.sslip.io:8080/
+loadgen_workers=2000

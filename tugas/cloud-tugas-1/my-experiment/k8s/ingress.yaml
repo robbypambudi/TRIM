@@ -1,0 +1,13 @@
+# Fase 1: /unggah langsung ke agregasi. Fase 2: /unggah -> tps, /hasil -> publik.
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata: {name: rekap, namespace: rekap-suara}
+spec:
+  ingressClassName: nginx
+  rules:
+  - host: rekap.127.0.0.1.sslip.io
+    http:
+      paths:
+      - path: /unggah
+        pathType: Prefix
+        backend: {service: {name: agregasi, port: {number: 8080}}}

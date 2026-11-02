@@ -1,0 +1,5 @@
+NAME                       READY   STATUS    RESTARTS   AGE     IP            NODE              NOMINATED NODE   READINESS GATES
+agregasi-69bc946dc-ms2k8   1/1     Running   0          2m3s    10.244.2.11   mylab99-worker3   <none>           <none>
+agregasi-69bc946dc-wlxhp   1/1     Running   0          2m3s    10.244.1.18   mylab99-worker2   <none>           <none>
+flusher-5c54fc4bbd-zps88   1/1     Running   0          2m3s    10.244.1.19   mylab99-worker2   <none>           <none>
+postgres-b554d74c9-q6x6f   1/1     Running   0          2m34s   10.244.3.16   mylab99-worker    <none>           <none>

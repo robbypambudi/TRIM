@@ -1,0 +1,65 @@
+# Fase 1: agregasi (2 replika) + flusher (1 replika). Fase 2 menambah tps, validasi, publik.
+# Request/limit sama dengan aplikasi repo (100m/500m CPU, 64Mi/256Mi). Tanpa probe, seperti repo:
+# probe yang timeout saat beban puncak akan mengeluarkan pod dari Service dan mengacaukan pengukuran.
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: agregasi, namespace: rekap-suara}
+spec:
+  replicas: 2
+  selector: {matchLabels: {app: agregasi}}
+  template:
+    metadata: {labels: {app: agregasi}}
+    spec:
+      containers:
+      - name: agregasi
+        image: rekap-suara/app:latest
+        imagePullPolicy: IfNotPresent
+        env:
+        - {name: ROLE, value: agregasi}
+        - {name: POOL_MAX, value: "10"}
+        - {name: POOL_TIMEOUT, value: "10"}
+        ports: [{name: http, containerPort: 8080}]
+        resources:
+          requests: {cpu: 100m, memory: 64Mi}
+          limits: {cpu: 500m, memory: 256Mi}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: agregasi
+  namespace: rekap-suara
+  labels: {app: agregasi, app.kubernetes.io/part-of: rekap-suara}
+spec:
+  selector: {app: agregasi}
+  ports: [{name: http, port: 8080, targetPort: 8080}]
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: flusher, namespace: rekap-suara}
+spec:
+  replicas: 1
+  selector: {matchLabels: {app: flusher}}
+  template:
+    metadata: {labels: {app: flusher}}
+    spec:
+      containers:
+      - name: flusher
+        image: rekap-suara/app:latest
+        imagePullPolicy: IfNotPresent
+        env:
+        - {name: ROLE, value: flusher}
+        - {name: FLUSH_SECONDS, value: "5"}
+        ports: [{name: http, containerPort: 8080}]
+        resources:
+          requests: {cpu: 100m, memory: 64Mi}
+          limits: {cpu: 500m, memory: 256Mi}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: flusher
+  namespace: rekap-suara
+  labels: {app: flusher, app.kubernetes.io/part-of: rekap-suara}
+spec:
+  selector: {app: flusher}
+  ports: [{name: http, port: 8080, targetPort: 8080}]

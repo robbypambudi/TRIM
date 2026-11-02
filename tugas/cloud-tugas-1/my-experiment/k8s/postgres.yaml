@@ -1,0 +1,34 @@
+# PostgreSQL untuk rekap-suara. Limit CPU dibuat longgar (2 CPU) supaya yang membatasi adalah lock,
+# bukan CPU database; hal ini diperiksa dari CPU_POSTGRES di setiap run. Data di emptyDir (sementara).
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: postgres, namespace: rekap-suara}
+spec:
+  replicas: 1
+  strategy: {type: Recreate}
+  selector: {matchLabels: {app: postgres}}
+  template:
+    metadata: {labels: {app: postgres}}
+    spec:
+      containers:
+      - name: postgres
+        image: postgres:17-alpine
+        imagePullPolicy: IfNotPresent
+        args: ["-c", "max_connections=200"]
+        env:
+        - {name: POSTGRES_DB, value: rekap}
+        - {name: POSTGRES_USER, value: rekap}
+        - {name: POSTGRES_PASSWORD, value: rekap}
+        ports: [{containerPort: 5432}]
+        resources:
+          requests: {cpu: 500m, memory: 256Mi}
+          limits: {cpu: "2", memory: 1Gi}
+        volumeMounts: [{name: data, mountPath: /var/lib/postgresql/data}]
+      volumes: [{name: data, emptyDir: {}}]
+---
+apiVersion: v1
+kind: Service
+metadata: {name: postgres, namespace: rekap-suara}
+spec:
+  selector: {app: postgres}
+  ports: [{port: 5432, targetPort: 5432}]

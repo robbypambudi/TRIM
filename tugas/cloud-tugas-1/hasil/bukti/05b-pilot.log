@@ -1,0 +1,12 @@
+Experiment ID : constant-20261015T062912Z-r0
+Profile       : constant
+Target        : http://cpu-bound.127.0.0.1.sslip.io:8080/
+Result        : /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/cloud2023/kubernetes/research/cloud-dynamics-experiments/results/constant-20261015T062912Z-r0
+Target: http://cpu-bound.127.0.0.1.sslip.io:8080/
+OK: target is reachable.
+Warm-up: 30s at 5 RPS
+Measurement starts: 1792045782
+Measurement ends: 1792045812
+Cool-down: 15s
+Completed: constant-20261015T062912Z-r0
+Measurement window: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/cloud2023/kubernetes/research/cloud-dynamics-experiments/results/constant-20261015T062912Z-r0/measurement-window.env

@@ -1,0 +1,7 @@
+NAME                        READY   STATUS    RESTARTS   AGE   IP            NODE              NOMINATED NODE   READINESS GATES
+agregasi-65b4dcf95f-5c987   1/1     Running   0          36s   10.244.3.19   mylab99-worker    <none>           <none>
+agregasi-65b4dcf95f-fvw68   1/1     Running   0          36s   10.244.2.14   mylab99-worker3   <none>           <none>
+agregasi-65b4dcf95f-gq8gm   1/1     Running   0          36s   10.244.1.23   mylab99-worker2   <none>           <none>
+agregasi-65b4dcf95f-x88nw   1/1     Running   0          36s   10.244.1.24   mylab99-worker2   <none>           <none>
+flusher-5c54fc4bbd-zps88    1/1     Running   0          44m   10.244.1.19   mylab99-worker2   <none>           <none>
+postgres-b554d74c9-q6x6f    1/1     Running   0          44m   10.244.3.16   mylab99-worker    <none>           <none>

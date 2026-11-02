@@ -1,0 +1,50 @@
+seed=20261020 urutan=A1:1 A1:2 A3:1 A3:2 mulai=2026-10-20T00:18:47Z
+== f1-ramp-A1-20261020T001847Z-r1
+mode=A1
+Warm-up 30s @ 5 RPS
+Pengukuran mulai 1792455561 (ramp, 300s, 2000 worker)
+Cool-down 20s
+ suara_unggahan | total_nasional | jumlah_provinsi | delta_tertunda 
+----------------+----------------+-----------------+----------------
+        6246141 |        6246141 |         6246141 |              0
+
+Created: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/my-experiment/results/f1-ramp-A1-20261020T001847Z-r1/combined.csv
+Metric directory: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/my-experiment/results/f1-ramp-A1-20261020T001847Z-r1/metrics
+Selesai: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/my-experiment/results/f1-ramp-A1-20261020T001847Z-r1
+== f1-ramp-A1-20261020T002450Z-r2
+mode=A1
+Warm-up 30s @ 5 RPS
+Pengukuran mulai 1792455949 (ramp, 300s, 2000 worker)
+Cool-down 20s
+ suara_unggahan | total_nasional | jumlah_provinsi | delta_tertunda 
+----------------+----------------+-----------------+----------------
+        5997965 |        5997671 |         5997671 |              0
+
+Created: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/my-experiment/results/f1-ramp-A1-20261020T002450Z-r2/combined.csv
+Metric directory: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/my-experiment/results/f1-ramp-A1-20261020T002450Z-r2/metrics
+Selesai: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/my-experiment/results/f1-ramp-A1-20261020T002450Z-r2
+== f1-ramp-A3-20261020T003119Z-r1
+mode=A3
+Warm-up 30s @ 5 RPS
+Pengukuran mulai 1792456312 (ramp, 300s, 2000 worker)
+Cool-down 20s
+ suara_unggahan | total_nasional | jumlah_provinsi | delta_tertunda 
+----------------+----------------+-----------------+----------------
+       11667752 |       11667752 |        11667752 |              0
+
+Created: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/my-experiment/results/f1-ramp-A3-20261020T003119Z-r1/combined.csv
+Metric directory: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/my-experiment/results/f1-ramp-A3-20261020T003119Z-r1/metrics
+Selesai: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/my-experiment/results/f1-ramp-A3-20261020T003119Z-r1
+== f1-ramp-A3-20261020T003718Z-r2
+mode=A3
+Warm-up 30s @ 5 RPS
+Pengukuran mulai 1792456671 (ramp, 300s, 2000 worker)
+Cool-down 20s
+ suara_unggahan | total_nasional | jumlah_provinsi | delta_tertunda 
+----------------+----------------+-----------------+----------------
+       11429972 |       11418352 |        11418352 |             62
+
+Created: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/my-experiment/results/f1-ramp-A3-20261020T003718Z-r2/combined.csv
+Metric directory: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/my-experiment/results/f1-ramp-A3-20261020T003718Z-r2/metrics
+Selesai: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/my-experiment/results/f1-ramp-A3-20261020T003718Z-r2
+selesai=2026-10-20T00:43:17Z

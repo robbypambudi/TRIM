@@ -1,0 +1,4 @@
+ suara_unggahan | total_nasional | jumlah_provinsi | delta_tertunda 
+----------------+----------------+-----------------+----------------
+         172739 |         172739 |          172739 |              0
+

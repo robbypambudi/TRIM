@@ -1,0 +1,28 @@
+{
+  "experiment_id": "asap-A3-20261020T001730Z-r1",
+  "profile": "constant",
+  "scenario": "asap",
+  "mode": "A3",
+  "target_url": "http://rekap.127.0.0.1.sslip.io:8080/unggah",
+  "host_ip": "127.0.0.1",
+  "measurement_start_epoch": 1792455459,
+  "measurement_end_epoch": 1792455489,
+  "sample_interval_seconds": 1.0,
+  "warmup_seconds": 5,
+  "cooldown_seconds": 10,
+  "replicate": 1,
+  "loadgen_workers": 256,
+  "application": {
+    "name": "rekap-suara",
+    "architecture": "agregasi-A3",
+    "replicas": "agregasi=2, flusher=1, postgres=1",
+    "cpu_request": "100m (postgres 500m)",
+    "cpu_limit": "500m (postgres 2)",
+    "memory_request": "64Mi (postgres 256Mi)",
+    "memory_limit": "256Mi (postgres 1Gi)"
+  },
+  "runtime": {
+    "python": "3.14.4",
+    "platform": "Linux-6.18.54.1-microsoft-standard-WSL2-x86_64-with-glibc2.43"
+  }
+}

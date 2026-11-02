@@ -19,7 +19,8 @@ set -eu
 HASIL=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
 REPO="$HASIL/../cloud2023/kubernetes"
 RESEARCH="$REPO/research"
-KIND_DIR="$REPO/setup-cluster/kind"
+KIND_DIR="$REPO/setup-cluster/kind"          # khusus kind: 1-create-cluster, 2-set-config, kubeconfig
+SUP_DIR="$REPO/setup-cluster/supporting"     # generik (reorganisasi rm77, Okt 2026): 3-ingress, 4-cek, 5-prometheus, variables.sh
 RESULTS="$RESEARCH/cloud-dynamics-experiments/results"
 
 export HOST_IP=127.0.0.1
@@ -42,28 +43,30 @@ stage_tools() {
 stage_cluster() {
   need docker "Aktifkan Docker Desktop > Settings > Resources > WSL Integration."
   need kind "Jalankan tahap 'tools' dulu."
-  say "Set HOST_IP lokal di variables.sh (asli: 10.28.84.254)"
-  sed -i 's/^HOST_IP=10\.28\.84\.254$/HOST_IP=127.0.0.1/' "$KIND_DIR/variables.sh"
+  say "Set HOST_IP lokal di supporting/variables.sh (asli: 10.28.84.254)"
+  sed -i 's/^HOST_IP=10\.28\.84\.254$/HOST_IP=127.0.0.1/' "$SUP_DIR/variables.sh"
   say "Buat cluster (1 control-plane + 3 worker)"
   # inotify host sudah cukup (8192/1048576), jadi sysctl+sudo di 1-create-cluster.sh dilewati.
   sed -e 's/hostPort: 80$/hostPort: 8080/' -e 's/hostPort: 443$/hostPort: 8443/' "$KIND_DIR/cluster-config.yaml" > "$KIND_DIR/cluster-config.local.yaml"
   kind create cluster --name "$CLUSTER_NAME" --config "$KIND_DIR/cluster-config.local.yaml"
   (cd "$KIND_DIR" && sh 2-set-config.sh)
   say "Ingress nginx"
-  (cd "$KIND_DIR" && sh 3-install-ingress.sh)
+  (cd "$SUP_DIR" && sh 3-install-ingress.sh)   # memakai $KUBECONFIG
   sleep 20
-  (cd "$KIND_DIR" && sh 4-cek-ingress.sh)
+  (cd "$SUP_DIR" && sh 4-cek-ingress.sh)
   kubectl get nodes -o wide
 }
 
 stage_monitoring() {
   say "kube-prometheus-stack"
-  (cd "$KIND_DIR" && sh 5-install-prometheus.sh)
+  (cd "$SUP_DIR" && sh 5-install-prometheus.sh)
   say "Scrape interval 5s (default chart 30s terlalu kasar dibanding sampel loadgen 1s)"
   helm upgrade monitoring prometheus-community/kube-prometheus-stack -n monitoring --reuse-values \
     --set prometheus.prometheusSpec.scrapeInterval=5s --set kubelet.serviceMonitor.cAdvisorInterval=5s
   kubectl -n monitoring rollout status statefulset/prometheus-monitoring-kube-prometheus-prometheus --timeout=300s || true
   kubectl -n monitoring get prometheus -o jsonpath='{.items[0].spec.scrapeInterval}{"\n"}'
+  # Prometheus butuh beberapa detik setelah rollout sebelum /-/ready = 200 (sebelumnya 503 → tahap gagal).
+  i=0; until curl -fs -m 3 "$PROMETHEUS_URL/-/ready" >/dev/null || [ "$i" -ge 30 ]; do i=$((i + 1)); sleep 5; done
   (cd "$RESEARCH/cloud-dynamics-metrics" && sh scripts/check-prometheus.sh)
 }
 
@@ -71,7 +74,10 @@ stage_apps() {
   for app in cpu-bound stateless-api; do
     say "Aplikasi $app"
     (cd "$RESEARCH/cloud-dynamics-applications" && sh scripts/build-and-load.sh "$app" && sh scripts/deploy.sh "$app")
-    curl -fsS "http://$app.$HOST_IP.sslip.io:$INGRESS_PORT/"; echo
+    # ingress-nginx butuh beberapa detik untuk memuat Ingress baru (sebelumnya langsung 404).
+    i=0; until curl -fsS "http://$app.$HOST_IP.sslip.io:$INGRESS_PORT/" 2>/dev/null; do
+      i=$((i + 1)); [ "$i" -ge 20 ] && { echo "smoke test $app gagal" >&2; return 1; }; sleep 3
+    done; echo
   done
   kubectl -n cloud-dynamics get pods,svc,ingress -o wide
 }

@@ -1,0 +1,103 @@
+{
+  "experiment_id": "f1-ramp-A1-20261020T002450Z-r2",
+  "application": "rekap-suara",
+  "namespace": "rekap-suara",
+  "prometheus_url": "http://prometheus.127.0.0.1.sslip.io:8080",
+  "start_epoch": 1792455949.0,
+  "end_epoch": 1792456258.0,
+  "step": 1.0,
+  "metrics": {
+    "CPU_AGREGASI": {
+      "status": "ok",
+      "rows": 620
+    },
+    "CPU_POSTGRES": {
+      "status": "ok",
+      "rows": 310
+    },
+    "CPU_FLUSHER": {
+      "status": "ok",
+      "rows": 310
+    },
+    "THROTTLED_RATIO_AGREGASI": {
+      "status": "ok",
+      "rows": 620
+    },
+    "READY_AGREGASI": {
+      "status": "ok",
+      "rows": 310
+    },
+    "AGREGASI_RPS": {
+      "status": "ok",
+      "rows": 256
+    },
+    "AGREGASI_P95": {
+      "status": "ok",
+      "rows": 256
+    },
+    "GALAT_RPS": {
+      "status": "ok",
+      "rows": 256
+    },
+    "INFLIGHT_AGREGASI": {
+      "status": "ok",
+      "rows": 251
+    },
+    "LOCK_WAIT_P95": {
+      "status": "ok",
+      "rows": 310
+    },
+    "LOCK_WAIT_MEAN": {
+      "status": "ok",
+      "rows": 310
+    },
+    "POOL_WAIT_P95": {
+      "status": "ok",
+      "rows": 271
+    },
+    "POOL_WAIT_MEAN": {
+      "status": "ok",
+      "rows": 271
+    },
+    "DB_SESI": {
+      "status": "ok",
+      "rows": 1860
+    },
+    "STALENESS": {
+      "status": "ok",
+      "rows": 310
+    },
+    "STALENESS_FLUSH": {
+      "status": "ok",
+      "rows": 310
+    },
+    "FLUSH_P95": {
+      "status": "ok",
+      "rows": 310
+    },
+    "MODE": {
+      "status": "ok",
+      "rows": 310
+    },
+    "INGRESS_RPS": {
+      "status": "ok",
+      "rows": 310
+    },
+    "INGRESS_5XX_RPS": {
+      "status": "ok",
+      "rows": 50
+    },
+    "INGRESS_499_RPS": {
+      "status": "ok",
+      "rows": 310
+    },
+    "INGRESS_LATENCY_P95": {
+      "status": "ok",
+      "rows": 310
+    },
+    "INGRESS_ACTIVE_CONNECTIONS": {
+      "status": "ok",
+      "rows": 310
+    }
+  }
+}

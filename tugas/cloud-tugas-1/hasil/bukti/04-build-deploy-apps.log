@@ -1,0 +1,142 @@
+
+=== Aplikasi cpu-bound ===
+Building cloud-dynamics/cpu-bound:latest
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 201B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.12-alpine
+#2 DONE 0.4s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 63B done
+#4 DONE 0.0s
+
+#5 [1/5] FROM docker.io/library/python:3.12-alpine@sha256:1b668429b3511ab407d8e00648891631b0b1a4d7e15e3ca70f38ab5b91ad4ab4
+#5 resolve docker.io/library/python:3.12-alpine@sha256:1b668429b3511ab407d8e00648891631b0b1a4d7e15e3ca70f38ab5b91ad4ab4 0.0s done
+#5 DONE 0.1s
+
+#6 [2/5] WORKDIR /app
+#6 CACHED
+
+#7 [3/5] COPY requirements.txt .
+#7 CACHED
+
+#8 [4/5] RUN pip install --no-cache-dir -r requirements.txt
+#8 CACHED
+
+#9 [5/5] COPY app.py .
+#9 CACHED
+
+#10 exporting to image
+#10 exporting layers done
+#10 exporting manifest sha256:b271005cbb3f824540edc3da6a6548a8ab66f34cdb67869077a3959893b71c7a done
+#10 exporting config sha256:e3f0a4b580c57f0d8824bcdc79437271d33800149b716de129993aeadbfdbf82 done
+#10 exporting attestation manifest sha256:d1505438eba6120991a8f6e3a83428b10aac1d051b35eac1d53425756ec07e88 0.0s done
+#10 exporting manifest list sha256:6f1bbf9f3b6d1240745ad95f77ad223918fc53d6442bd777e811cb3524657484 0.0s done
+#10 naming to docker.io/cloud-dynamics/cpu-bound:latest done
+#10 unpacking to docker.io/cloud-dynamics/cpu-bound:latest
+#10 unpacking to docker.io/cloud-dynamics/cpu-bound:latest 0.0s done
+#10 DONE 0.1s
+Loading image into kind cluster: mylab99
+Image: "cloud-dynamics/cpu-bound:latest" with ID "sha256:6f1bbf9f3b6d1240745ad95f77ad223918fc53d6442bd777e811cb3524657484" not yet present on node "mylab99-worker", loading...
+Image: "cloud-dynamics/cpu-bound:latest" with ID "sha256:6f1bbf9f3b6d1240745ad95f77ad223918fc53d6442bd777e811cb3524657484" not yet present on node "mylab99-worker2", loading...
+Image: "cloud-dynamics/cpu-bound:latest" with ID "sha256:6f1bbf9f3b6d1240745ad95f77ad223918fc53d6442bd777e811cb3524657484" not yet present on node "mylab99-control-plane", loading...
+Image: "cloud-dynamics/cpu-bound:latest" with ID "sha256:6f1bbf9f3b6d1240745ad95f77ad223918fc53d6442bd777e811cb3524657484" not yet present on node "mylab99-worker3", loading...
+namespace/cloud-dynamics unchanged
+deployment.apps/cpu-bound unchanged
+service/cpu-bound unchanged
+ingress.networking.k8s.io/cpu-bound unchanged
+deployment "cpu-bound" successfully rolled out
+
+Application : cpu-bound
+HOST_IP     : 127.0.0.1
+URL         : http://cpu-bound.127.0.0.1.sslip.io/
+{"application":"cpu-bound","elapsed_ms":6.316572999821801,"work":15000}
+
+
+=== Aplikasi stateless-api ===
+Building cloud-dynamics/stateless-api:latest
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 DONE 0.0s
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 201B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.12-alpine
+#2 DONE 0.4s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 63B done
+#4 DONE 0.0s
+
+#5 [1/5] FROM docker.io/library/python:3.12-alpine@sha256:1b668429b3511ab407d8e00648891631b0b1a4d7e15e3ca70f38ab5b91ad4ab4
+#5 resolve docker.io/library/python:3.12-alpine@sha256:1b668429b3511ab407d8e00648891631b0b1a4d7e15e3ca70f38ab5b91ad4ab4 0.0s done
+#5 DONE 0.1s
+
+#6 [3/5] COPY requirements.txt .
+#6 CACHED
+
+#7 [2/5] WORKDIR /app
+#7 CACHED
+
+#8 [4/5] RUN pip install --no-cache-dir -r requirements.txt
+#8 CACHED
+
+#9 [5/5] COPY app.py .
+#9 CACHED
+
+#10 exporting to image
+#10 exporting layers done
+#10 exporting manifest sha256:97e2a51006b4244a6c2defa430edb76ec6e60c9bd97538159891e456d8cdb7a4 done
+#10 exporting config sha256:52b222d96dd6a72cc0f2f4500485bfe8e8c59475ad7c26a6133d2a073899f3dd done
+#10 exporting attestation manifest sha256:2a5f0a1b0f7cda4574dc017267e70a221039dba029cf5bc895c424236b90f402
+#10 exporting attestation manifest sha256:2a5f0a1b0f7cda4574dc017267e70a221039dba029cf5bc895c424236b90f402 0.0s done
+#10 exporting manifest list sha256:c651839c9d61db481efa80550e688b773ded95d4021db9dcb06370d4d4f69c1f 0.0s done
+#10 naming to docker.io/cloud-dynamics/stateless-api:latest done
+#10 unpacking to docker.io/cloud-dynamics/stateless-api:latest 0.0s done
+#10 DONE 0.1s
+Loading image into kind cluster: mylab99
+Image: "cloud-dynamics/stateless-api:latest" with ID "sha256:c651839c9d61db481efa80550e688b773ded95d4021db9dcb06370d4d4f69c1f" not yet present on node "mylab99-worker", loading...
+Image: "cloud-dynamics/stateless-api:latest" with ID "sha256:c651839c9d61db481efa80550e688b773ded95d4021db9dcb06370d4d4f69c1f" not yet present on node "mylab99-worker2", loading...
+Image: "cloud-dynamics/stateless-api:latest" with ID "sha256:c651839c9d61db481efa80550e688b773ded95d4021db9dcb06370d4d4f69c1f" not yet present on node "mylab99-control-plane", loading...
+Image: "cloud-dynamics/stateless-api:latest" with ID "sha256:c651839c9d61db481efa80550e688b773ded95d4021db9dcb06370d4d4f69c1f" not yet present on node "mylab99-worker3", loading...
+namespace/cloud-dynamics unchanged
+deployment.apps/stateless-api created
+service/stateless-api created
+ingress.networking.k8s.io/stateless-api created
+Waiting for deployment "stateless-api" rollout to finish: 0 of 2 updated replicas are available...
+Waiting for deployment "stateless-api" rollout to finish: 1 of 2 updated replicas are available...
+deployment "stateless-api" successfully rolled out
+
+Application : stateless-api
+HOST_IP     : 127.0.0.1
+URL         : http://stateless-api.127.0.0.1.sslip.io/
+{"application":"stateless-api","status":"ok","ts":1792045751.6913393,"versi":"0.0.2"}
+
+NAME                                 READY   STATUS    RESTARTS   AGE   IP           NODE              NOMINATED NODE   READINESS GATES
+pod/cpu-bound-7745799ccf-4s4wd       1/1     Running   0          35s   10.244.1.4   mylab99-worker2   <none>           <none>
+pod/cpu-bound-7745799ccf-n8555       1/1     Running   0          35s   10.244.3.4   mylab99-worker    <none>           <none>
+pod/stateless-api-5ffd76bdc7-56kbq   1/1     Running   0          4s    10.244.1.5   mylab99-worker2   <none>           <none>
+pod/stateless-api-5ffd76bdc7-mzbz6   1/1     Running   0          4s    10.244.3.5   mylab99-worker    <none>           <none>
+
+NAME                    TYPE        CLUSTER-IP      EXTERNAL-IP   PORT(S)    AGE   SELECTOR
+service/cpu-bound       ClusterIP   10.96.99.137    <none>        8080/TCP   36s   app=cpu-bound
+service/stateless-api   ClusterIP   10.96.140.184   <none>        8080/TCP   4s    app=stateless-api
+
+NAME                                      CLASS   HOSTS                              ADDRESS     PORTS   AGE
+ingress.networking.k8s.io/cpu-bound       nginx   cpu-bound.127.0.0.1.sslip.io       localhost   80      35s
+ingress.networking.k8s.io/stateless-api   nginx   stateless-api.127.0.0.1.sslip.io               80      3s

@@ -1,0 +1,134 @@
+======================================
+Prometheus installation
+======================================
+
+Host IP        : 127.0.0.1
+Prometheus URL : http://prometheus.127.0.0.1.sslip.io
+Grafana URL    : http://grafana.127.0.0.1.sslip.io
+
+=== Add Prometheus Helm repository ===
+"prometheus-community" has been added to your repositories
+Hang tight while we grab the latest from your chart repositories...
+...Successfully got an update from the "prometheus-community" chart repository
+Update Complete. ⎈Happy Helming!⎈
+
+=== Create monitoring namespace ===
+namespace/monitoring created
+
+=== Check ingress controller ===
+NAME    CONTROLLER             PARAMETERS   AGE
+nginx   k8s.io/ingress-nginx   <none>       36s
+
+=== Install kube-prometheus-stack ===
+Release "monitoring" does not exist. Installing it now.
+NAME: monitoring
+LAST DEPLOYED: Mon Oct 12 05:39:37 2026
+NAMESPACE: monitoring
+STATUS: deployed
+REVISION: 1
+DESCRIPTION: Install complete
+NOTES:
+kube-prometheus-stack has been installed. Check its status by running:
+  kubectl --namespace monitoring get pods -l "release=monitoring"
+
+Get Grafana 'admin' user password by running:
+
+  kubectl --namespace monitoring get secrets monitoring-grafana -o jsonpath="{.data.admin-password}" | base64 -d ; echo
+
+Access Grafana local instance:
+
+  export POD_NAME=$(kubectl --namespace monitoring get pod -l "app.kubernetes.io/name=grafana,app.kubernetes.io/instance=monitoring" -oname)
+  kubectl --namespace monitoring port-forward $POD_NAME 3000
+
+Get your grafana admin user password by running:
+
+  kubectl get secret --namespace monitoring -l app.kubernetes.io/component=admin-secret -o jsonpath="{.items[0].data.admin-password}" | base64 --decode ; echo
+
+
+Visit https://github.com/prometheus-operator/kube-prometheus for instructions on how to create & configure Alertmanager and Prometheus instances using the Operator.
+
+=== Wait for Prometheus Operator ===
+Waiting for deployment "monitoring-kube-prometheus-operator" rollout to finish: 0 of 1 updated replicas are available...
+deployment "monitoring-kube-prometheus-operator" successfully rolled out
+
+=== Monitoring pods ===
+NAME                                                     READY   STATUS              RESTARTS   AGE
+alertmanager-monitoring-kube-prometheus-alertmanager-0   0/2     Init:0/1            0          1s
+monitoring-grafana-69886948bd-7pwhn                      0/3     ContainerCreating   0          12s
+monitoring-kube-prometheus-operator-587cc6d9b-f9jml      1/1     Running             0          12s
+monitoring-kube-state-metrics-78fd56fc4b-rp8xv           0/1     Running             0          12s
+monitoring-prometheus-node-exporter-mnxch                1/1     Running             0          12s
+monitoring-prometheus-node-exporter-vn9cq                0/1     ContainerCreating   0          12s
+monitoring-prometheus-node-exporter-vvqcr                1/1     Running             0          12s
+monitoring-prometheus-node-exporter-wkkzv                1/1     Running             0          12s
+prometheus-monitoring-kube-prometheus-prometheus-0       0/2     Init:0/1            0          1s
+
+=== Monitoring services ===
+NAME                                      TYPE        CLUSTER-IP      EXTERNAL-IP   PORT(S)                      AGE
+alertmanager-operated                     ClusterIP   None            <none>        9093/TCP,9094/TCP,9094/UDP   1s
+monitoring-grafana                        ClusterIP   10.96.191.218   <none>        80/TCP                       12s
+monitoring-kube-prometheus-alertmanager   ClusterIP   10.96.155.198   <none>        9093/TCP,8080/TCP            12s
+monitoring-kube-prometheus-operator       ClusterIP   10.96.197.240   <none>        443/TCP                      12s
+monitoring-kube-prometheus-prometheus     ClusterIP   10.96.13.199    <none>        9090/TCP,8080/TCP            12s
+monitoring-kube-state-metrics             ClusterIP   10.96.238.111   <none>        8080/TCP                     12s
+monitoring-prometheus-node-exporter       ClusterIP   10.96.163.109   <none>        9100/TCP                     12s
+prometheus-operated                       ClusterIP   None            <none>        9090/TCP                     1s
+
+=== Create Prometheus ingress ===
+ingress.networking.k8s.io/prometheus created
+
+=== Create Grafana ingress ===
+ingress.networking.k8s.io/grafana created
+
+=== Ingress configuration ===
+NAME         CLASS   HOSTS                           ADDRESS   PORTS   AGE
+grafana      nginx   grafana.127.0.0.1.sslip.io                80      0s
+prometheus   nginx   prometheus.127.0.0.1.sslip.io             80      0s
+servicemonitor.monitoring.coreos.com/ingress-nginx created
+customresourcedefinition.apiextensions.k8s.io/backendtlspolicies.gateway.networking.k8s.io created
+customresourcedefinition.apiextensions.k8s.io/gatewayclasses.gateway.networking.k8s.io created
+customresourcedefinition.apiextensions.k8s.io/gateways.gateway.networking.k8s.io created
+customresourcedefinition.apiextensions.k8s.io/grpcroutes.gateway.networking.k8s.io created
+customresourcedefinition.apiextensions.k8s.io/httproutes.gateway.networking.k8s.io created
+customresourcedefinition.apiextensions.k8s.io/listenersets.gateway.networking.k8s.io created
+customresourcedefinition.apiextensions.k8s.io/referencegrants.gateway.networking.k8s.io created
+customresourcedefinition.apiextensions.k8s.io/tlsroutes.gateway.networking.k8s.io created
+validatingadmissionpolicy.admissionregistration.k8s.io/safe-upgrades.gateway.networking.k8s.io created
+validatingadmissionpolicybinding.admissionregistration.k8s.io/safe-upgrades.gateway.networking.k8s.io created
+
+=== DNS verification ===
+
+Prometheus:
+127.0.0.1       prometheus.127.0.0.1.sslip.io
+
+Grafana:
+127.0.0.1       grafana.127.0.0.1.sslip.io
+
+======================================
+Installation completed
+======================================
+
+Prometheus:
+  http://prometheus.127.0.0.1.sslip.io
+
+Grafana:
+  http://grafana.127.0.0.1.sslip.io
+
+DNS tests:
+  getent hosts prometheus.127.0.0.1.sslip.io
+  getent hosts grafana.127.0.0.1.sslip.io
+
+Prometheus health test:
+  curl http://prometheus.127.0.0.1.sslip.io/-/healthy
+
+Prometheus readiness test:
+  curl http://prometheus.127.0.0.1.sslip.io/-/ready
+
+Prometheus API test:
+  curl -sG 'http://prometheus.127.0.0.1.sslip.io/api/v1/query' --data-urlencode 'query=up' | jq '.data.result | length'
+
+Grafana admin password:
+  kubectl get secret monitoring-grafana \
+    -n monitoring \
+    -o jsonpath='{.data.admin-password}' | base64 -d
+

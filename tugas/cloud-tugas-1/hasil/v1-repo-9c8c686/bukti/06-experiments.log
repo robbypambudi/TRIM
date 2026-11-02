@@ -1,0 +1,211 @@
+
+=== Replikasi 1 — cpu-constant ===
+deployment.apps/cpu-bound restarted
+Waiting for deployment "cpu-bound" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "cpu-bound" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "cpu-bound" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "cpu-bound" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "cpu-bound" rollout to finish: 1 old replicas are pending termination...
+deployment "cpu-bound" successfully rolled out
+Experiment ID : constant-20261011T224511Z-r1
+Profile       : constant
+Target        : http://cpu-bound.127.0.0.1.sslip.io:8080/
+Result        : /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/cloud2023/kubernetes/research/cloud-dynamics-experiments/results/constant-20261011T224511Z-r1
+Target: http://cpu-bound.127.0.0.1.sslip.io:8080/
+OK: target is reachable.
+Warm-up: 30s at 5 RPS
+Measurement starts: 1791758741
+Measurement ends: 1791759041
+Cool-down: 15s
+Completed: constant-20261011T224511Z-r1
+Measurement window: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/cloud2023/kubernetes/research/cloud-dynamics-experiments/results/constant-20261011T224511Z-r1/measurement-window.env
+
+=== Replikasi 1 — cpu-ramp ===
+deployment.apps/cpu-bound restarted
+Waiting for deployment "cpu-bound" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "cpu-bound" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "cpu-bound" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "cpu-bound" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "cpu-bound" rollout to finish: 1 old replicas are pending termination...
+deployment "cpu-bound" successfully rolled out
+Experiment ID : ramp-20261011T225128Z-r1
+Profile       : ramp
+Target        : http://cpu-bound.127.0.0.1.sslip.io:8080/
+Result        : /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/cloud2023/kubernetes/research/cloud-dynamics-experiments/results/ramp-20261011T225128Z-r1
+Target: http://cpu-bound.127.0.0.1.sslip.io:8080/
+OK: target is reachable.
+Warm-up: 30s at 5 RPS
+Measurement starts: 1791759118
+Measurement ends: 1791760019
+Cool-down: 15s
+Completed: ramp-20261011T225128Z-r1
+Measurement window: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/cloud2023/kubernetes/research/cloud-dynamics-experiments/results/ramp-20261011T225128Z-r1/measurement-window.env
+
+=== Replikasi 1 — cpu-burst ===
+deployment.apps/cpu-bound restarted
+Waiting for deployment "cpu-bound" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "cpu-bound" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "cpu-bound" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "cpu-bound" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "cpu-bound" rollout to finish: 1 old replicas are pending termination...
+deployment "cpu-bound" successfully rolled out
+Experiment ID : burst-20261011T230746Z-r1
+Profile       : burst
+Target        : http://cpu-bound.127.0.0.1.sslip.io:8080/
+Result        : /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/cloud2023/kubernetes/research/cloud-dynamics-experiments/results/burst-20261011T230746Z-r1
+Target: http://cpu-bound.127.0.0.1.sslip.io:8080/
+OK: target is reachable.
+Warm-up: 30s at 5 RPS
+Measurement starts: 1791760096
+Measurement ends: 1791760696
+Cool-down: 15s
+Completed: burst-20261011T230746Z-r1
+Measurement window: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/cloud2023/kubernetes/research/cloud-dynamics-experiments/results/burst-20261011T230746Z-r1/measurement-window.env
+
+=== Replikasi 2 — cpu-constant ===
+deployment.apps/cpu-bound restarted
+Waiting for deployment "cpu-bound" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "cpu-bound" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "cpu-bound" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "cpu-bound" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "cpu-bound" rollout to finish: 1 old replicas are pending termination...
+deployment "cpu-bound" successfully rolled out
+Experiment ID : constant-20261011T231903Z-r2
+Profile       : constant
+Target        : http://cpu-bound.127.0.0.1.sslip.io:8080/
+Result        : /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/cloud2023/kubernetes/research/cloud-dynamics-experiments/results/constant-20261011T231903Z-r2
+Target: http://cpu-bound.127.0.0.1.sslip.io:8080/
+OK: target is reachable.
+Warm-up: 30s at 5 RPS
+Measurement starts: 1791760773
+Measurement ends: 1791761073
+Cool-down: 15s
+Completed: constant-20261011T231903Z-r2
+Measurement window: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/cloud2023/kubernetes/research/cloud-dynamics-experiments/results/constant-20261011T231903Z-r2/measurement-window.env
+
+=== Replikasi 2 — cpu-ramp ===
+deployment.apps/cpu-bound restarted
+Waiting for deployment "cpu-bound" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "cpu-bound" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "cpu-bound" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "cpu-bound" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "cpu-bound" rollout to finish: 1 old replicas are pending termination...
+deployment "cpu-bound" successfully rolled out
+Experiment ID : ramp-20261011T232519Z-r2
+Profile       : ramp
+Target        : http://cpu-bound.127.0.0.1.sslip.io:8080/
+Result        : /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/cloud2023/kubernetes/research/cloud-dynamics-experiments/results/ramp-20261011T232519Z-r2
+Target: http://cpu-bound.127.0.0.1.sslip.io:8080/
+OK: target is reachable.
+Warm-up: 30s at 5 RPS
+Measurement starts: 1791761149
+Measurement ends: 1791762106
+Cool-down: 15s
+Completed: ramp-20261011T232519Z-r2
+Measurement window: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/cloud2023/kubernetes/research/cloud-dynamics-experiments/results/ramp-20261011T232519Z-r2/measurement-window.env
+
+=== Replikasi 2 — cpu-burst ===
+deployment.apps/cpu-bound restarted
+Waiting for deployment "cpu-bound" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "cpu-bound" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "cpu-bound" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "cpu-bound" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "cpu-bound" rollout to finish: 1 old replicas are pending termination...
+deployment "cpu-bound" successfully rolled out
+Experiment ID : burst-20261011T234233Z-r2
+Profile       : burst
+Target        : http://cpu-bound.127.0.0.1.sslip.io:8080/
+Result        : /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/cloud2023/kubernetes/research/cloud-dynamics-experiments/results/burst-20261011T234233Z-r2
+Target: http://cpu-bound.127.0.0.1.sslip.io:8080/
+OK: target is reachable.
+Warm-up: 30s at 5 RPS
+Measurement starts: 1791762183
+Measurement ends: 1791762783
+Cool-down: 15s
+Completed: burst-20261011T234233Z-r2
+Measurement window: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/cloud2023/kubernetes/research/cloud-dynamics-experiments/results/burst-20261011T234233Z-r2/measurement-window.env
+
+=== Replikasi 3 — cpu-constant ===
+deployment.apps/cpu-bound restarted
+Waiting for deployment "cpu-bound" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "cpu-bound" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "cpu-bound" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "cpu-bound" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "cpu-bound" rollout to finish: 1 old replicas are pending termination...
+deployment "cpu-bound" successfully rolled out
+Experiment ID : constant-20261011T235350Z-r3
+Profile       : constant
+Target        : http://cpu-bound.127.0.0.1.sslip.io:8080/
+Result        : /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/cloud2023/kubernetes/research/cloud-dynamics-experiments/results/constant-20261011T235350Z-r3
+Target: http://cpu-bound.127.0.0.1.sslip.io:8080/
+OK: target is reachable.
+Warm-up: 30s at 5 RPS
+Measurement starts: 1791762860
+Measurement ends: 1791763167
+Cool-down: 15s
+Completed: constant-20261011T235350Z-r3
+Measurement window: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/cloud2023/kubernetes/research/cloud-dynamics-experiments/results/constant-20261011T235350Z-r3/measurement-window.env
+
+=== Replikasi 3 — cpu-ramp ===
+deployment.apps/cpu-bound restarted
+Waiting for deployment "cpu-bound" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "cpu-bound" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "cpu-bound" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "cpu-bound" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "cpu-bound" rollout to finish: 1 old replicas are pending termination...
+deployment "cpu-bound" successfully rolled out
+Experiment ID : ramp-20261012T000014Z-r3
+Profile       : ramp
+Target        : http://cpu-bound.127.0.0.1.sslip.io:8080/
+Result        : /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/cloud2023/kubernetes/research/cloud-dynamics-experiments/results/ramp-20261012T000014Z-r3
+Target: http://cpu-bound.127.0.0.1.sslip.io:8080/
+OK: target is reachable.
+Warm-up: 30s at 5 RPS
+Measurement starts: 1791763244
+Measurement ends: 1791764148
+Cool-down: 15s
+Completed: ramp-20261012T000014Z-r3
+Measurement window: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/cloud2023/kubernetes/research/cloud-dynamics-experiments/results/ramp-20261012T000014Z-r3/measurement-window.env
+
+=== Replikasi 3 — cpu-burst ===
+deployment.apps/cpu-bound restarted
+Waiting for deployment "cpu-bound" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "cpu-bound" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "cpu-bound" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "cpu-bound" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "cpu-bound" rollout to finish: 1 old replicas are pending termination...
+deployment "cpu-bound" successfully rolled out
+Experiment ID : burst-20261012T001635Z-r3
+Profile       : burst
+Target        : http://cpu-bound.127.0.0.1.sslip.io:8080/
+Result        : /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/cloud2023/kubernetes/research/cloud-dynamics-experiments/results/burst-20261012T001635Z-r3
+Target: http://cpu-bound.127.0.0.1.sslip.io:8080/
+OK: target is reachable.
+Warm-up: 30s at 5 RPS
+Measurement starts: 1791764225
+Measurement ends: 1791764825
+Cool-down: 15s
+Completed: burst-20261012T001635Z-r3
+Measurement window: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/cloud2023/kubernetes/research/cloud-dynamics-experiments/results/burst-20261012T001635Z-r3/measurement-window.env
+cluster belum ada
+NAME                             READY   STATUS    RESTARTS   AGE
+cpu-bound-56f888d9bc-62pl2       1/1     Running   0          11m
+cpu-bound-56f888d9bc-bpfkr       1/1     Running   0          11m
+stateless-api-5ffd76bdc7-wbg97   1/1     Running   0          105m
+stateless-api-5ffd76bdc7-zv6jd   1/1     Running   0          105m
+NAME                                                     READY   STATUS    RESTARTS   AGE
+alertmanager-monitoring-kube-prometheus-alertmanager-0   2/2     Running   0          107m
+monitoring-grafana-698dd96c4d-szl4q                      3/3     Running   0          106m
+monitoring-kube-prometheus-operator-587cc6d9b-f9jml      1/1     Running   0          107m
+monitoring-kube-state-metrics-78fd56fc4b-rp8xv           1/1     Running   0          107m
+burst-20261011T230746Z-r1
+burst-20261011T234233Z-r2
+burst-20261012T001635Z-r3
+constant-20261011T224145Z-r0
+constant-20261011T224511Z-r1
+constant-20261011T231903Z-r2
+constant-20261011T235350Z-r3
+ramp-20261011T225128Z-r1
+ramp-20261011T232519Z-r2
+ramp-20261012T000014Z-r3
+jalankan-bagian1.sh: 135: Syntax error: "}" unexpected

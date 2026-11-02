@@ -1,0 +1,4 @@
+run,workers,ingress_rps_saat_burst,throughput_saat_burst,gagal_pct_saat_burst,ingress_499_rps,koneksi_aktif_saat_burst,p95_saat_burst_ms,pulih_setelah_burst_s,backlog_puncak,jeda_p95_100ms_s,jeda_ingress_rps_150_s,jeda_throttle_5pct_s,jeda_koneksi_aktif_naik100_s
+burst-20261016T035048Z-r1,2000,250.0,72.1,71.2,177.9,1094.0,5008.0,14,1117,1,18.0,6,3.0
+burst-20261015T065304Z-r1,256,114.3,114.3,0.1,,,2397.0,196,16280,1,,11,
+burst-20261015T072637Z-r2,256,118.0,117.8,0.0,,,2336.0,183,15829,1,,10,

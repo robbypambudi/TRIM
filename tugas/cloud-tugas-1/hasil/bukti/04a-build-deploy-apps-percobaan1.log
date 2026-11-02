@@ -1,0 +1,64 @@
+
+=== Aplikasi cpu-bound ===
+Building cloud-dynamics/cpu-bound:latest
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 201B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.12-alpine
+#2 DONE 1.6s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 63B done
+#4 DONE 0.0s
+
+#5 [1/5] FROM docker.io/library/python:3.12-alpine@sha256:1b668429b3511ab407d8e00648891631b0b1a4d7e15e3ca70f38ab5b91ad4ab4
+#5 resolve docker.io/library/python:3.12-alpine@sha256:1b668429b3511ab407d8e00648891631b0b1a4d7e15e3ca70f38ab5b91ad4ab4 0.1s done
+#5 DONE 0.1s
+
+#6 [4/5] RUN pip install --no-cache-dir -r requirements.txt
+#6 CACHED
+
+#7 [2/5] WORKDIR /app
+#7 CACHED
+
+#8 [3/5] COPY requirements.txt .
+#8 CACHED
+
+#9 [5/5] COPY app.py .
+#9 CACHED
+
+#10 exporting to image
+#10 exporting layers done
+#10 exporting manifest sha256:b271005cbb3f824540edc3da6a6548a8ab66f34cdb67869077a3959893b71c7a done
+#10 exporting config sha256:e3f0a4b580c57f0d8824bcdc79437271d33800149b716de129993aeadbfdbf82 done
+#10 exporting attestation manifest sha256:804a8c53c55f3a4ff8a78dc303cfb3d8c77049eff23182e2b8d47feb1e3c3b71 0.1s done
+#10 exporting manifest list sha256:aa297e502129e8c4215a5a6ed91edddfb274fe5b3d2e4725bd0cfa4c7d2f6b71
+#10 exporting manifest list sha256:aa297e502129e8c4215a5a6ed91edddfb274fe5b3d2e4725bd0cfa4c7d2f6b71 0.0s done
+#10 naming to docker.io/cloud-dynamics/cpu-bound:latest done
+#10 unpacking to docker.io/cloud-dynamics/cpu-bound:latest 0.0s done
+#10 DONE 0.2s
+Loading image into kind cluster: mylab99
+Image: "cloud-dynamics/cpu-bound:latest" with ID "sha256:aa297e502129e8c4215a5a6ed91edddfb274fe5b3d2e4725bd0cfa4c7d2f6b71" not yet present on node "mylab99-worker", loading...
+Image: "cloud-dynamics/cpu-bound:latest" with ID "sha256:aa297e502129e8c4215a5a6ed91edddfb274fe5b3d2e4725bd0cfa4c7d2f6b71" not yet present on node "mylab99-worker2", loading...
+Image: "cloud-dynamics/cpu-bound:latest" with ID "sha256:aa297e502129e8c4215a5a6ed91edddfb274fe5b3d2e4725bd0cfa4c7d2f6b71" not yet present on node "mylab99-control-plane", loading...
+Image: "cloud-dynamics/cpu-bound:latest" with ID "sha256:aa297e502129e8c4215a5a6ed91edddfb274fe5b3d2e4725bd0cfa4c7d2f6b71" not yet present on node "mylab99-worker3", loading...
+namespace/cloud-dynamics created
+deployment.apps/cpu-bound created
+service/cpu-bound created
+ingress.networking.k8s.io/cpu-bound created
+Waiting for deployment "cpu-bound" rollout to finish: 0 of 2 updated replicas are available...
+Waiting for deployment "cpu-bound" rollout to finish: 1 of 2 updated replicas are available...
+deployment "cpu-bound" successfully rolled out
+
+Application : cpu-bound
+HOST_IP     : 127.0.0.1
+URL         : http://cpu-bound.127.0.0.1.sslip.io/
+curl: (22) The requested URL returned error: 404
+[2026-10-15 13:28:53] smoke test 404 = ingress belum sinkron; dicek ulang 200; runbook diberi retry

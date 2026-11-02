@@ -1,0 +1,8 @@
+[2026-10-15 13:25:58] commit repo: a6aa698 add k0s
+ M kubernetes/research/cloud-dynamics-experiments/scripts/check-environment.sh
+ M kubernetes/research/cloud-dynamics-experiments/scripts/run-experiment.sh
+ M kubernetes/research/cloud-dynamics-metrics/collector/collect.py
+ M kubernetes/research/cloud-dynamics-metrics/queries/metrics.env
+ M kubernetes/research/cloud-dynamics-metrics/scripts/collect-all.sh
+ M kubernetes/setup-cluster/supporting/variables.sh
+?? kubernetes/setup-cluster/kind/cluster-config.local.yaml

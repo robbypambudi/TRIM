@@ -1,0 +1,4 @@
+started_utc=2026-10-15T07:10:38Z
+experiment_id=ramp-20261015T071038Z-r2
+profile=ramp
+target_url=http://cpu-bound.127.0.0.1.sslip.io:8080/

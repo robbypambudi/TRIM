@@ -1,0 +1,17 @@
+Sun Oct 11 22:41:07 UTC 2026
+NAME                                                     READY   STATUS    RESTARTS   AGE   IP           NODE                    NOMINATED NODE   READINESS GATES
+alertmanager-monitoring-kube-prometheus-alertmanager-0   2/2     Running   0          69s   10.244.2.3   mylab99-worker          <none>           <none>
+monitoring-grafana-69886948bd-7pwhn                      3/3     Running   0          80s   10.244.3.3   mylab99-worker2         <none>           <none>
+monitoring-grafana-698dd96c4d-szl4q                      2/3     Running   0          43s   10.244.1.8   mylab99-worker3         <none>           <none>
+monitoring-kube-prometheus-operator-587cc6d9b-f9jml      1/1     Running   0          80s   10.244.1.4   mylab99-worker3         <none>           <none>
+monitoring-kube-state-metrics-78fd56fc4b-rp8xv           1/1     Running   0          80s   10.244.3.2   mylab99-worker2         <none>           <none>
+monitoring-prometheus-node-exporter-mnxch                1/1     Running   0          80s   172.18.0.5   mylab99-control-plane   <none>           <none>
+monitoring-prometheus-node-exporter-vn9cq                1/1     Running   0          80s   172.18.0.4   mylab99-worker2         <none>           <none>
+monitoring-prometheus-node-exporter-vvqcr                1/1     Running   0          80s   172.18.0.2   mylab99-worker          <none>           <none>
+monitoring-prometheus-node-exporter-wkkzv                1/1     Running   0          80s   172.18.0.3   mylab99-worker3         <none>           <none>
+prometheus-monitoring-kube-prometheus-prometheus-0       2/2     Running   0          69s   10.244.1.6   mylab99-worker3         <none>           <none>
+5s
+NAMESPACE    NAME         CLASS   HOSTS                           ADDRESS     PORTS   AGE
+monitoring   grafana      nginx   grafana.127.0.0.1.sslip.io      localhost   80      68s
+monitoring   prometheus   nginx   prometheus.127.0.0.1.sslip.io   localhost   80      68s
+{"status":"success","data":{"resultType":"vector","result":[{"metric":{"job":"monitoring-kube-prometheus-alertmanager"},"value":[1791758467.427,"2"]},{"metric":{"job":"ingress-nginx-controller-metrics"},"value":[1791758467.427,"1"]},{"metric":{"job":"monitoring-kube-prometheus-operator"},"value":[1791758467.427,"1"]},{"metric":{"job":"kubelet"},"value":[1791758467.427,"12"]},{"metric":{"job":"kube-state-metrics"},"value":[1791758467.427,"1"]},{"metric":{"job":"node-exporter"},"value":[1791758467.427,"4"]},{"metric":{"job":"monitoring-kube-prometheus-prometheus"},"value":[1791758467.427,"2"]},{"metric":{"job":"monitoring-grafana"},"value":[1791758467.427,"1"]},{"metric":{"job":"coredns"},"value":[1791758467.427,"2"]},{"metric":{"job":"apiserver"},"value":[1791758467.427,"1"]}]}}

@@ -1,0 +1,7 @@
+run,durasi_burst_s,backlog_puncak_req,backlog_puncak_t_s,pulih_setelah_burst_s,durasi_degradasi_s,amplifikasi,cpu_rata2_120s_setelah_burst_pct,cpu_turun_bawah_50pct_setelah_burst_s,tunggu_median_req_saat_burst_s,tunggu_maks_s,req_burst_belum_selesai_akhir_jendela,p95_loadgen_maks_ms
+v2 r1,120,16280,300,196.0,316.0,2.63,96.0,227.0,72.0,141,0,3514.0
+v2 r2,120,15829,300,183.0,303.0,2.52,98.0,218.0,68.0,133,0,3427.0
+v2 r3,120,18968,300,,,,96.0,,104.0,208,0,5012.0
+v1 r1,120,15819,300,187.0,307.0,2.56,98.0,217.0,68.0,133,0,5007.0
+v1 r2,120,17754,300,263.0,383.0,3.19,97.0,293.0,87.0,178,0,5007.0
+v1 r3,120,15854,300,186.0,306.0,2.55,98.0,217.0,68.0,134,0,5030.0

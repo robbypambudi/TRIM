@@ -1,40 +1,40 @@
 
-=== Collect burst-20261011T230746Z-r1 (cpu-bound) ===
-Created: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/hasil/../cloud2023/kubernetes/research/cloud-dynamics-experiments/results/burst-20261011T230746Z-r1/combined.csv
-Metric directory: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/hasil/../cloud2023/kubernetes/research/cloud-dynamics-experiments/results/burst-20261011T230746Z-r1/metrics
+=== Collect burst-20261015T065304Z-r1 (cpu-bound) ===
+Created: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/hasil/../cloud2023/kubernetes/research/cloud-dynamics-experiments/results/burst-20261015T065304Z-r1/combined.csv
+Metric directory: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/hasil/../cloud2023/kubernetes/research/cloud-dynamics-experiments/results/burst-20261015T065304Z-r1/metrics
 
-=== Collect burst-20261011T234233Z-r2 (cpu-bound) ===
-Created: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/hasil/../cloud2023/kubernetes/research/cloud-dynamics-experiments/results/burst-20261011T234233Z-r2/combined.csv
-Metric directory: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/hasil/../cloud2023/kubernetes/research/cloud-dynamics-experiments/results/burst-20261011T234233Z-r2/metrics
+=== Collect burst-20261015T072637Z-r2 (cpu-bound) ===
+Created: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/hasil/../cloud2023/kubernetes/research/cloud-dynamics-experiments/results/burst-20261015T072637Z-r2/combined.csv
+Metric directory: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/hasil/../cloud2023/kubernetes/research/cloud-dynamics-experiments/results/burst-20261015T072637Z-r2/metrics
 
-=== Collect burst-20261012T001635Z-r3 (cpu-bound) ===
-Created: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/hasil/../cloud2023/kubernetes/research/cloud-dynamics-experiments/results/burst-20261012T001635Z-r3/combined.csv
-Metric directory: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/hasil/../cloud2023/kubernetes/research/cloud-dynamics-experiments/results/burst-20261012T001635Z-r3/metrics
+=== Collect burst-20261015T080224Z-r3 (cpu-bound) ===
+Created: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/hasil/../cloud2023/kubernetes/research/cloud-dynamics-experiments/results/burst-20261015T080224Z-r3/combined.csv
+Metric directory: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/hasil/../cloud2023/kubernetes/research/cloud-dynamics-experiments/results/burst-20261015T080224Z-r3/metrics
 
-=== Collect constant-20261011T224145Z-r0 (cpu-bound) ===
-Created: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/hasil/../cloud2023/kubernetes/research/cloud-dynamics-experiments/results/constant-20261011T224145Z-r0/combined.csv
-Metric directory: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/hasil/../cloud2023/kubernetes/research/cloud-dynamics-experiments/results/constant-20261011T224145Z-r0/metrics
+=== Collect constant-20261015T062912Z-r0 (cpu-bound) ===
+Created: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/hasil/../cloud2023/kubernetes/research/cloud-dynamics-experiments/results/constant-20261015T062912Z-r0/combined.csv
+Metric directory: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/hasil/../cloud2023/kubernetes/research/cloud-dynamics-experiments/results/constant-20261015T062912Z-r0/metrics
 
-=== Collect constant-20261011T224511Z-r1 (cpu-bound) ===
-Created: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/hasil/../cloud2023/kubernetes/research/cloud-dynamics-experiments/results/constant-20261011T224511Z-r1/combined.csv
-Metric directory: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/hasil/../cloud2023/kubernetes/research/cloud-dynamics-experiments/results/constant-20261011T224511Z-r1/metrics
+=== Collect constant-20261015T063058Z-r1 (cpu-bound) ===
+Created: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/hasil/../cloud2023/kubernetes/research/cloud-dynamics-experiments/results/constant-20261015T063058Z-r1/combined.csv
+Metric directory: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/hasil/../cloud2023/kubernetes/research/cloud-dynamics-experiments/results/constant-20261015T063058Z-r1/metrics
 
-=== Collect constant-20261011T231903Z-r2 (cpu-bound) ===
-Created: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/hasil/../cloud2023/kubernetes/research/cloud-dynamics-experiments/results/constant-20261011T231903Z-r2/combined.csv
-Metric directory: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/hasil/../cloud2023/kubernetes/research/cloud-dynamics-experiments/results/constant-20261011T231903Z-r2/metrics
+=== Collect constant-20261015T070421Z-r2 (cpu-bound) ===
+Created: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/hasil/../cloud2023/kubernetes/research/cloud-dynamics-experiments/results/constant-20261015T070421Z-r2/combined.csv
+Metric directory: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/hasil/../cloud2023/kubernetes/research/cloud-dynamics-experiments/results/constant-20261015T070421Z-r2/metrics
 
-=== Collect constant-20261011T235350Z-r3 (cpu-bound) ===
-Created: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/hasil/../cloud2023/kubernetes/research/cloud-dynamics-experiments/results/constant-20261011T235350Z-r3/combined.csv
-Metric directory: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/hasil/../cloud2023/kubernetes/research/cloud-dynamics-experiments/results/constant-20261011T235350Z-r3/metrics
+=== Collect constant-20261015T073753Z-r3 (cpu-bound) ===
+Created: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/hasil/../cloud2023/kubernetes/research/cloud-dynamics-experiments/results/constant-20261015T073753Z-r3/combined.csv
+Metric directory: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/hasil/../cloud2023/kubernetes/research/cloud-dynamics-experiments/results/constant-20261015T073753Z-r3/metrics
 
-=== Collect ramp-20261011T225128Z-r1 (cpu-bound) ===
-Created: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/hasil/../cloud2023/kubernetes/research/cloud-dynamics-experiments/results/ramp-20261011T225128Z-r1/combined.csv
-Metric directory: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/hasil/../cloud2023/kubernetes/research/cloud-dynamics-experiments/results/ramp-20261011T225128Z-r1/metrics
+=== Collect ramp-20261015T063715Z-r1 (cpu-bound) ===
+Created: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/hasil/../cloud2023/kubernetes/research/cloud-dynamics-experiments/results/ramp-20261015T063715Z-r1/combined.csv
+Metric directory: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/hasil/../cloud2023/kubernetes/research/cloud-dynamics-experiments/results/ramp-20261015T063715Z-r1/metrics
 
-=== Collect ramp-20261011T232519Z-r2 (cpu-bound) ===
-Created: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/hasil/../cloud2023/kubernetes/research/cloud-dynamics-experiments/results/ramp-20261011T232519Z-r2/combined.csv
-Metric directory: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/hasil/../cloud2023/kubernetes/research/cloud-dynamics-experiments/results/ramp-20261011T232519Z-r2/metrics
+=== Collect ramp-20261015T071038Z-r2 (cpu-bound) ===
+Created: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/hasil/../cloud2023/kubernetes/research/cloud-dynamics-experiments/results/ramp-20261015T071038Z-r2/combined.csv
+Metric directory: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/hasil/../cloud2023/kubernetes/research/cloud-dynamics-experiments/results/ramp-20261015T071038Z-r2/metrics
 
-=== Collect ramp-20261012T000014Z-r3 (cpu-bound) ===
-Created: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/hasil/../cloud2023/kubernetes/research/cloud-dynamics-experiments/results/ramp-20261012T000014Z-r3/combined.csv
-Metric directory: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/hasil/../cloud2023/kubernetes/research/cloud-dynamics-experiments/results/ramp-20261012T000014Z-r3/metrics
+=== Collect ramp-20261015T074411Z-r3 (cpu-bound) ===
+Created: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/hasil/../cloud2023/kubernetes/research/cloud-dynamics-experiments/results/ramp-20261015T074411Z-r3/combined.csv
+Metric directory: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/hasil/../cloud2023/kubernetes/research/cloud-dynamics-experiments/results/ramp-20261015T074411Z-r3/metrics

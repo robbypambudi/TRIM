@@ -1,0 +1,62 @@
+skenario=scenarios/f1-ramp-4pod.env urutan=A1:1 A3:1 A3:2 A1:2 mulai=2026-10-20T00:49:13Z
+== f1-ramp-4pod-A1-20261020T004913Z-r1
+Pod agregasi baru: 4 replika
+mode=A1
+Warm-up 30s @ 5 RPS
+Pengukuran mulai 1792457420 (ramp, 420s, 2000 worker)
+Menunggu server tenang (request zombie habis)
+detik_sampai_tenang=16
+Cool-down 20s
+ suara_unggahan | total_nasional | jumlah_provinsi | delta_tertunda 
+----------------+----------------+-----------------+----------------
+       15322495 |       15322495 |        15322495 |              0
+
+Created: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/my-experiment/results/f1-ramp-4pod-A1-20261020T004913Z-r1/combined.csv
+Metric directory: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/my-experiment/results/f1-ramp-4pod-A1-20261020T004913Z-r1/metrics
+Selesai: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/my-experiment/results/f1-ramp-4pod-A1-20261020T004913Z-r1
+== f1-ramp-4pod-A3-20261020T005908Z-r1
+Pod agregasi baru: 4 replika
+mode=A3
+Warm-up 30s @ 5 RPS
+Pengukuran mulai 1792458016 (ramp, 420s, 2000 worker)
+Menunggu server tenang (request zombie habis)
+detik_sampai_tenang=31
+Cool-down 20s
+ suara_unggahan | total_nasional | jumlah_provinsi | delta_tertunda 
+----------------+----------------+-----------------+----------------
+       25312023 |       25312023 |        25312023 |              0
+
+Created: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/my-experiment/results/f1-ramp-4pod-A3-20261020T005908Z-r1/combined.csv
+Metric directory: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/my-experiment/results/f1-ramp-4pod-A3-20261020T005908Z-r1/metrics
+Selesai: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/my-experiment/results/f1-ramp-4pod-A3-20261020T005908Z-r1
+== f1-ramp-4pod-A3-20261020T010834Z-r2
+Pod agregasi baru: 4 replika
+mode=A3
+Warm-up 30s @ 5 RPS
+Pengukuran mulai 1792458581 (ramp, 420s, 2000 worker)
+Menunggu server tenang (request zombie habis)
+detik_sampai_tenang=26
+Cool-down 20s
+ suara_unggahan | total_nasional | jumlah_provinsi | delta_tertunda 
+----------------+----------------+-----------------+----------------
+       25726621 |       25726621 |        25726621 |              0
+
+Created: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/my-experiment/results/f1-ramp-4pod-A3-20261020T010834Z-r2/combined.csv
+Metric directory: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/my-experiment/results/f1-ramp-4pod-A3-20261020T010834Z-r2/metrics
+Selesai: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/my-experiment/results/f1-ramp-4pod-A3-20261020T010834Z-r2
+== f1-ramp-4pod-A1-20261020T011755Z-r2
+Pod agregasi baru: 4 replika
+mode=A1
+Warm-up 30s @ 5 RPS
+Pengukuran mulai 1792459142 (ramp, 420s, 2000 worker)
+Menunggu server tenang (request zombie habis)
+detik_sampai_tenang=16
+Cool-down 20s
+ suara_unggahan | total_nasional | jumlah_provinsi | delta_tertunda 
+----------------+----------------+-----------------+----------------
+       15162742 |       15162742 |        15162742 |              0
+
+Created: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/my-experiment/results/f1-ramp-4pod-A1-20261020T011755Z-r2/combined.csv
+Metric directory: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/my-experiment/results/f1-ramp-4pod-A1-20261020T011755Z-r2/metrics
+Selesai: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/my-experiment/results/f1-ramp-4pod-A1-20261020T011755Z-r2
+selesai=2026-10-20T01:27:48Z

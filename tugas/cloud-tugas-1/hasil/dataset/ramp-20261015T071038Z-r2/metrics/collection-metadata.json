@@ -1,0 +1,75 @@
+{
+  "experiment_id": "ramp-20261015T071038Z-r2",
+  "application": "cpu-bound",
+  "namespace": "cloud-dynamics",
+  "prometheus_url": "http://prometheus.127.0.0.1.sslip.io:8080",
+  "start_epoch": 1792048268.0,
+  "end_epoch": 1792049150.0,
+  "step": 1.0,
+  "metrics": {
+    "CPU_USAGE": {
+      "status": "ok",
+      "rows": 1770
+    },
+    "CPU_THROTTLED": {
+      "status": "ok",
+      "rows": 0
+    },
+    "MEMORY_WORKING_SET": {
+      "status": "ok",
+      "rows": 1766
+    },
+    "NETWORK_RX": {
+      "status": "ok",
+      "rows": 1766
+    },
+    "NETWORK_TX": {
+      "status": "ok",
+      "rows": 1766
+    },
+    "RESTARTS": {
+      "status": "ok",
+      "rows": 1766
+    },
+    "READY_PODS": {
+      "status": "ok",
+      "rows": 883
+    },
+    "LINKERD_REQUEST_RATE": {
+      "status": "ok",
+      "rows": 0
+    },
+    "LINKERD_SUCCESS_RATE": {
+      "status": "ok",
+      "rows": 0
+    },
+    "LINKERD_LATENCY_P95": {
+      "status": "ok",
+      "rows": 0
+    },
+    "CPU_USAGE_45S": {
+      "status": "ok",
+      "rows": 1766
+    },
+    "CPU_THROTTLED_RATIO": {
+      "status": "ok",
+      "rows": 1766
+    },
+    "CPU_PRESSURE_WAITING": {
+      "status": "ok",
+      "rows": 1766
+    },
+    "INGRESS_RPS": {
+      "status": "ok",
+      "rows": 883
+    },
+    "INGRESS_5XX_RPS": {
+      "status": "ok",
+      "rows": 0
+    },
+    "INGRESS_LATENCY_P95": {
+      "status": "ok",
+      "rows": 883
+    }
+  }
+}

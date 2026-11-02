@@ -1,25 +1,49 @@
-Sun Oct 11 22:41:35 UTC 2026
+Thu Oct 15 06:29:11 UTC 2026
+NAME                    STATUS   ROLES           AGE     VERSION   INTERNAL-IP   EXTERNAL-IP   OS-IMAGE                       KERNEL-VERSION                              CONTAINER-RUNTIME
+mylab99-control-plane   Ready    control-plane   2m57s   v1.37.0   172.18.0.5    <none>        Debian GNU/Linux 13 (trixie)   6.18.54.1-microsoft-standard-WSL2 (amd64)   containerd://2.3.4
+mylab99-worker          Ready    <none>          2m47s   v1.37.0   172.18.0.4    <none>        Debian GNU/Linux 13 (trixie)   6.18.54.1-microsoft-standard-WSL2 (amd64)   containerd://2.3.4
+mylab99-worker2         Ready    <none>          2m47s   v1.37.0   172.18.0.3    <none>        Debian GNU/Linux 13 (trixie)   6.18.54.1-microsoft-standard-WSL2 (amd64)   containerd://2.3.4
+mylab99-worker3         Ready    <none>          2m47s   v1.37.0   172.18.0.2    <none>        Debian GNU/Linux 13 (trixie)   6.18.54.1-microsoft-standard-WSL2 (amd64)   containerd://2.3.4
+NAMESPACE            NAME                                                     READY   STATUS      RESTARTS   AGE     IP           NODE                    NOMINATED NODE   READINESS GATES
+cloud-dynamics       cpu-bound-7745799ccf-4s4wd                               1/1     Running     0          36s     10.244.1.4   mylab99-worker2         <none>           <none>
+cloud-dynamics       cpu-bound-7745799ccf-n8555                               1/1     Running     0          36s     10.244.3.4   mylab99-worker          <none>           <none>
+cloud-dynamics       stateless-api-5ffd76bdc7-56kbq                           1/1     Running     0          5s      10.244.1.5   mylab99-worker2         <none>           <none>
+cloud-dynamics       stateless-api-5ffd76bdc7-mzbz6                           1/1     Running     0          5s      10.244.3.5   mylab99-worker          <none>           <none>
+ingress-nginx        ingress-nginx-admission-create-5qghw                     0/1     Completed   0          2m46s   10.244.2.2   mylab99-worker3         <none>           <none>
+ingress-nginx        ingress-nginx-admission-patch-frbp4                      0/1     Completed   0          2m46s   10.244.2.3   mylab99-worker3         <none>           <none>
+ingress-nginx        ingress-nginx-controller-5c7dbcf78c-9mpsz                1/1     Running     0          2m46s   10.244.0.5   mylab99-control-plane   <none>           <none>
+kube-system          coredns-559f6c778d-6rdp7                                 1/1     Running     0          2m49s   10.244.0.2   mylab99-control-plane   <none>           <none>
+kube-system          coredns-559f6c778d-dg7dp                                 1/1     Running     0          2m49s   10.244.0.4   mylab99-control-plane   <none>           <none>
+kube-system          etcd-mylab99-control-plane                               1/1     Running     0          2m57s   172.18.0.5   mylab99-control-plane   <none>           <none>
+kube-system          kindnet-6hngm                                            1/1     Running     0          2m48s   172.18.0.2   mylab99-worker3         <none>           <none>
+kube-system          kindnet-cnf7k                                            1/1     Running     0          2m50s   172.18.0.5   mylab99-control-plane   <none>           <none>
+kube-system          kindnet-d25jd                                            1/1     Running     0          2m48s   172.18.0.4   mylab99-worker          <none>           <none>
+kube-system          kindnet-zsvl9                                            1/1     Running     0          2m48s   172.18.0.3   mylab99-worker2         <none>           <none>
+kube-system          kube-apiserver-mylab99-control-plane                     1/1     Running     0          2m57s   172.18.0.5   mylab99-control-plane   <none>           <none>
+kube-system          kube-controller-manager-mylab99-control-plane            1/1     Running     0          2m56s   172.18.0.5   mylab99-control-plane   <none>           <none>
+kube-system          kube-proxy-lwv24                                         1/1     Running     0          2m48s   172.18.0.2   mylab99-worker3         <none>           <none>
+kube-system          kube-proxy-lxnrr                                         1/1     Running     0          2m48s   172.18.0.3   mylab99-worker2         <none>           <none>
+kube-system          kube-proxy-rtp4t                                         1/1     Running     0          2m48s   172.18.0.4   mylab99-worker          <none>           <none>
+kube-system          kube-proxy-x8r2q                                         1/1     Running     0          2m50s   172.18.0.5   mylab99-control-plane   <none>           <none>
+kube-system          kube-scheduler-mylab99-control-plane                     1/1     Running     0          2m56s   172.18.0.5   mylab99-control-plane   <none>           <none>
+local-path-storage   local-path-provisioner-75f7fc7dc5-f8w6n                  1/1     Running     0          2m49s   10.244.0.3   mylab99-control-plane   <none>           <none>
+monitoring           alertmanager-monitoring-kube-prometheus-alertmanager-0   2/2     Running     0          104s    10.244.3.2   mylab99-worker          <none>           <none>
+monitoring           monitoring-grafana-7864cddf6c-x5mlz                      3/3     Running     0          97s     10.244.2.9   mylab99-worker3         <none>           <none>
+monitoring           monitoring-kube-prometheus-operator-6d4996549b-cfl9g     1/1     Running     0          117s    10.244.2.5   mylab99-worker3         <none>           <none>
+monitoring           monitoring-kube-state-metrics-78fd56fc4b-g9xzn           1/1     Running     0          117s    10.244.1.2   mylab99-worker2         <none>           <none>
+monitoring           monitoring-prometheus-node-exporter-8d5pl                1/1     Running     0          117s    172.18.0.2   mylab99-worker3         <none>           <none>
+monitoring           monitoring-prometheus-node-exporter-jt2xr                1/1     Running     0          117s    172.18.0.4   mylab99-worker          <none>           <none>
+monitoring           monitoring-prometheus-node-exporter-lfffz                1/1     Running     0          117s    172.18.0.3   mylab99-worker2         <none>           <none>
+monitoring           monitoring-prometheus-node-exporter-wbldq                1/1     Running     0          117s    172.18.0.5   mylab99-control-plane   <none>           <none>
+monitoring           prometheus-monitoring-kube-prometheus-prometheus-0       2/2     Running     0          104s    10.244.2.7   mylab99-worker3         <none>           <none>
 NAME                            READY   UP-TO-DATE   AVAILABLE   AGE   CONTAINERS      IMAGES                                SELECTOR
-deployment.apps/cpu-bound       2/2     2            2           11s   cpu-bound       cloud-dynamics/cpu-bound:latest       app=cpu-bound
+deployment.apps/cpu-bound       2/2     2            2           37s   cpu-bound       cloud-dynamics/cpu-bound:latest       app=cpu-bound
 deployment.apps/stateless-api   2/2     2            2           5s    stateless-api   cloud-dynamics/stateless-api:latest   app=stateless-api
 
-NAME                                 READY   STATUS    RESTARTS   AGE   IP           NODE              NOMINATED NODE   READINESS GATES
-pod/cpu-bound-7745799ccf-rtg7q       1/1     Running   0          11s   10.244.2.5   mylab99-worker    <none>           <none>
-pod/cpu-bound-7745799ccf-s4vbp       1/1     Running   0          11s   10.244.3.4   mylab99-worker2   <none>           <none>
-pod/stateless-api-5ffd76bdc7-wbg97   1/1     Running   0          5s    10.244.2.6   mylab99-worker    <none>           <none>
-pod/stateless-api-5ffd76bdc7-zv6jd   1/1     Running   0          5s    10.244.3.5   mylab99-worker2   <none>           <none>
+NAME                    TYPE        CLUSTER-IP      EXTERNAL-IP   PORT(S)    AGE   SELECTOR
+service/cpu-bound       ClusterIP   10.96.99.137    <none>        8080/TCP   37s   app=cpu-bound
+service/stateless-api   ClusterIP   10.96.140.184   <none>        8080/TCP   5s    app=stateless-api
 
-NAME                    TYPE        CLUSTER-IP    EXTERNAL-IP   PORT(S)    AGE   SELECTOR
-service/cpu-bound       ClusterIP   10.96.65.16   <none>        8080/TCP   11s   app=cpu-bound
-service/stateless-api   ClusterIP   10.96.73.17   <none>        8080/TCP   5s    app=stateless-api
-
-NAME                                      CLASS   HOSTS                              ADDRESS   PORTS   AGE
-ingress.networking.k8s.io/cpu-bound       nginx   cpu-bound.127.0.0.1.sslip.io                 80      11s
-ingress.networking.k8s.io/stateless-api   nginx   stateless-api.127.0.0.1.sslip.io             80      5s
---- smoke test
-GET http://cpu-bound.127.0.0.1.sslip.io:8080/
-{"application":"cpu-bound","elapsed_ms":6.284727999968709,"work":15000}
-
-GET http://stateless-api.127.0.0.1.sslip.io:8080/
-{"application":"stateless-api","status":"ok","ts":1791758495.8505728,"versi":"0.0.2"}
-
+NAME                                      CLASS   HOSTS                              ADDRESS     PORTS   AGE
+ingress.networking.k8s.io/cpu-bound       nginx   cpu-bound.127.0.0.1.sslip.io       localhost   80      36s
+ingress.networking.k8s.io/stateless-api   nginx   stateless-api.127.0.0.1.sslip.io               80      4s

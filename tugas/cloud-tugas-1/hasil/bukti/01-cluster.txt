@@ -1,14 +1,79 @@
-Sun Oct 11 22:39:33 UTC 2026
+Deleting cluster "mylab99" ...
+Deleted nodes: ["mylab99-control-plane" "mylab99-worker3" "mylab99-worker" "mylab99-worker2"]
+Thu Oct 15 06:26:00 UTC 2026
 kind v0.33.0 go1.26.7 linux/amd64
+
+=== Set HOST_IP lokal di supporting/variables.sh (asli: 10.28.84.254) ===
+
+=== Buat cluster (1 control-plane + 3 worker) ===
+Creating cluster "mylab99" ...
+ • Ensuring node image (kindest/node:v1.37.0) 🖼️  ...
+ ✓ Ensuring node image (kindest/node:v1.37.0) 🖼️
+ • Preparing nodes 📦 📦 📦 📦   ...
+ ✓ Preparing nodes 📦 📦 📦 📦 
+ • Writing configuration 📜  ...
+ ✓ Writing configuration 📜
+ • Starting control-plane 🕹️  ...
+ ✓ Starting control-plane 🕹️
+ • Installing CNI 🔌  ...
+ ✓ Installing CNI 🔌
+ • Installing StorageClass 💾  ...
+ ✓ Installing StorageClass 💾
+ • Joining worker nodes 🚜  ...
+ ✓ Joining worker nodes 🚜
+Set kubectl context to "kind-mylab99"
+You can now use your cluster with:
+
+kubectl cluster-info --context kind-mylab99
+
+Have a question, bug, or feature request? Let us know! https://kind.sigs.k8s.io/#community 🙂
+Set kubectl context to "kind-mylab99"
+NAME                    STATUS     ROLES           AGE   VERSION
+mylab99-control-plane   NotReady   control-plane   11s   v1.37.0
+mylab99-worker          NotReady   <none>          1s    v1.37.0
+mylab99-worker2         NotReady   <none>          1s    v1.37.0
+mylab99-worker3         NotReady   <none>          1s    v1.37.0
+
+=== Ingress nginx ===
+installing INGRESS ====
+namespace/ingress-nginx created
+serviceaccount/ingress-nginx created
+serviceaccount/ingress-nginx-admission created
+role.rbac.authorization.k8s.io/ingress-nginx created
+role.rbac.authorization.k8s.io/ingress-nginx-admission created
+clusterrole.rbac.authorization.k8s.io/ingress-nginx created
+clusterrole.rbac.authorization.k8s.io/ingress-nginx-admission created
+rolebinding.rbac.authorization.k8s.io/ingress-nginx created
+rolebinding.rbac.authorization.k8s.io/ingress-nginx-admission created
+clusterrolebinding.rbac.authorization.k8s.io/ingress-nginx created
+clusterrolebinding.rbac.authorization.k8s.io/ingress-nginx-admission created
+configmap/ingress-nginx-controller created
+service/ingress-nginx-controller created
+service/ingress-nginx-controller-admission created
+service/ingress-nginx-controller-metrics created
+deployment.apps/ingress-nginx-controller created
+job.batch/ingress-nginx-admission-create created
+job.batch/ingress-nginx-admission-patch created
+ingressclass.networking.k8s.io/nginx created
+networkpolicy.networking.k8s.io/ingress-nginx-admission created
+validatingwebhookconfiguration.admissionregistration.k8s.io/ingress-nginx-admission created
+installing  gateway api=====
+customresourcedefinition.apiextensions.k8s.io/backendtlspolicies.gateway.networking.k8s.io created
+customresourcedefinition.apiextensions.k8s.io/gatewayclasses.gateway.networking.k8s.io created
+customresourcedefinition.apiextensions.k8s.io/gateways.gateway.networking.k8s.io created
+customresourcedefinition.apiextensions.k8s.io/grpcroutes.gateway.networking.k8s.io created
+customresourcedefinition.apiextensions.k8s.io/httproutes.gateway.networking.k8s.io created
+customresourcedefinition.apiextensions.k8s.io/listenersets.gateway.networking.k8s.io created
+customresourcedefinition.apiextensions.k8s.io/referencegrants.gateway.networking.k8s.io created
+customresourcedefinition.apiextensions.k8s.io/tlsroutes.gateway.networking.k8s.io created
+validatingadmissionpolicy.admissionregistration.k8s.io/safe-upgrades.gateway.networking.k8s.io created
+validatingadmissionpolicybinding.admissionregistration.k8s.io/safe-upgrades.gateway.networking.k8s.io created
+pod/ingress-nginx-controller-5c7dbcf78c-9mpsz condition met
+NAME                    STATUS   ROLES           AGE   VERSION   INTERNAL-IP   EXTERNAL-IP   OS-IMAGE                       KERNEL-VERSION                              CONTAINER-RUNTIME
+mylab99-control-plane   Ready    control-plane   47s   v1.37.0   172.18.0.5    <none>        Debian GNU/Linux 13 (trixie)   6.18.54.1-microsoft-standard-WSL2 (amd64)   containerd://2.3.4
+mylab99-worker          Ready    <none>          37s   v1.37.0   172.18.0.4    <none>        Debian GNU/Linux 13 (trixie)   6.18.54.1-microsoft-standard-WSL2 (amd64)   containerd://2.3.4
+mylab99-worker2         Ready    <none>          37s   v1.37.0   172.18.0.3    <none>        Debian GNU/Linux 13 (trixie)   6.18.54.1-microsoft-standard-WSL2 (amd64)   containerd://2.3.4
+mylab99-worker3         Ready    <none>          37s   v1.37.0   172.18.0.2    <none>        Debian GNU/Linux 13 (trixie)   6.18.54.1-microsoft-standard-WSL2 (amd64)   containerd://2.3.4
 Client Version: v1.37.1
 Kustomize Version: v5.8.1
 Server Version: v1.37.0
-NAME                    STATUS   ROLES           AGE   VERSION   INTERNAL-IP   EXTERNAL-IP   OS-IMAGE                       KERNEL-VERSION                              CONTAINER-RUNTIME
-mylab99-control-plane   Ready    control-plane   58s   v1.37.0   172.18.0.5    <none>        Debian GNU/Linux 13 (trixie)   6.18.40.1-microsoft-standard-WSL2 (amd64)   containerd://2.3.4
-mylab99-worker          Ready    <none>          47s   v1.37.0   172.18.0.2    <none>        Debian GNU/Linux 13 (trixie)   6.18.40.1-microsoft-standard-WSL2 (amd64)   containerd://2.3.4
-mylab99-worker2         Ready    <none>          47s   v1.37.0   172.18.0.4    <none>        Debian GNU/Linux 13 (trixie)   6.18.40.1-microsoft-standard-WSL2 (amd64)   containerd://2.3.4
-mylab99-worker3         Ready    <none>          47s   v1.37.0   172.18.0.3    <none>        Debian GNU/Linux 13 (trixie)   6.18.40.1-microsoft-standard-WSL2 (amd64)   containerd://2.3.4
-NAME                                        READY   STATUS      RESTARTS      AGE   IP           NODE                    NOMINATED NODE   READINESS GATES
-ingress-nginx-admission-create-468lx        0/1     Completed   0             34s   10.244.2.2   mylab99-worker          <none>           <none>
-ingress-nginx-admission-patch-d6lck         0/1     Completed   2 (29s ago)   34s   10.244.1.2   mylab99-worker3         <none>           <none>
-ingress-nginx-controller-5c7dbcf78c-8qzjd   1/1     Running     0             34s   10.244.0.5   mylab99-control-plane   <none>           <none>

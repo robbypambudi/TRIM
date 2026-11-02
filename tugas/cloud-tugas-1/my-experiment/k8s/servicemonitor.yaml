@@ -1,0 +1,11 @@
+# Label release: monitoring wajib agar dipilih Prometheus dari kube-prometheus-stack.
+apiVersion: monitoring.coreos.com/v1
+kind: ServiceMonitor
+metadata:
+  name: rekap-suara
+  namespace: rekap-suara
+  labels: {release: monitoring}
+spec:
+  selector: {matchLabels: {app.kubernetes.io/part-of: rekap-suara}}
+  endpoints:
+  - {port: http, path: /metrics, interval: 5s}

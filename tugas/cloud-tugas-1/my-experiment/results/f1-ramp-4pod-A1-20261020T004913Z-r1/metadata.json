@@ -1,0 +1,29 @@
+{
+  "experiment_id": "f1-ramp-4pod-A1-20261020T004913Z-r1",
+  "profile": "ramp",
+  "scenario": "f1-ramp-4pod",
+  "mode": "A1",
+  "target_url": "http://rekap.127.0.0.1.sslip.io:8080/unggah",
+  "host_ip": "127.0.0.1",
+  "measurement_start_epoch": 1792457420,
+  "measurement_end_epoch": 1792457902,
+  "sample_interval_seconds": 1.0,
+  "warmup_seconds": 30,
+  "cooldown_seconds": 20,
+  "replicate": 1,
+  "loadgen_workers": 2000,
+  "detik_sampai_tenang": 16,
+  "application": {
+    "name": "rekap-suara",
+    "architecture": "agregasi-A1",
+    "replicas": "agregasi=4, flusher=1, postgres=1",
+    "cpu_request": "100m (postgres 500m)",
+    "cpu_limit": "500m (postgres 2)",
+    "memory_request": "64Mi (postgres 256Mi)",
+    "memory_limit": "256Mi (postgres 1Gi)"
+  },
+  "runtime": {
+    "python": "3.14.4",
+    "platform": "Linux-6.18.54.1-microsoft-standard-WSL2-x86_64-with-glibc2.43"
+  }
+}

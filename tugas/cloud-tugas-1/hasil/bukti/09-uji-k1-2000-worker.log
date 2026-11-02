@@ -1,0 +1,30 @@
+[2026-10-16 10:50:17] restart cpu-bound
+deployment.apps/cpu-bound restarted
+Waiting for deployment "cpu-bound" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "cpu-bound" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "cpu-bound" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "cpu-bound" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "cpu-bound" rollout to finish: 1 old replicas are pending termination...
+deployment "cpu-bound" successfully rolled out
+[2026-10-16 10:50:48] burst, workers 2000
+Experiment ID : burst-20261016T035048Z-r1
+Profile       : burst
+Target        : http://cpu-bound.127.0.0.1.sslip.io:8080/
+Result        : /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/cloud2023/kubernetes/research/cloud-dynamics-experiments/results/burst-20261016T035048Z-r1
+Target: http://cpu-bound.127.0.0.1.sslip.io:8080/
+OK: target is reachable.
+Warm-up: 30s at 5 RPS
+Measurement starts: 1792122679
+Measurement ends: 1792123279
+Cool-down: 15s
+Completed: burst-20261016T035048Z-r1
+Measurement window: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/cloud2023/kubernetes/research/cloud-dynamics-experiments/results/burst-20261016T035048Z-r1/measurement-window.env
+[2026-10-16 11:01:34] collect /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/hasil/../cloud2023/kubernetes/research/cloud-dynamics-experiments/results/burst-20261016T035048Z-r1
+Created: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/hasil/../cloud2023/kubernetes/research/cloud-dynamics-experiments/results/burst-20261016T035048Z-r1/combined.csv
+Metric directory: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/hasil/../cloud2023/kubernetes/research/cloud-dynamics-experiments/results/burst-20261016T035048Z-r1/metrics
+NAME                             READY   STATUS    RESTARTS   AGE   IP            NODE              NOMINATED NODE   READINESS GATES
+cpu-bound-cd54dcf4d-4n95h        1/1     Running   0          11m   10.244.3.15   mylab99-worker    <none>           <none>
+cpu-bound-cd54dcf4d-xtrgq        1/1     Running   0          11m   10.244.1.15   mylab99-worker2   <none>           <none>
+stateless-api-5ffd76bdc7-56kbq   1/1     Running   0          21h   10.244.1.5    mylab99-worker2   <none>           <none>
+stateless-api-5ffd76bdc7-mzbz6   1/1     Running   0          21h   10.244.3.5    mylab99-worker    <none>           <none>
+[2026-10-16 11:01:34] SELESAI /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/hasil/../cloud2023/kubernetes/research/cloud-dynamics-experiments/results/burst-20261016T035048Z-r1

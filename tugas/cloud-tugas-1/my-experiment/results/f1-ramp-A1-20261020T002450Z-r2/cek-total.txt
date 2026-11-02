@@ -1,0 +1,4 @@
+ suara_unggahan | total_nasional | jumlah_provinsi | delta_tertunda 
+----------------+----------------+-----------------+----------------
+        5997965 |        5997671 |         5997671 |              0
+

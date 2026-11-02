@@ -1,0 +1,50 @@
+
+## jeda metrik (burst, detik setelah t=180)
+  run  p95_client_100ms_s  ingress_rps_60_s  throttle_5pct_s  cpu_50pct_naik_s  cpu_90pct_naik_s
+v2 r1                   1                11               11                24                34
+v2 r2                   1                 9               10                23                35
+v2 r3                   1                11                6                23                37
+v1 r1                   1                 9                9                23                43
+v1 r2                   1                12               12                25                46
+v1 r3                   1                11                8                24                39
+
+## ramp: sinyal vs knee
+  run  knee_t_s  beban_knee_rps  throttle_5pct_t_s  throttle_5pct_lead_s  throttle_25pct_t_s  throttle_25pct_lead_s  cpu_70pct_t_s  cpu_70pct_lead_s  cpu_90pct_t_s  cpu_90pct_lead_s  cpu_98pct_t_s  cpu_98pct_lead_s  cpu_pct_saat_throttle_5pct  beban_saat_throttle_5pct
+v2 r1       231           121.7                184                    47                 227                      4            190                41            239                -8            263               -32                        69.0                      98.9
+v2 r2       235           123.6                183                    52                 230                      5            190                45            237                -2            259               -24                        61.0                      98.5
+v2 r3       181            97.5                118                    63                 192                    -11            174                 7            204               -23            212               -31                        53.0                      67.0
+v1 r1       234           123.1                180                    54                 217                     17            190                44            237                -3            257               -23                        68.0                      97.0
+v1 r2       231           121.7                170                    61                 221                     10            178                53            238                -7            256               -25                        58.0                      92.2
+v1 r3       229           120.7                183                    46                 216                     13            183                46            234                -5            249               -20                        71.0                      98.5
+
+## burst: amplifikasi
+  run  durasi_burst_s  backlog_puncak_req  backlog_puncak_t_s  pulih_setelah_burst_s  durasi_degradasi_s  amplifikasi  cpu_rata2_120s_setelah_burst_pct  cpu_turun_bawah_50pct_setelah_burst_s  tunggu_median_req_saat_burst_s  tunggu_maks_s  req_burst_belum_selesai_akhir_jendela  p95_loadgen_maks_ms
+v2 r1             120               16280                 300                  196.0               316.0         2.63                              96.0                                  227.0                            72.0            141                                      0               3514.0
+v2 r2             120               15829                 300                  183.0               303.0         2.52                              98.0                                  218.0                            68.0            133                                      0               3427.0
+v2 r3             120               18968                 300                    NaN                 NaN          NaN                              96.0                                    NaN                           104.0            208                                      0               5012.0
+v1 r1             120               15819                 300                  187.0               307.0         2.56                              98.0                                  217.0                            68.0            133                                      0               5007.0
+v1 r2             120               17754                 300                  263.0               383.0         3.19                              97.0                                  293.0                            87.0            178                                      0               5007.0
+v1 r3             120               15854                 300                  186.0               306.0         2.55                              98.0                                  217.0                            68.0            134                                      0               5030.0
+
+## kapasitas saat jenuh / fase stabil
+           run   profil  jenuh  throughput_rps  cpu_core  cpu_ms_per_req  gagal_pct  ingress_rps  psi_waiting
+   v2 burst r1    burst   True           114.3     0.956            8.37       0.12        114.2        0.100
+   v2 burst r2    burst   True           117.8     0.958            8.13       0.00        118.0        0.108
+   v2 burst r3    burst   True            91.3     0.943           10.33       0.04         91.8        0.107
+v2 constant r1 constant  False           100.0     0.773            7.73       0.00        100.1        0.007
+v2 constant r2 constant  False           100.0     0.770            7.70       0.00         99.7        0.007
+v2 constant r3 constant  False           100.0     0.778            7.78       0.00        100.0        0.007
+    v2 ramp r1     ramp   True           120.2     0.972            8.09       0.37        120.7        0.086
+    v2 ramp r2     ramp   True           117.3     0.979            8.34       1.34        118.9        0.085
+    v2 ramp r3     ramp   True            96.9     0.965            9.96       4.42         98.1        0.115
+   v1 burst r1    burst   True           117.6     0.952            8.10       0.59        118.3        0.104
+   v1 burst r2    burst   True           101.4     0.968            9.54       0.31        102.3        0.111
+   v1 burst r3    burst   True           117.7     0.959            8.15       0.13        118.0        0.087
+v1 constant r1 constant  False           100.0     0.775            7.75       0.00        100.0        0.005
+v1 constant r2 constant  False           100.0     0.789            7.89       0.00        100.0        0.008
+v1 constant r3 constant   True            97.6     0.977           10.01       0.84         98.5        0.109
+    v1 ramp r1     ramp   True           113.1     0.973            8.60       2.83        117.1        0.087
+    v1 ramp r2     ramp   True           108.3     0.975            9.01       2.42        115.3        0.091
+    v1 ramp r3     ramp   True           114.2     0.967            8.47       0.37        115.1        0.100
+
+lag yang dipakai untuk menggeser metrik Prometheus di kurva ramp: 24 s
