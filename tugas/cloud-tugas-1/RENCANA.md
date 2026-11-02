@@ -107,6 +107,12 @@ Topik (20 Okt 2026): *Bottleneck-Aware Kubernetes Autoscaling for Interdependent
 - [ ] I5. Fase 3: E1–E4 (43 run)
 - [ ] I6. Fase 4: analisis; Fase 5: revisi laporan + slide
 
+## Checklist — BAGIAN 4 (presentasi)
+- [x] P1. Review kritis sebelum slide → `hasil/REVIEW-KRITIS-SLIDE.md` (2 Nov 2026)
+- [x] P2. Deck gaya ITS 21 slide (12 butir inti + 8b, lampiran A–C) → `hasil/Presentasi-Tugas1-Cloud.pptx`; build ulang: `hasil/slide/buat_grafik.py` lalu `buat_deck.py`
+- [ ] P3. (pengguna) Isi nama & NRP anggota 2; lampirkan template ITS asli bila ingin logo/footer resmi
+- [ ] P4. (pengguna) Screenshot Grafana untuk butir 2 (opsional, masih F3)
+
 ## Bagian 3–4 (nanti)
 - Bagian 3: peneliti mencari literatur pendukung research problem (autoscaling, burst detection, dsb.).
 - Bagian 4: penulis menyusun 12 slide mengikuti struktur soal.
