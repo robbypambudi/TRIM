@@ -4,6 +4,8 @@ Folder ini menampung **semua** eksperimen untuk topik:
 
 > *Bottleneck-Aware Kubernetes Autoscaling for Interdependent Microservices under Workload Bursts in Hierarchical Vote Tabulation Systems*
 
+**Pembaruan (9 Nov 2026):** studi kasus diganti ke DeathStarBench Hotel Reservation dengan FIRM (Qiu et al., 2020) sebagai referensi utama; lihat `DESAIN-FIRM-hotel.md`. Bagian di bawah adalah riwayat studi kasus rekap suara.
+
 **Status (20 Okt 2026):** Fase 0 (setup) selesai. Fase 1 (uji kelayakan A1 vs A3) selesai dengan keputusan **GO**; hasilnya ada di `CATATAN-FASE1.md`. Desain lengkap ada di `DESAIN.md`.
 
 ## Aturan folder

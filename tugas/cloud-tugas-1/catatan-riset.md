@@ -39,7 +39,7 @@
 | Sinyal pemicu | Nguyen et al. (2020) ✅ | HPA dengan *Prometheus Custom Metrics* bereaksi lebih cepat dan menambah replika lebih banyak daripada *Resource Metrics*, tetapi menghasilkan lebih banyak request gagal tanpa *readiness probe*; metrik HTTP request saja menghasilkan ±½ kegagalan dibanding request + CPU | **Prior art langsung** untuk "RPS vs CPU sebagai pemicu HPA" |
 | | Wang et al. (2024), Autothrottle ✅ | Throttle ratio sebagai target performa per layanan; **skala vertikal** (kuota CFS), kontrol tiap ±1 s | **Prior art langsung** untuk throttle sebagai sinyal |
 | | Knative KPA docs ✅ | *Stable window* 60 s + *panic window* 10% (6 s); *panic* jika trafik ≥ 200% kapasitas replika; metrik concurrency/RPS | **Prior art produksi** untuk deteksi burst cepat berbasis request |
-| | Qiu et al. (2020) FIRM; Zhang et al. (2021) Sinan ◐ | Manajemen resource berbasis ML untuk SLO microservices | Pendekatan yang lebih berat (ML); di luar cakupan |
+| | Qiu et al. (2020) FIRM ✅ (lihat §I); Zhang et al. (2021) Sinan ◐ | Manajemen resource berbasis ML untuk SLO microservices | FIRM menjadi referensi utama (9 Nov 2026); Sinan tetap pembanding |
 | Pengukuran | Schroeder et al. (2006) ◐ | Model *open* vs *closed* memberi perilaku sangat berbeda | Membenarkan loadgen *open-loop* untuk burst |
 | | Tene (2013) ◐ (presentasi) | *Coordinated omission* | Koreksi p95 loadgen |
 | | Dean & Barroso (2013) ◐ | Pentingnya *tail latency* di sistem skala besar | Alasan memakai p95 |
@@ -104,3 +104,28 @@ Metadata dicek ke Crossref; isi dicek seperti tertera.
 | Pola *sharded counter* (blog/skill system design), paten voting real-time | ◐ praktisi/paten | hot counter → pecah per shard, cache di memori | konteks, tidak dikutip sebagai bukti |
 
 **Kesimpulan penelusuran:** belum ditemukan benchmark microservice atau studi performa peer-reviewed untuk rekapitulasi suara berjenjang. Masalah *hot aggregate* sendiri klasik di basis data (O'Neil 1986; Narula et al. 2014), jadi kebaruan kasus = menerapkannya pada microservice berjenjang + burst + pilihan scaling, bukan masalah hot counter itu sendiri.
+
+## I. FIRM sebagai referensi utama (9 Nov 2026)
+
+**Sitasi (APA 7):** Qiu, H., Banerjee, S. S., Jha, S., Kalbarczyk, Z. T., & Iyer, R. K. (2020). FIRM: An intelligent fine-grained resource management framework for SLO-oriented microservices. In *14th USENIX Symposium on Operating Systems Design and Implementation (OSDI 20)* (pp. 805–825). USENIX Association. https://www.usenix.org/conference/osdi20/presentation/qiu
+
+**Verifikasi:** ✅ teks lengkap PDF USENIX dibaca (halaman di bawah adalah nomor halaman prosiding). Kode: https://gitlab.engr.illinois.edu/DEPEND/firm.git (disebut di §7; *artifact evaluated*).
+
+| Bagian | Isi (ringkas, dari paper) | Hlm. |
+|---|---|---|
+| Masalah | Kontensi *shared resource* (cache, memori, I/O, jaringan) menimbulkan *latency spike* yang melanggar SLO. Autoscaler Kubernetes hanya memantau CPU, padahal CPU "does not change much during the latency spike" (Fig. 1, kontensi *memory bandwidth*) | 805 |
+| Karakterisasi | Injeksi anomali pada DeathStarBench + Train-Ticket, ±2 TB *tracing* (>4,1×10⁷ *trace*) | 807 |
+| Insight 1 | *Critical path* (CP) berubah dinamis bergantung service mana yang terkena kontensi; selisih latency antar-CP 1,2–2× (Tabel 1), median hingga 1,6× dan p99 hingga 2,5× (Fig. 3) | 807–808 |
+| Insight 2 | Service dengan latency terbesar **bukan selalu** penyebab: composePost (median lebih besar) tidak terbantu di-*scale*; text (variansi lebih besar) terbantu (Fig. 4) | 808 |
+| Insight 3 | Kebijakan mitigasi optimal bergantung pada beban dan jenis resource: 500 req/s *scale-up* lebih baik untuk CPU & memori; 1.500 req/s *scale-out* menang untuk CPU, *scale-up* untuk memori (Fig. 5) | 808–809 |
+| Arsitektur | Tracing Coordinator (Jaeger/OpenTracing → graph DB) → Extractor CP (Alg. 1, *longest path*) → Critical Component (Alg. 2: SVM atas *Relative Importance* = PCC(Tᵢ, T_CP) dan *Congestion Intensity* = p99/p50) → RL DDPG (state: SLO maintenance ratio, perubahan beban, komposisi request, utilisasi resource; aksi: limit CPU, mem BW, LLC, IO, net) → Deployment Module (cgroups CFS, Intel MBA/CAT, blkio, tc HTB) | 809–814 |
+| Injektor | wrk2 (variasi beban), tc (delay & bandwidth jaringan), iBench/stress-ng (CPU), iBench/pmbw (LLC, mem BW), Sysbench (I/O), Trickle (Tabel 5) | 814 |
+| Setup | DeathStarBench: Social Network (36 service), Media Service (38), Hotel Reservation (15); Train-Ticket (41). 15 node fisik, 56–192 core, Ubuntu 18.04, kernel 4.15. Beban *open-loop* (wrk2), loadgen tidak di-*colocate*. Injeksi: interval eksponensial λ = 0,33 s⁻¹, jenis & intensitas acak | 815 |
+| Baseline | Kubernetes autoscaling dan AIMD (keduanya *rule-based*) | 815 |
+| Hasil | Lokalisasi: akurasi rata-rata 93% (multi-anomali), AUC 0,978 (tunggal). Mitigasi 1,7 s rata-rata (hingga 9× lebih cepat dari AIMD, 30× dari K8s). Pelanggaran SLO hingga 16× lebih sedikit, p99 hingga 11× lebih rendah, *requested CPU limit* −29–62%, request gagal hingga 8× lebih sedikit | 815–817 |
+| Batas waktu aksi | Operasi scaling 2,1–45,7 ms; *cold start* container 2.050 ms (Tabel 6). Spike lebih pendek dari itu tidak bisa dimitigasi; prediksi proaktif = *future work* | 817 |
+| Keterbatasan | Tidak mendeteksi bug/misconfig (mis. *memory leak*); resource global (switch, FS global) & penyebab hardware di luar cakupan; skalabilitas dibatasi graph DB terpusat | 817 |
+
+**Celah yang relevan untuk tugas ini (tafsiran kita, bukan klaim FIRM):**
+1. Model resource FIRM hanya resource **fisik** (CPU, mem BW, LLC, I/O, net) dan semua aksinya menambah resource. Kontensi resource **perangkat lunak** (lock baris DB, pool koneksi) tidak termasuk, padahal Fase 1 kita menunjukkan menambah pod tidak menggeser *knee* A1 (275 → 275–300 RPS).
+2. FIRM membutuhkan perf counter, Intel MBA/CAT, dan cluster fisik besar. Di environment kita (kind di WSL2) `/sys/fs/resctrl` tidak ada, jadi replikasi penuh tidak mungkin; yang bisa direplikasi adalah karakterisasi (Insight 1–3), fitur lokalisasi (RI, CI), injektor CPU/jaringan/I/O, dan baseline K8s-HPA + AIMD.
