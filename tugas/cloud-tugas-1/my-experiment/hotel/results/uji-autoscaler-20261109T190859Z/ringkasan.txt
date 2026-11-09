@@ -1,0 +1,8 @@
+run total 1, sah 1, dikeluarkan (O6): []
+
+== skenario geo:cpu:2
+  lokalisasi  n=1 pelanggaran_slo=0.25 waktu_pulih_s=60.6 biaya_core_s=180 p99_wrk_ms=21.7
+
+akurasi naif: 
+
+akurasi lokalisasi: geo:cpu:2=1.00

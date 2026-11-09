@@ -1,0 +1,4 @@
+geo:cpu:80 kode=0  99.000% 6.75ms
+geo:cpu:100 kode=0  99.000% 7.19ms
+rate:cpu:80 kode=0  99.000% 7.20ms
+geo:net:2 kode=0  99.000% 8.62ms

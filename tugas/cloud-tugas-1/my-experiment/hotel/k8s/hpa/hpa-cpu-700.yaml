@@ -1,0 +1,70 @@
+# HPA-CPU baseline: target rata-rata 700m per pod (= 70% dari limit 1 core; request bawaan 100m
+# membuat target berbasis persen-request tidak bermakna). Maks 3 replika = 3 core, sama dengan
+# LIMIT_MAKS autoscaler eksperimen.
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata: {name: search, namespace: hotel-res}
+spec:
+  scaleTargetRef: {apiVersion: apps/v1, kind: Deployment, name: search}
+  minReplicas: 1
+  maxReplicas: 3
+  metrics:
+  - type: Resource
+    resource: {name: cpu, target: {type: AverageValue, averageValue: 700m}}
+---
+# HPA-CPU baseline: target rata-rata 700m per pod (= 70% dari limit 1 core; request bawaan 100m
+# membuat target berbasis persen-request tidak bermakna). Maks 3 replika = 3 core, sama dengan
+# LIMIT_MAKS autoscaler eksperimen.
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata: {name: geo, namespace: hotel-res}
+spec:
+  scaleTargetRef: {apiVersion: apps/v1, kind: Deployment, name: geo}
+  minReplicas: 1
+  maxReplicas: 3
+  metrics:
+  - type: Resource
+    resource: {name: cpu, target: {type: AverageValue, averageValue: 700m}}
+---
+# HPA-CPU baseline: target rata-rata 700m per pod (= 70% dari limit 1 core; request bawaan 100m
+# membuat target berbasis persen-request tidak bermakna). Maks 3 replika = 3 core, sama dengan
+# LIMIT_MAKS autoscaler eksperimen.
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata: {name: rate, namespace: hotel-res}
+spec:
+  scaleTargetRef: {apiVersion: apps/v1, kind: Deployment, name: rate}
+  minReplicas: 1
+  maxReplicas: 3
+  metrics:
+  - type: Resource
+    resource: {name: cpu, target: {type: AverageValue, averageValue: 700m}}
+---
+# HPA-CPU baseline: target rata-rata 700m per pod (= 70% dari limit 1 core; request bawaan 100m
+# membuat target berbasis persen-request tidak bermakna). Maks 3 replika = 3 core, sama dengan
+# LIMIT_MAKS autoscaler eksperimen.
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata: {name: reservation, namespace: hotel-res}
+spec:
+  scaleTargetRef: {apiVersion: apps/v1, kind: Deployment, name: reservation}
+  minReplicas: 1
+  maxReplicas: 3
+  metrics:
+  - type: Resource
+    resource: {name: cpu, target: {type: AverageValue, averageValue: 700m}}
+---
+# HPA-CPU baseline: target rata-rata 700m per pod (= 70% dari limit 1 core; request bawaan 100m
+# membuat target berbasis persen-request tidak bermakna). Maks 3 replika = 3 core, sama dengan
+# LIMIT_MAKS autoscaler eksperimen.
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata: {name: profile, namespace: hotel-res}
+spec:
+  scaleTargetRef: {apiVersion: apps/v1, kind: Deployment, name: profile}
+  minReplicas: 1
+  maxReplicas: 3
+  metrics:
+  - type: Resource
+    resource: {name: cpu, target: {type: AverageValue, averageValue: 700m}}
+---

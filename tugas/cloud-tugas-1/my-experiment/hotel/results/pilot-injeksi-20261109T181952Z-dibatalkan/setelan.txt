@@ -1,0 +1,1 @@
+RPS=370 SEBELUM=45 LAMA=60 SESUDAH=45 skenario: geo:cpu:80 geo:cpu:100 rate:cpu:80 geo:net:2 rate:net:2 profile:cpu:80

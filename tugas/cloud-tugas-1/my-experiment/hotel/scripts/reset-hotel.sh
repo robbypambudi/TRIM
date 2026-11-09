@@ -7,6 +7,11 @@ HOTEL=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
 . "$HOTEL/env-hotel.sh"
 SEL=io.kompose.service   # label yang dimiliki semua Deployment DeathStarBench, tidak dimiliki wrk2
 
+# Hapus HPA dan kembalikan replika ke 1 (O10). Limit CPU hasil in-place resize kembali ke spec
+# Deployment (1 core) karena pod dibuat ulang di bawah.
+kubectl -n "$NAMESPACE" delete hpa --all --ignore-not-found >/dev/null
+kubectl -n "$NAMESPACE" scale deploy -l "$SEL" --replicas=1 >/dev/null
+
 # Restart berurutan mengikuti dependensi. Bila semua di-restart bersamaan, resolver consul di
 # frontend bisa macet memegang IP pod lama ("bad resolver state", diamati 9 Nov 2026).
 tahap() { # nama deployment dipisah spasi

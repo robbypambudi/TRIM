@@ -1,0 +1,2 @@
+id,kebijakan,skenario,ulangan,kode_wrk,restart,pelanggaran_slo,waktu_pulih_s,pulih_tersensor,biaya_core_s,p99_wrk_ms,akurasi,n_aksi
+u1,lokalisasi,geo:cpu:2,u1,0,0,0.25,60.59999990463257,0,180.0,21.69,1.0,3

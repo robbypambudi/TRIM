@@ -1,0 +1,7 @@
+geo:cpu:2 kode=0  99.000% 56.51ms
+geo:cpu:4 kode=0  99.000% 98.82ms
+rate:cpu:2 kode=0  99.000% 44.03ms
+profile:cpu:2 kode=0  99.000% 63.84ms
+geo:net:2 kode=0  99.000% 16.99ms
+rate:net:2 kode=0  99.000% 16.42ms
+Hasil: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/my-experiment/hotel/results/pilot-injeksi-20261109T184127Z

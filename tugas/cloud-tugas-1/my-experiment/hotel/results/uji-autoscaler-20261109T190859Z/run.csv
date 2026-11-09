@@ -1,0 +1,2 @@
+id,kebijakan,skenario,mulai_unix,selesai_unix,kode_wrk,restart_sebelum,restart_sesudah,replika_akhir
+u1,lokalisasi,geo:cpu:2,1794251437,1794251662,0,0,0,search=1 geo=1 rate=1 reservation=1 profile=1 
