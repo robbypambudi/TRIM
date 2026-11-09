@@ -24,7 +24,7 @@ for u in range(1, n + 1):
     blok = [(s, k) for s in sk for k in keb]
     r.shuffle(blok)
     for s, k in blok:
-        print(f"{s.replace(\":\", \"-\")}--{k}--{u} {k} {s}")
+        print(s.replace(chr(58), chr(45)) + "--" + k + "--" + str(u), k, s)
 ' "$SKENARIO" "$KEBIJAKAN" "$ULANGAN" "$SEED" > "$OUT/urutan.txt"
   { echo "SKENARIO=$SKENARIO"; echo "KEBIJAKAN=$KEBIJAKAN"; echo "ULANGAN=$ULANGAN SEED=$SEED";
     echo "git=$(git -C "$HOTEL" rev-parse HEAD) dirty=$(git -C "$HOTEL" status --porcelain . | wc -l)";
@@ -33,6 +33,6 @@ fi
 
 while read -r id keb sk; do
   if [ -f "$OUT/run.csv" ] && grep -q "^$id," "$OUT/run.csv"; then continue; fi
-  sh "$HOTEL/scripts/run-satu.sh" "$keb" "$sk" "$OUT" "$id" || echo "$id GAGAL (kode $?)"
+  sh "$HOTEL/scripts/run-satu.sh" "$keb" "$sk" "$OUT" "$id" < /dev/null || echo "$id GAGAL (kode $?)"
 done < "$OUT/urutan.txt"
 echo "selesai=$(date -u +%FT%TZ)" >> "$OUT/setelan.txt"
