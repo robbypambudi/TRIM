@@ -1,0 +1,2 @@
+wrk: src/wrk.c:708: response_complete: Assertion `now > c->actual_latency_start[c->complete & MAXO]' failed.
+command terminated with exit code 134

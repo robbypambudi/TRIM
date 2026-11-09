@@ -1,0 +1,6 @@
+docker.io/hashicorp/consul:1.15.4 docker.io/hashicorp/consul@sha256:3687a77458411c20dc099c5b955d221669b0b7c2fc8c8a2673eca4047df2c3cd
+docker.io/jaegertracing/all-in-one:1.57.0 docker.io/jaegertracing/all-in-one@sha256:8f165334f418ca53691ce358c19b4244226ed35c5d18408c5acf305af2065fb9
+docker.io/library/hotel-reservation-inj:6ecb097 docker.io/library/import-2026-11-09@sha256:84fd5f6a424f38db46392a2f8fd50cf251d3246e8c5db55a27a90b8fc491848d
+docker.io/library/memcached:1.6.21 docker.io/library/memcached@sha256:7d92f9078d9e416c74cc0ba22b1eae8c5eba3d235dafcc0b1a9929ba1657f675
+docker.io/library/mongo:4.4.6 docker.io/library/mongo@sha256:6efa052039903e731e4a5550c68a13c4869ddc93742c716332883fd9c77eb79b
+docker.io/library/wrk2-hotel:6ecb097 sha256:21c4a2431849f3b7f6fdee48e20068d4146df3d9b6c18409daa7e23739f04a0e

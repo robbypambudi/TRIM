@@ -1,0 +1,19 @@
+== cgroup geo sebelum
+100000 100000
+nr_throttled 0
+throttled_usec 0
+== wrk2 15 s @50 RPS TANPA injeksi
+ 50.000%    2.00ms
+ 90.000%    4.67ms
+ 99.000%    5.79ms
+  Socket errors: connect 0, read 0, write 0, timeout 1
+Requests/sec:     52.71  
+== wrk2 15 s @50 RPS DENGAN stress-ng --cpu 2 di geo
+ 50.000%    2.21ms
+ 90.000%    5.07ms
+ 99.000%   19.90ms
+  Socket errors: connect 0, read 0, write 0, timeout 1
+Requests/sec:     52.48  
+== cgroup geo sesudah
+nr_throttled 250
+throttled_usec 7976493

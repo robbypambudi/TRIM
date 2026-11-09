@@ -1,0 +1,21 @@
+NAME                                      READY   STATUS    RESTARTS   AGE   IP            NODE              NOMINATED NODE   READINESS GATES
+consul-587cbc99f7-s57zn                   1/1     Running   0          15s   10.244.3.43   mylab99-worker    <none>           <none>
+frontend-cc594d45d-7qtth                  1/1     Running   0          7s    10.244.1.59   mylab99-worker2   <none>           <none>
+geo-5f88bcdf49-k6vx9                      1/1     Running   0          11s   10.244.1.53   mylab99-worker2   <none>           <none>
+jaeger-669778b69c-9m6q7                   1/1     Running   0          15s   10.244.3.44   mylab99-worker    <none>           <none>
+memcached-profile-58c456dd54-ghhp4        1/1     Running   0          13s   10.244.3.46   mylab99-worker    <none>           <none>
+memcached-rate-5c75d9948d-mnqfq           1/1     Running   0          13s   10.244.1.52   mylab99-worker2   <none>           <none>
+memcached-reserve-6c458bf79-xtb6d         1/1     Running   0          12s   10.244.3.49   mylab99-worker    <none>           <none>
+mongodb-geo-858f89fd4-zt6j4               1/1     Running   0          15s   10.244.3.45   mylab99-worker    <none>           <none>
+mongodb-profile-9c7b6c6c8-blr4b           1/1     Running   0          15s   10.244.1.49   mylab99-worker2   <none>           <none>
+mongodb-rate-c9c94d576-sfx9s              1/1     Running   0          14s   10.244.1.50   mylab99-worker2   <none>           <none>
+mongodb-recommendation-6b656bc98c-mnq2m   1/1     Running   0          14s   10.244.1.51   mylab99-worker2   <none>           <none>
+mongodb-reservation-654f6c85c4-4kjjq      1/1     Running   0          13s   10.244.3.47   mylab99-worker    <none>           <none>
+mongodb-user-7899c9c467-b4kh4             1/1     Running   0          13s   10.244.3.48   mylab99-worker    <none>           <none>
+profile-9df4854d4-27rjd                   1/1     Running   0          10s   10.244.1.55   mylab99-worker2   <none>           <none>
+rate-7d846b79fd-7q66k                     1/1     Running   0          10s   10.244.1.54   mylab99-worker2   <none>           <none>
+recommendation-56bfdc9f6-wm9qk            1/1     Running   0          9s    10.244.1.57   mylab99-worker2   <none>           <none>
+reservation-6979879cff-w4pcz              1/1     Running   0          10s   10.244.1.56   mylab99-worker2   <none>           <none>
+search-5bc97dc68f-s7fbv                   1/1     Running   0          7s    10.244.1.58   mylab99-worker2   <none>           <none>
+user-594556cf85-dp2qw                     1/1     Running   0          10s   10.244.3.50   mylab99-worker    <none>           <none>
+wrk2-55594c4896-8vmwq                     1/1     Running   0          19m   10.244.2.7    mylab99-worker3   <none>           <none>

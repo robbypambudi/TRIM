@@ -1,0 +1,35 @@
+LULUS  GET /hotels
+LULUS  GET /recommendations
+LULUS  POST /user
+LULUS  POST /reservation
+== wrk2 20 detik @ 50 RPS (campuran bawaan)
+       6.151     0.984375          489        64.00
+       6.171     0.985938          490        71.11
+       6.171     0.987500          490        80.00
+       6.175     0.989062          491        91.43
+       6.347     0.990625          492       106.67
+       6.631     0.992188          493       128.00
+       6.631     0.992969          493       142.22
+       6.631     0.993750          493       160.00
+       6.835     0.994531          494       182.86
+       6.835     0.995313          494       213.33
+       8.567     0.996094          495       256.00
+       8.567     0.996484          495       284.44
+       8.567     0.996875          495       320.00
+       8.567     0.997266          495       365.71
+       8.567     0.997656          495       426.67
+      13.439     0.998047          496       512.00
+      13.439     1.000000          496          inf
+#[Mean    =        2.563, StdDeviation   =        1.586]
+#[Max     =       13.432, Total count    =          496]
+#[Buckets =           27, SubBuckets     =         2048]
+-----------------------------------------------------------------------
+  1037 requests in 20.01s, 1.67MB read
+  Socket errors: connect 0, read 0, write 0, timeout 1
+Requests/sec:     51.82  
+Transfer/sec:     85.35KB
+LULUS  trace frontend ada di Jaeger
+LULUS  stress-ng ada di container geo
+LULUS  tc ada dan NET_ADMIN aktif di geo
+LULUS  CPU pod hotel-res ada di Prometheus
+UJI ASAP LULUS

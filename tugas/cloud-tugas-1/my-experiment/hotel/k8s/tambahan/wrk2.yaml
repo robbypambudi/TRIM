@@ -1,0 +1,19 @@
+# Generator beban wrk2 di node khusus. wrk2 menembak Service frontend langsung (di dalam cluster),
+# seperti contoh "on-cluster" DeathStarBench, supaya ingress tidak ikut menjadi variabel.
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: wrk2, namespace: hotel-res}
+spec:
+  replicas: 1
+  selector: {matchLabels: {app: wrk2}}
+  template:
+    metadata: {labels: {app: wrk2}}
+    spec:
+      nodeSelector: {kubernetes.io/hostname: mylab99-worker3}
+      containers:
+      - name: wrk2
+        image: wrk2-hotel:6ecb097-p10
+        imagePullPolicy: Never
+        resources:
+          requests: {cpu: "2"}
+          limits: {cpu: "4"}

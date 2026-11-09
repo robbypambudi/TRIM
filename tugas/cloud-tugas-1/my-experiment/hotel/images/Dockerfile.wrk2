@@ -1,0 +1,7 @@
+# wrk2 dari DeathStarBench (generator open-loop yang dipakai FIRM) + skrip Lua hotel.
+# mixed-workload_type_1.lua    = asli DeathStarBench (identik, dicek di setup-hotel.sh)
+# mixed-workload_type_1-t1.lua = asli + perbaikan username T1 (lihat wrk2/t1.diff); cadangan; eksperimen memakai skrip asli
+ARG BASE
+FROM ${BASE}
+COPY mixed-workload_type_1.lua mixed-workload_type_1-t1.lua /skrip/
+CMD ["sleep", "infinity"]

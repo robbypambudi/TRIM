@@ -1,0 +1,154 @@
+== Prasyarat
+docker server 29.8.2
+NAME                    STATUS   ROLES           AGE   VERSION   INTERNAL-IP   EXTERNAL-IP   OS-IMAGE                       KERNEL-VERSION                              CONTAINER-RUNTIME
+mylab99-control-plane   Ready    control-plane   25d   v1.37.0   172.18.0.3    <none>        Debian GNU/Linux 13 (trixie)   6.18.54.1-microsoft-standard-WSL2 (amd64)   containerd://2.3.4
+mylab99-worker          Ready    <none>          25d   v1.37.0   172.18.0.5    <none>        Debian GNU/Linux 13 (trixie)   6.18.54.1-microsoft-standard-WSL2 (amd64)   containerd://2.3.4
+mylab99-worker2         Ready    <none>          25d   v1.37.0   172.18.0.4    <none>        Debian GNU/Linux 13 (trixie)   6.18.54.1-microsoft-standard-WSL2 (amd64)   containerd://2.3.4
+mylab99-worker3         Ready    <none>          25d   v1.37.0   172.18.0.2    <none>        Debian GNU/Linux 13 (trixie)   6.18.54.1-microsoft-standard-WSL2 (amd64)   containerd://2.3.4
+DeathStarBench 6ecb097
+== Image
+sha256:5616ab6a1cdb1a2604f592874682924bc47d487147a397878c0edc0a8b742b12
+sha256:5bbcbab54ed966f8de2a150a4f053e573649e64c748c198618a8155e1a33c90d
+sha256:4e06cc1e45f2dacc9a0f5812f0e55f6b80a06f55c76f6c45e389149fbf92aed3
+sha256:5d7d89921b75ad8ee22a6bb46ea0afa23b29b26dc922321829dcb6ff80649f00
+Image: "hotel-reservation-inj:6ecb097" with ID "sha256:5bbcbab54ed966f8de2a150a4f053e573649e64c748c198618a8155e1a33c90d" not yet present on node "mylab99-worker", loading...
+Image: "hotel-reservation-inj:6ecb097" with ID "sha256:5bbcbab54ed966f8de2a150a4f053e573649e64c748c198618a8155e1a33c90d" not yet present on node "mylab99-worker2", loading...
+Image: "hotel-reservation-inj:6ecb097" with ID "sha256:5bbcbab54ed966f8de2a150a4f053e573649e64c748c198618a8155e1a33c90d" not yet present on node "mylab99-control-plane", loading...
+Image: "hotel-reservation-inj:6ecb097" with ID "sha256:5bbcbab54ed966f8de2a150a4f053e573649e64c748c198618a8155e1a33c90d" not yet present on node "mylab99-worker3", loading...
+Image: "wrk2-hotel:6ecb097" with ID "sha256:5d7d89921b75ad8ee22a6bb46ea0afa23b29b26dc922321829dcb6ff80649f00" not yet present on node "mylab99-worker", loading...
+Image: "wrk2-hotel:6ecb097" with ID "sha256:5d7d89921b75ad8ee22a6bb46ea0afa23b29b26dc922321829dcb6ff80649f00" not yet present on node "mylab99-worker2", loading...
+Image: "wrk2-hotel:6ecb097" with ID "sha256:5d7d89921b75ad8ee22a6bb46ea0afa23b29b26dc922321829dcb6ff80649f00" not yet present on node "mylab99-control-plane", loading...
+Image: "wrk2-hotel:6ecb097" with ID "sha256:5d7d89921b75ad8ee22a6bb46ea0afa23b29b26dc922321829dcb6ff80649f00" not yet present on node "mylab99-worker3", loading...
+[hotel-reservation-inj:6ecb097] sha256:5bbcbab54ed966f8de2a150a4f053e573649e64c748c198618a8155e1a33c90d
+[wrk2-hotel:6ecb097] sha256:5d7d89921b75ad8ee22a6bb46ea0afa23b29b26dc922321829dcb6ff80649f00
+== Manifest (sampling Jaeger 0.1)
+Ditulis ke /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/my-experiment/hotel/k8s/generated: {'Deployment': 19, 'Service': 19, 'dibuang': 12}
+namespace/hotel-res created
+deployment.apps/consul created
+service/consul created
+deployment.apps/frontend created
+service/frontend created
+deployment.apps/geo created
+service/geo created
+deployment.apps/jaeger created
+service/jaeger created
+deployment.apps/memcached-profile created
+service/memcached-profile created
+deployment.apps/memcached-rate created
+service/memcached-rate created
+deployment.apps/memcached-reserve created
+service/memcached-reserve created
+deployment.apps/mongodb-geo created
+service/mongodb-geo created
+deployment.apps/mongodb-profile created
+service/mongodb-profile created
+deployment.apps/mongodb-rate created
+service/mongodb-rate created
+deployment.apps/mongodb-recommendation created
+service/mongodb-recommendation created
+deployment.apps/mongodb-reservation created
+service/mongodb-reservation created
+deployment.apps/mongodb-user created
+service/mongodb-user created
+deployment.apps/profile created
+service/profile created
+deployment.apps/rate created
+service/rate created
+deployment.apps/recommendation created
+service/recommendation created
+deployment.apps/reservation created
+service/reservation created
+deployment.apps/search created
+service/search created
+deployment.apps/user created
+service/user created
+ingress.networking.k8s.io/hotel created
+deployment.apps/wrk2 created
+Waiting for deployment "consul" rollout to finish: 0 of 1 updated replicas are available...
+deployment "consul" successfully rolled out
+deployment "frontend" successfully rolled out
+deployment "geo" successfully rolled out
+Waiting for deployment "jaeger" rollout to finish: 0 of 1 updated replicas are available...
+deployment "jaeger" successfully rolled out
+Waiting for deployment "memcached-profile" rollout to finish: 0 of 1 updated replicas are available...
+deployment "memcached-profile" successfully rolled out
+Waiting for deployment "memcached-rate" rollout to finish: 0 of 1 updated replicas are available...
+deployment "memcached-rate" successfully rolled out
+Waiting for deployment "memcached-reserve" rollout to finish: 0 of 1 updated replicas are available...
+deployment "memcached-reserve" successfully rolled out
+deployment "mongodb-geo" successfully rolled out
+deployment "mongodb-profile" successfully rolled out
+deployment "mongodb-rate" successfully rolled out
+deployment "mongodb-recommendation" successfully rolled out
+deployment "mongodb-reservation" successfully rolled out
+deployment "mongodb-user" successfully rolled out
+deployment "profile" successfully rolled out
+deployment "rate" successfully rolled out
+deployment "recommendation" successfully rolled out
+deployment "reservation" successfully rolled out
+deployment "search" successfully rolled out
+deployment "user" successfully rolled out
+deployment "wrk2" successfully rolled out
+NAME                                     READY   STATUS    RESTARTS      AGE   IP            NODE              NOMINATED NODE   READINESS GATES
+consul-6ffd9b8494-4gn47                  1/1     Running   0             28s   10.244.1.8    mylab99-worker2   <none>           <none>
+frontend-6fccc745cd-m5bdr                1/1     Running   0             28s   10.244.3.7    mylab99-worker    <none>           <none>
+geo-5d879c5f97-hrxrz                     1/1     Running   0             28s   10.244.1.9    mylab99-worker2   <none>           <none>
+jaeger-596cc699b4-zp4ch                  1/1     Running   0             28s   10.244.1.10   mylab99-worker2   <none>           <none>
+memcached-profile-74f7c8488-jgksb        1/1     Running   0             28s   10.244.1.11   mylab99-worker2   <none>           <none>
+memcached-rate-6b4bfdf84b-fgmrd          1/1     Running   0             28s   10.244.1.12   mylab99-worker2   <none>           <none>
+memcached-reserve-67c7774664-zw84m       1/1     Running   0             28s   10.244.1.13   mylab99-worker2   <none>           <none>
+mongodb-geo-59f6c4546c-g7hd2             1/1     Running   0             28s   10.244.3.8    mylab99-worker    <none>           <none>
+mongodb-profile-7ddd55d477-wxrzl         1/1     Running   0             28s   10.244.3.9    mylab99-worker    <none>           <none>
+mongodb-rate-679bb86c57-vv2gf            1/1     Running   0             28s   10.244.3.10   mylab99-worker    <none>           <none>
+mongodb-recommendation-cc9c5cdcc-nnb5t   1/1     Running   0             27s   10.244.3.11   mylab99-worker    <none>           <none>
+mongodb-reservation-5665b66f6-sj8sh      1/1     Running   0             27s   10.244.3.12   mylab99-worker    <none>           <none>
+mongodb-user-778b8d9765-2vhcd            1/1     Running   0             27s   10.244.3.13   mylab99-worker    <none>           <none>
+profile-744f7dc56c-fwwck                 1/1     Running   0             27s   10.244.1.14   mylab99-worker2   <none>           <none>
+rate-6584bb69f7-qxkwg                    1/1     Running   0             26s   10.244.1.15   mylab99-worker2   <none>           <none>
+recommendation-67c9dcc4c-gsk8m           1/1     Running   0             26s   10.244.1.16   mylab99-worker2   <none>           <none>
+reservation-58bdbc5d48-kr6v5             1/1     Running   0             26s   10.244.1.17   mylab99-worker2   <none>           <none>
+search-5895dffcb5-4thv5                  1/1     Running   2 (24s ago)   26s   10.244.3.14   mylab99-worker    <none>           <none>
+user-85c45ddd6b-pfrxc                    1/1     Running   0             26s   10.244.3.15   mylab99-worker    <none>           <none>
+wrk2-cdbf96d7d-txnv9                     1/1     Running   0             25s   10.244.2.6    mylab99-worker3   <none>           <none>
+docker.io/hashicorp/consul:1.15.4 docker.io/hashicorp/consul@sha256:3687a77458411c20dc099c5b955d221669b0b7c2fc8c8a2673eca4047df2c3cd
+docker.io/jaegertracing/all-in-one:1.57.0 docker.io/jaegertracing/all-in-one@sha256:8f165334f418ca53691ce358c19b4244226ed35c5d18408c5acf305af2065fb9
+docker.io/library/hotel-reservation-inj:6ecb097 docker.io/library/import-2026-11-09@sha256:84fd5f6a424f38db46392a2f8fd50cf251d3246e8c5db55a27a90b8fc491848d
+docker.io/library/memcached:1.6.21 docker.io/library/memcached@sha256:7d92f9078d9e416c74cc0ba22b1eae8c5eba3d235dafcc0b1a9929ba1657f675
+docker.io/library/mongo:4.4.6 docker.io/library/mongo@sha256:6efa052039903e731e4a5550c68a13c4869ddc93742c716332883fd9c77eb79b
+docker.io/library/wrk2-hotel:6ecb097 sha256:21c4a2431849f3b7f6fdee48e20068d4146df3d9b6c18409daa7e23739f04a0e
+LULUS  GET /hotels
+LULUS  GET /recommendations
+GAGAL  POST /user
+GAGAL  POST /reservation
+== wrk2 20 detik @ 50 RPS (campuran bawaan)
+       6.867     0.985938          490        71.11
+       6.867     0.987500          490        80.00
+       6.975     0.989062          491        91.43
+       7.155     0.990625          492       106.67
+       7.451     0.992188          493       128.00
+       7.451     0.992969          493       142.22
+       7.451     0.993750          493       160.00
+       7.847     0.994531          494       182.86
+       7.847     0.995313          494       213.33
+       8.163     0.996094          495       256.00
+       8.163     0.996484          495       284.44
+       8.163     0.996875          495       320.00
+       8.163     0.997266          495       365.71
+       8.163     0.997656          495       426.67
+       8.679     0.998047          496       512.00
+       8.679     1.000000          496          inf
+#[Mean    =        2.842, StdDeviation   =        1.564]
+#[Max     =        8.672, Total count    =          496]
+#[Buckets =           27, SubBuckets     =         2048]
+-----------------------------------------------------------------------
+  1037 requests in 20.01s, 1.70MB read
+  Socket errors: connect 0, read 0, write 0, timeout 1
+  Non-2xx or 3xx responses: 1
+Requests/sec:     51.82  
+Transfer/sec:     86.97KB
+LULUS  trace frontend ada di Jaeger
+LULUS  stress-ng ada di container geo
+LULUS  tc ada dan NET_ADMIN aktif di geo
+LULUS  CPU pod hotel-res ada di Prometheus
+UJI ASAP GAGAL
+Bukti F0 di /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/my-experiment/hotel/results/f0-20261109T104908Z

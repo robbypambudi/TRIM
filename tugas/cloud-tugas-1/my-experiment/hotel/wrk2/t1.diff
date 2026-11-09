@@ -1,0 +1,13 @@
+--- mixed-workload_type_1.lua	2026-11-09 21:01:20.867995105 +0700
++++ mixed-workload_type_1-t1.lua	2026-11-09 21:01:20.875824891 +0700
+@@ -6,7 +6,9 @@
+ 
+ local function get_user()
+   local id = math.random(0, 500)
+-  local user_name = "Cornell_" .. tostring(id)
++  -- PERBAIKAN T1 (my-experiment/hotel/k8s/PENYESUAIAN.md): seed menyimpan nama sebagai
++  -- fmt.Sprintf("Cornell_%x", strconv.Itoa(i)), yaitu hex dari tiap byte angka (1 -> "31").
++  local user_name = "Cornell_" .. (tostring(id):gsub(".", function(c) return string.format("%02x", c:byte()) end))
+   local pass_word = ""
+   for i = 0, 9, 1 do 
+     pass_word = pass_word .. tostring(id)

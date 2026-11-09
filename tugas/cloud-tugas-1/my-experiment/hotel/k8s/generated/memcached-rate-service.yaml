@@ -1,0 +1,17 @@
+apiVersion: v1
+kind: Service
+metadata:
+  annotations:
+    kompose.cmd: kompose convert
+    kompose.version: 1.22.0 (955b78124)
+  labels:
+    io.kompose.service: memcached-rate
+  name: memcached-rate
+  namespace: hotel-res
+spec:
+  ports:
+  - name: memcached-rate
+    port: 11211
+    targetPort: 11211
+  selector:
+    io.kompose.service: memcached-rate

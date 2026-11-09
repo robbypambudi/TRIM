@@ -1,0 +1,17 @@
+--- a/src/wrk.c
++++ b/src/wrk.c
+@@ -835,9 +835,11 @@
+ }
+ 
+ static uint64_t time_us() {
+-    struct timeval t;
+-    gettimeofday(&t, NULL);
+-    return (t.tv_sec * 1000000) + t.tv_usec;
++    /* my-experiment P10: jam monotonic. gettimeofday bisa mundur saat jam disinkronkan (WSL2 hv TimeSync
++       ~1,4 ms tiap ~30 s), memicu assertion di response_complete dan membiaskan latency. */
++    struct timespec t;
++    clock_gettime(CLOCK_MONOTONIC, &t);
++    return ((uint64_t) t.tv_sec * 1000000) + (uint64_t) (t.tv_nsec / 1000);
+ }
+ 
+ static char *copy_url_part(char *url, struct http_parser_url *parts, enum http_parser_url_fields field) {

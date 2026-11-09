@@ -1,0 +1,5 @@
+p99 dasar (median, 100 RPS): 6.85 ms; batas sehat p99 <= 20.55 ms
+knee per ulangan: {1: 700, 2: 750, 3: 750}
+knee F1 (median): 750 RPS (min 700, maks 750)
+beban 50% knee: 370 RPS; beban 70% knee: 520 RPS
+SLO = 2 x median p99 pada 400 RPS (6.48 ms) = 12.96 ms

@@ -1,0 +1,20 @@
+reset selesai 2026-11-09T16:00:36Z
+run 1 sampling=0.1 kode=0  99.000% 6.42ms Requests/sec: 519.26  
+reset selesai 2026-11-09T16:03:55Z
+run 2 sampling=1.0 kode=0  99.000% 7.02ms Requests/sec: 519.30  
+reset selesai 2026-11-09T16:07:14Z
+run 3 sampling=0.01 kode=0  99.000% 6.49ms Requests/sec: 519.29  
+reset selesai 2026-11-09T16:10:32Z
+run 4 sampling=0.1 kode=0  99.000% 6.59ms Requests/sec: 519.30  
+reset selesai 2026-11-09T16:13:50Z
+run 5 sampling=0.1 kode=0  99.000% 6.60ms Requests/sec: 519.30  
+reset selesai 2026-11-09T16:17:09Z
+run 6 sampling=1.0 kode=0  99.000% 6.82ms Requests/sec: 519.26  
+reset selesai 2026-11-09T16:20:28Z
+run 7 sampling=0.01 kode=0  99.000% 6.51ms Requests/sec: 519.29  
+reset selesai 2026-11-09T16:23:44Z
+run 8 sampling=0.01 kode=0  99.000% 6.58ms Requests/sec: 519.29  
+reset selesai 2026-11-09T16:27:03Z
+run 9 sampling=1.0 kode=0  99.000% 6.80ms Requests/sec: 519.25  
+reset selesai 2026-11-09T16:30:22Z
+Hasil: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/my-experiment/hotel/results/f1-sampling-20261109T160020Z

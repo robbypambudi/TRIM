@@ -1,0 +1,46 @@
+== ulangan 1: reset
+reset selesai 2026-11-09T14:21:01Z
+u1 R=100 kode=0 restart=0->0  99.000% 6.86ms
+u1 R=200 kode=0 restart=0->0  99.000% 6.38ms
+u1 R=300 kode=0 restart=0->0  99.000% 6.55ms
+u1 R=400 kode=0 restart=0->0  99.000% 6.48ms
+u1 R=500 kode=0 restart=0->0  99.000% 6.91ms
+u1 R=600 kode=0 restart=0->0  99.000% 7.57ms
+u1 R=650 kode=0 restart=0->0  99.000% 7.76ms
+u1 R=700 kode=0 restart=0->0  99.000% 8.32ms
+u1 R=750 kode=0 restart=0->0  99.000% 10.60s 
+u1 R=800 kode=0 restart=0->0  99.000% 17.78s 
+u1 R=850 kode=0 restart=0->0  99.000% 18.50s 
+u1 R=900 kode=0 restart=0->0  99.000% 21.89s 
+u1 R=1000 kode=0 restart=0->0  99.000% 25.95s 
+== ulangan 2: reset
+reset selesai 2026-11-09T14:42:48Z
+u2 R=100 kode=0 restart=0->0  99.000% 6.85ms
+u2 R=200 kode=0 restart=0->0  99.000% 6.26ms
+u2 R=300 kode=0 restart=0->0  99.000% 6.81ms
+u2 R=400 kode=0 restart=0->0  99.000% 6.45ms
+u2 R=500 kode=0 restart=0->0  99.000% 6.81ms
+u2 R=600 kode=0 restart=0->0  99.000% 7.36ms
+u2 R=650 kode=0 restart=0->0  99.000% 7.59ms
+u2 R=700 kode=0 restart=0->0  99.000% 8.44ms
+u2 R=750 kode=0 restart=0->0  99.000% 16.85ms
+u2 R=800 kode=0 restart=0->0  99.000% 14.54s 
+u2 R=850 kode=0 restart=0->0  99.000% 18.48s 
+u2 R=900 kode=0 restart=0->0  99.000% 19.33s 
+u2 R=1000 kode=0 restart=0->0  99.000% 24.49s 
+== ulangan 3: reset
+reset selesai 2026-11-09T15:04:47Z
+u3 R=100 kode=0 restart=0->0  99.000% 6.59ms
+u3 R=200 kode=0 restart=0->0  99.000% 6.44ms
+u3 R=300 kode=0 restart=0->0  99.000% 6.44ms
+u3 R=400 kode=0 restart=0->0  99.000% 6.62ms
+u3 R=500 kode=0 restart=0->0  99.000% 6.99ms
+u3 R=600 kode=0 restart=0->0  99.000% 7.33ms
+u3 R=650 kode=0 restart=0->0  99.000% 7.78ms
+u3 R=700 kode=0 restart=0->0  99.000% 8.17ms
+u3 R=750 kode=0 restart=0->0  99.000% 8.90ms
+u3 R=800 kode=0 restart=0->0  99.000% 1.70s 
+u3 R=850 kode=0 restart=0->0  99.000% 17.30s 
+u3 R=900 kode=0 restart=0->0  99.000% 19.63s 
+u3 R=1000 kode=0 restart=0->0  99.000% 23.71s 
+Hasil: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/my-experiment/hotel/results/f1-20261109T142046Z

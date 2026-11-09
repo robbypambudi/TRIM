@@ -1,0 +1,9 @@
+# Image Hotel Reservation dari source DeathStarBench (commit dipatok) + alat injeksi anomali.
+# Seperti FIRM (Qiu et al., 2020, hlm. 814), injektor dibundel di dalam container service
+# supaya stress-ng memakan kuota CFS container sasaran, bukan sekadar CPU host.
+# Image yang sama dipakai SEMUA service (bukan hanya sasaran), supaya perlakuan seragam.
+ARG BASE
+FROM ${BASE}
+RUN apt-get update -y \
+ && apt-get install -y --no-install-recommends stress-ng iproute2 \
+ && rm -rf /var/lib/apt/lists/*
