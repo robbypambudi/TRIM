@@ -1,0 +1,6 @@
+SKENARIO=text:cpu:2 media:cpu:2 user-mention:cpu:2 text:net:5
+KEBIJAKAN=statis hpa50 hpa70 naif lokalisasi
+ULANGAN=5 SEED=20261110
+git=01a2d46d66c1c0edb574a9192740341e7ed26787 dirty=1
+mulai=2026-11-11T01:44:30Z
+selesai=2026-11-11T11:24:41Z

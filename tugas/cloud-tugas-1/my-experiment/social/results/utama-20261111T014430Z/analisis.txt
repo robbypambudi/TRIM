@@ -1,0 +1,145 @@
+run total 100, sah 95, dikeluarkan (O6): ['text-net-5--lokalisasi--2', 'user-mention-cpu-2--hpa70--2', 'text-net-5--statis--2', 'text-cpu-2--hpa70--4', 'text-cpu-2--hpa50--5']
+
+== skenario media:cpu:2
+  hpa50       n=5 pelanggaran_slo=0.615 waktu_pulih_s=135 biaya_core_s=280 p99_wrk_ms=32.1
+  hpa70       n=5 pelanggaran_slo=0.583 waktu_pulih_s=136 biaya_core_s=250 p99_wrk_ms=28.6
+  lokalisasi  n=5 pelanggaran_slo=0.615 waktu_pulih_s=136 biaya_core_s=165 p99_wrk_ms=22.1
+  naif        n=5 pelanggaran_slo=0.154 waktu_pulih_s=45.5 biaya_core_s=152 p99_wrk_ms=9.44
+  statis      n=5 pelanggaran_slo=0.538 waktu_pulih_s=150 biaya_core_s=0 p99_wrk_ms=25.4
+    lokalisasi-naif pelanggaran_slo: +0.462 [-0.0128, +0.513] tidak beda
+    lokalisasi-naif waktu_pulih_s: +90.3 [-0.6, +136] tidak beda
+    lokalisasi-naif biaya_core_s: +12.5 [-82.5, +185] tidak beda
+    lokalisasi-naif p99_wrk_ms: +12.7 [+1.17, +15.1] BEDA
+    lokalisasi-hpa70 pelanggaran_slo: +0.0513 [-0.538, +0.128] tidak beda
+    lokalisasi-hpa70 waktu_pulih_s: -30.6 [-105, +45.7] tidak beda
+    lokalisasi-hpa70 biaya_core_s: -85 [-165, +87.5] tidak beda
+    lokalisasi-hpa70 p99_wrk_ms: -6.24 [-18.1, -3.7] BEDA
+    lokalisasi-hpa50 pelanggaran_slo: -0.0256 [-0.462, +0.205] tidak beda
+    lokalisasi-hpa50 waktu_pulih_s: +0.7 [-90, +30.4] tidak beda
+    lokalisasi-hpa50 biaya_core_s: -85 [-205, +57.5] tidak beda
+    lokalisasi-hpa50 p99_wrk_ms: -14 [-21.3, +0.73] tidak beda
+    lokalisasi-statis pelanggaran_slo: -0.0256 [-0.385, +0.231] tidak beda
+    lokalisasi-statis waktu_pulih_s: -14.3 [-105, +30.4] tidak beda
+    lokalisasi-statis biaya_core_s: +165 [+75, +338] BEDA
+    lokalisasi-statis p99_wrk_ms: -1.61 [-15.1, +6.55] tidak beda
+    naif-hpa70 pelanggaran_slo: -0.429 [-0.526, -0.385] BEDA
+    naif-hpa70 waktu_pulih_s: -90.9 [-136, -90] BEDA
+    naif-hpa70 biaya_core_s: -97.5 [-122, -82.5] BEDA
+    naif-hpa70 p99_wrk_ms: -19.3 [-21.4, -16.4] BEDA
+    naif-statis pelanggaran_slo: -0.385 [-0.538, -0.231] BEDA
+    naif-statis waktu_pulih_s: -105 [-105, -75.1] BEDA
+    naif-statis biaya_core_s: +152 [+128, +158] BEDA
+    naif-statis p99_wrk_ms: -15.9 [-16.7, -6.1] BEDA
+    hpa70-statis pelanggaran_slo: +0.0449 [-0.154, +0.154] tidak beda
+    hpa70-statis waktu_pulih_s: -0.2 [-15.3, +60.4] tidak beda
+    hpa70-statis biaya_core_s: +250 [+240, +250] BEDA
+    hpa70-statis p99_wrk_ms: +5.44 [+2.16, +10.9] BEDA
+
+== skenario text:cpu:2
+  hpa50       n=4 pelanggaran_slo=0.692 waktu_pulih_s=151 biaya_core_s=280 p99_wrk_ms=56.2
+  hpa70       n=4 pelanggaran_slo=0.731 waktu_pulih_s=166 biaya_core_s=250 p99_wrk_ms=58.3
+  lokalisasi  n=5 pelanggaran_slo=0.25 waktu_pulih_s=61 biaya_core_s=225 p99_wrk_ms=38.1
+  naif        n=5 pelanggaran_slo=0.308 waktu_pulih_s=60.3 biaya_core_s=240 p99_wrk_ms=34.6
+  statis      n=5 pelanggaran_slo=0.692 waktu_pulih_s=151 biaya_core_s=0 p99_wrk_ms=52.3
+    lokalisasi-naif pelanggaran_slo: +0 [-0.0769, +0] tidak beda
+    lokalisasi-naif waktu_pulih_s: +0.8 [-44.3, +15.1] tidak beda
+    lokalisasi-naif biaya_core_s: -2.5 [-15, +35] tidak beda
+    lokalisasi-naif p99_wrk_ms: -0.03 [-0.73, +6.28] tidak beda
+    lokalisasi-hpa70 pelanggaran_slo: -0.452 [-0.538, -0.385] BEDA
+    lokalisasi-hpa70 waktu_pulih_s: -105 [-120, -59.9] BEDA
+    lokalisasi-hpa70 biaya_core_s: +7.5 [-10, +35] tidak beda
+    lokalisasi-hpa70 p99_wrk_ms: -21 [-35.5, -17.4] BEDA
+    lokalisasi-hpa50 pelanggaran_slo: -0.413 [-0.519, -0.385] BEDA
+    lokalisasi-hpa50 waktu_pulih_s: -89.7 [-90, -60] BEDA
+    lokalisasi-hpa50 biaya_core_s: -38.8 [-55, +25] tidak beda
+    lokalisasi-hpa50 p99_wrk_ms: -17.9 [-27.2, -10.5] BEDA
+    lokalisasi-statis pelanggaran_slo: -0.462 [-0.538, -0.385] BEDA
+    lokalisasi-statis waktu_pulih_s: -89.7 [-120, -60] BEDA
+    lokalisasi-statis biaya_core_s: +225 [+222, +305] BEDA
+    lokalisasi-statis p99_wrk_ms: -14.1 [-29.6, -1.92] BEDA
+    naif-hpa70 pelanggaran_slo: -0.423 [-0.538, -0.308] BEDA
+    naif-hpa70 waktu_pulih_s: -82.9 [-121, -75] BEDA
+    naif-hpa70 biaya_core_s: +5 [+0, +22.5] tidak beda
+    naif-hpa70 p99_wrk_ms: -24.3 [-35.5, -21.3] BEDA
+    naif-statis pelanggaran_slo: -0.462 [-0.538, -0.308] BEDA
+    naif-statis waktu_pulih_s: -90.4 [-121, -75.1] BEDA
+    naif-statis biaya_core_s: +240 [+202, +288] BEDA
+    naif-statis p99_wrk_ms: -14.1 [-29.5, -2.75] BEDA
+    hpa70-statis pelanggaran_slo: +0 [+0, +0] tidak beda
+    hpa70-statis waktu_pulih_s: -0.05 [-0.4, +0] tidak beda
+    hpa70-statis biaya_core_s: +250 [+220, +270] BEDA
+    hpa70-statis p99_wrk_ms: +6.57 [-4.8, +18.8] tidak beda
+
+== skenario text:net:5
+  hpa50       n=5 pelanggaran_slo=0.692 waktu_pulih_s=150 biaya_core_s=0 p99_wrk_ms=39.7
+  hpa70       n=5 pelanggaran_slo=0.692 waktu_pulih_s=151 biaya_core_s=0 p99_wrk_ms=40.6
+  lokalisasi  n=4 pelanggaran_slo=0.692 waktu_pulih_s=150 biaya_core_s=78.8 p99_wrk_ms=40.4
+  naif        n=5 pelanggaran_slo=0.692 waktu_pulih_s=151 biaya_core_s=388 p99_wrk_ms=39.5
+  statis      n=4 pelanggaran_slo=0.721 waktu_pulih_s=151 biaya_core_s=0 p99_wrk_ms=39.9
+    lokalisasi-naif pelanggaran_slo: -0.0288 [-0.0577, +0] tidak beda
+    lokalisasi-naif waktu_pulih_s: -0.2 [-0.5, -0.2] BEDA
+    lokalisasi-naif biaya_core_s: -348 [-375, -255] BEDA
+    lokalisasi-naif p99_wrk_ms: +0.645 [+0.51, +2.02] BEDA
+    lokalisasi-hpa70 pelanggaran_slo: -0.0288 [-0.0577, +0] tidak beda
+    lokalisasi-hpa70 waktu_pulih_s: -0.25 [-0.8, +0.3] tidak beda
+    lokalisasi-hpa70 biaya_core_s: +78.8 [+22.5, +97.5] BEDA
+    lokalisasi-hpa70 p99_wrk_ms: -0.035 [-0.99, +0.74] tidak beda
+    lokalisasi-hpa50 pelanggaran_slo: +0 [+0, +0] tidak beda
+    lokalisasi-hpa50 waktu_pulih_s: +0.15 [-0.3, +0.4] tidak beda
+    lokalisasi-hpa50 biaya_core_s: +78.8 [+22.5, +97.5] BEDA
+    lokalisasi-hpa50 p99_wrk_ms: +0.515 [+0.38, +1.6] BEDA
+    lokalisasi-statis pelanggaran_slo: -0.0288 [-0.0769, +0] tidak beda
+    lokalisasi-statis waktu_pulih_s: -0.45 [-31.1, -0.1] BEDA
+    lokalisasi-statis biaya_core_s: +78.8 [+22.5, +97.5] BEDA
+    lokalisasi-statis p99_wrk_ms: +0.4 [-0.32, +1.99] tidak beda
+    naif-hpa70 pelanggaran_slo: +0 [-0.0577, +0.0577] tidak beda
+    naif-hpa70 waktu_pulih_s: -0.1 [-0.6, +0.8] tidak beda
+    naif-hpa70 biaya_core_s: +388 [+285, +472] BEDA
+    naif-hpa70 p99_wrk_ms: -1.18 [-1.7, -0.13] BEDA
+    naif-statis pelanggaran_slo: -0.00962 [-0.0577, +0.0577] tidak beda
+    naif-statis waktu_pulih_s: -0.2 [-30.9, +0.3] tidak beda
+    naif-statis biaya_core_s: +389 [+352, +472] BEDA
+    naif-statis p99_wrk_ms: -0.175 [-1.03, +0.03] tidak beda
+    hpa70-statis pelanggaran_slo: +0 [-0.0192, +0] tidak beda
+    hpa70-statis waktu_pulih_s: -0.2 [-30.9, +0.2] tidak beda
+    hpa70-statis biaya_core_s: +0 [+0, +0] tidak beda
+    hpa70-statis p99_wrk_ms: +0.69 [+0.16, +1.25] BEDA
+
+== skenario user-mention:cpu:2
+  hpa50       n=5 pelanggaran_slo=0.75 waktu_pulih_s=151 biaya_core_s=265 p99_wrk_ms=48.6
+  hpa70       n=4 pelanggaran_slo=0.692 waktu_pulih_s=150 biaya_core_s=260 p99_wrk_ms=51.5
+  lokalisasi  n=5 pelanggaran_slo=0.231 waktu_pulih_s=60.5 biaya_core_s=225 p99_wrk_ms=26
+  naif        n=5 pelanggaran_slo=0.231 waktu_pulih_s=60.9 biaya_core_s=225 p99_wrk_ms=23.8
+  statis      n=5 pelanggaran_slo=0.692 waktu_pulih_s=150 biaya_core_s=0 p99_wrk_ms=43.7
+    lokalisasi-naif pelanggaran_slo: +0 [-0.353, +0.0769] tidak beda
+    lokalisasi-naif waktu_pulih_s: -15.3 [-60.4, +44.3] tidak beda
+    lokalisasi-naif biaya_core_s: -52.5 [-158, +0] tidak beda
+    lokalisasi-naif p99_wrk_ms: +2.21 [+0.51, +11.7] BEDA
+    lokalisasi-hpa70 pelanggaran_slo: -0.462 [-0.519, -0.385] BEDA
+    lokalisasi-hpa70 waktu_pulih_s: -89.9 [-105, -45.2] BEDA
+    lokalisasi-hpa70 biaya_core_s: -35 [-108, +5] tidak beda
+    lokalisasi-hpa70 p99_wrk_ms: -24.2 [-32.8, -22.2] BEDA
+    lokalisasi-hpa50 pelanggaran_slo: -0.519 [-0.538, -0.462] BEDA
+    lokalisasi-hpa50 waktu_pulih_s: -90.2 [-136, -74.8] BEDA
+    lokalisasi-hpa50 biaya_core_s: -55 [-85, -10] BEDA
+    lokalisasi-hpa50 p99_wrk_ms: -22.6 [-39, -16.3] BEDA
+    lokalisasi-statis pelanggaran_slo: -0.462 [-0.538, -0.385] BEDA
+    lokalisasi-statis waktu_pulih_s: -90 [-136, -45.2] BEDA
+    lokalisasi-statis biaya_core_s: +225 [+172, +225] BEDA
+    lokalisasi-statis p99_wrk_ms: -17.1 [-26.9, -11.5] BEDA
+    naif-hpa70 pelanggaran_slo: -0.337 [-0.462, -0.109] BEDA
+    naif-hpa70 waktu_pulih_s: -67.4 [-89.7, -29.6] BEDA
+    naif-hpa70 biaya_core_s: +53.8 [-55, +142] tidak beda
+    naif-hpa70 p99_wrk_ms: -29.8 [-33.9, -25] BEDA
+    naif-statis pelanggaran_slo: -0.462 [-0.538, -0.109] BEDA
+    naif-statis waktu_pulih_s: -89.5 [-120, -29.8] BEDA
+    naif-statis biaya_core_s: +225 [+225, +382] BEDA
+    naif-statis p99_wrk_ms: -23.5 [-29.1, -12] BEDA
+    hpa70-statis pelanggaran_slo: +0 [-0.0769, +0.0577] tidak beda
+    hpa70-statis waktu_pulih_s: -0.1 [-30.6, +0.2] tidak beda
+    hpa70-statis biaya_core_s: +260 [+220, +280] BEDA
+    hpa70-statis p99_wrk_ms: +8.56 [-4.07, +14.1] tidak beda
+
+akurasi naif: media:cpu:2=1.00, text:cpu:2=0.75, text:net:5=0.67, user-mention:cpu:2=0.67
+
+akurasi lokalisasi: media:cpu:2=0.33, text:cpu:2=1.00, text:net:5=0.00, user-mention:cpu:2=1.00

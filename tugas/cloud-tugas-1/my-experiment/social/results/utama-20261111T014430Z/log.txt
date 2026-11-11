@@ -1,0 +1,100 @@
+text-cpu-2--statis--1 statis text:cpu:2 kode=0  99.000% 52.26ms replika: 
+text-net-5--hpa70--1 hpa70 text:net:5 kode=0  99.000% 40.99ms replika: 
+media-cpu-2--hpa70--1 hpa70 media:cpu:2 kode=0  99.000% 29.14ms replika: media-service=3 
+text-net-5--hpa50--1 hpa50 text:net:5 kode=0  99.000% 40.13ms replika: 
+user-mention-cpu-2--lokalisasi--1 lokalisasi user-mention:cpu:2 kode=0  99.000% 25.17ms replika: 
+text-cpu-2--hpa50--1 hpa50 text:cpu:2 kode=0  99.000% 59.04ms replika: text-service=3 
+text-cpu-2--lokalisasi--1 lokalisasi text:cpu:2 kode=0  99.000% 38.14ms replika: 
+media-cpu-2--hpa50--1 hpa50 media:cpu:2 kode=0  99.000% 34.72ms replika: media-service=3 
+text-net-5--lokalisasi--1 lokalisasi text:net:5 kode=0  99.000% 41.73ms replika: 
+user-mention-cpu-2--naif--1 naif user-mention:cpu:2 kode=0  99.000% 24.37ms replika: 
+user-mention-cpu-2--hpa70--1 hpa70 user-mention:cpu:2 kode=0  99.000% 57.92ms replika: user-mention-service=3 
+text-cpu-2--naif--1 naif text:cpu:2 kode=0  99.000% 38.17ms replika: 
+text-net-5--naif--1 naif text:net:5 kode=0  99.000% 39.71ms replika: 
+media-cpu-2--naif--1 naif media:cpu:2 kode=0  99.000% 9.44ms replika: 
+text-cpu-2--hpa70--1 hpa70 text:cpu:2 kode=0  99.000% 59.49ms replika: text-service=3 
+user-mention-cpu-2--statis--1 statis user-mention:cpu:2 kode=0  99.000% 47.90ms replika: 
+user-mention-cpu-2--hpa50--1 hpa50 user-mention:cpu:2 kode=0  99.000% 44.06ms replika: user-mention-service=3 
+text-net-5--statis--1 statis text:net:5 kode=0  99.000% 39.74ms replika: 
+media-cpu-2--statis--1 statis media:cpu:2 kode=0  99.000% 25.69ms replika: 
+media-cpu-2--lokalisasi--1 lokalisasi media:cpu:2 kode=0  99.000% 24.08ms replika: 
+media-cpu-2--naif--2 naif media:cpu:2 kode=0  99.000% 9.50ms replika: 
+text-net-5--naif--2 naif text:net:5 kode=0  99.000% 39.36ms replika: 
+user-mention-cpu-2--lokalisasi--2 lokalisasi user-mention:cpu:2 kode=0  99.000% 20.48ms replika: 
+user-mention-cpu-2--naif--2 naif user-mention:cpu:2 kode=0  99.000% 15.28ms replika: 
+media-cpu-2--lokalisasi--2 lokalisasi media:cpu:2 kode=0  99.000% 24.62ms replika: 
+text-net-5--hpa50--2 hpa50 text:net:5 kode=0  99.000% 39.71ms replika: 
+text-cpu-2--statis--2 statis text:cpu:2 kode=0  99.000% 61.12ms replika: 
+text-net-5--lokalisasi--2 lokalisasi text:net:5 kode=0  99.000% 2.04s  replika: 
+user-mention-cpu-2--hpa70--2 hpa70 user-mention:cpu:2 kode=0  99.000% 588.29ms replika: user-mention-service=3 
+user-mention-cpu-2--statis--2 statis user-mention:cpu:2 kode=0  99.000% 37.53ms replika: 
+text-cpu-2--hpa50--2 hpa50 text:cpu:2 kode=0  99.000% 53.85ms replika: text-service=3 
+user-mention-cpu-2--hpa50--2 hpa50 user-mention:cpu:2 kode=0  99.000% 59.49ms replika: user-mention-service=3 
+text-net-5--hpa70--2 hpa70 text:net:5 kode=0  99.000% 40.54ms replika: 
+text-cpu-2--naif--2 naif text:cpu:2 kode=0  99.000% 34.59ms replika: 
+text-cpu-2--hpa70--2 hpa70 text:cpu:2 kode=0  99.000% 56.32ms replika: text-service=3 
+text-cpu-2--lokalisasi--2 lokalisasi text:cpu:2 kode=0  99.000% 38.94ms replika: 
+media-cpu-2--hpa50--2 hpa50 media:cpu:2 kode=0  99.000% 23.89ms replika: media-service=3 
+text-net-5--statis--2 statis text:net:5 kode=0  99.000% 2.62s  replika: 
+media-cpu-2--statis--2 statis media:cpu:2 kode=0  99.000% 25.42ms replika: 
+media-cpu-2--hpa70--2 hpa70 media:cpu:2 kode=0  99.000% 30.86ms replika: media-service=3 
+media-cpu-2--hpa70--3 hpa70 media:cpu:2 kode=0  99.000% 25.84ms replika: media-service=3 
+media-cpu-2--naif--3 naif media:cpu:2 kode=0  99.000% 9.49ms replika: 
+user-mention-cpu-2--statis--3 statis user-mention:cpu:2 kode=0  99.000% 43.68ms replika: 
+user-mention-cpu-2--hpa50--3 hpa50 user-mention:cpu:2 kode=0  99.000% 44.96ms replika: user-mention-service=3 
+text-cpu-2--naif--3 naif text:cpu:2 kode=0  99.000% 31.42ms replika: 
+text-net-5--lokalisasi--3 lokalisasi text:net:5 kode=0  99.000% 40.06ms replika: 
+user-mention-cpu-2--hpa70--3 hpa70 user-mention:cpu:2 kode=0  99.000% 50.78ms replika: user-mention-service=3 
+text-net-5--naif--3 naif text:net:5 kode=0  99.000% 39.55ms replika: 
+text-cpu-2--lokalisasi--3 lokalisasi text:cpu:2 kode=0  99.000% 31.39ms replika: 
+user-mention-cpu-2--naif--3 naif user-mention:cpu:2 kode=0  99.000% 16.91ms replika: 
+text-cpu-2--statis--3 statis text:cpu:2 kode=0  99.000% 60.96ms replika: 
+text-net-5--hpa70--3 hpa70 text:net:5 kode=0  99.000% 40.58ms replika: 
+media-cpu-2--lokalisasi--3 lokalisasi media:cpu:2 kode=0  99.000% 22.14ms replika: 
+text-cpu-2--hpa50--3 hpa50 text:cpu:2 kode=0  99.000% 58.62ms replika: text-service=3 
+text-net-5--hpa50--3 hpa50 text:net:5 kode=0  99.000% 39.68ms replika: 
+user-mention-cpu-2--lokalisasi--3 lokalisasi user-mention:cpu:2 kode=0  99.000% 28.62ms replika: 
+media-cpu-2--hpa50--3 hpa50 media:cpu:2 kode=0  99.000% 36.16ms replika: media-service=3 
+text-cpu-2--hpa70--3 hpa70 text:cpu:2 kode=0  99.000% 66.88ms replika: text-service=3 
+media-cpu-2--statis--3 statis media:cpu:2 kode=0  99.000% 15.59ms replika: 
+text-net-5--statis--3 statis text:net:5 kode=0  99.000% 39.87ms replika: 
+text-net-5--hpa70--4 hpa70 text:net:5 kode=0  99.000% 40.19ms replika: 
+user-mention-cpu-2--lokalisasi--4 lokalisasi user-mention:cpu:2 kode=0  99.000% 26.03ms replika: 
+text-cpu-2--lokalisasi--4 lokalisasi text:cpu:2 kode=0  99.000% 40.58ms replika: 
+text-net-5--naif--4 naif text:net:5 kode=0  99.000% 40.06ms replika: 
+user-mention-cpu-2--hpa50--4 hpa50 user-mention:cpu:2 kode=0  99.000% 48.64ms replika: user-mention-service=3 
+media-cpu-2--statis--4 statis media:cpu:2 kode=0  99.000% 25.81ms replika: 
+media-cpu-2--naif--4 naif media:cpu:2 kode=0  99.000% 9.15ms replika: 
+text-cpu-2--hpa70--4 hpa70 text:cpu:2 kode=0  99.000% 6.26s  replika: text-service=3 
+text-net-5--lokalisasi--4 lokalisasi text:net:5 kode=0  99.000% 40.64ms replika: 
+user-mention-cpu-2--naif--4 naif user-mention:cpu:2 kode=0  99.000% 23.82ms replika: 
+text-net-5--statis--4 statis text:net:5 kode=0  99.000% 40.03ms replika: 
+user-mention-cpu-2--hpa70--4 hpa70 user-mention:cpu:2 kode=0  99.000% 48.86ms replika: user-mention-service=3 
+text-cpu-2--naif--4 naif text:cpu:2 kode=0  99.000% 41.31ms replika: 
+media-cpu-2--hpa70--4 hpa70 media:cpu:2 kode=0  99.000% 27.97ms replika: media-service=3 
+text-net-5--hpa50--4 hpa50 text:net:5 kode=0  99.000% 40.00ms replika: 
+user-mention-cpu-2--statis--4 statis user-mention:cpu:2 kode=0  99.000% 52.93ms replika: 
+text-cpu-2--statis--4 statis text:cpu:2 kode=0  99.000% 44.06ms replika: 
+media-cpu-2--lokalisasi--4 lokalisasi media:cpu:2 kode=0  99.000% 10.72ms replika: 
+text-cpu-2--hpa50--4 hpa50 text:cpu:2 kode=0  99.000% 51.07ms replika: text-service=3 
+media-cpu-2--hpa50--4 hpa50 media:cpu:2 kode=0  99.000% 32.06ms replika: media-service=3 
+user-mention-cpu-2--lokalisasi--5 lokalisasi user-mention:cpu:2 kode=0  99.000% 26.56ms replika: 
+media-cpu-2--hpa50--5 hpa50 media:cpu:2 kode=0  99.000% 25.98ms replika: media-service=3 
+text-cpu-2--lokalisasi--5 lokalisasi text:cpu:2 kode=0  99.000% 36.45ms replika: 
+text-cpu-2--hpa50--5 hpa50 text:cpu:2 kode=0  99.000% 6.85s  replika: text-service=3 
+media-cpu-2--hpa70--5 hpa70 media:cpu:2 kode=0  99.000% 28.64ms replika: media-service=3 
+user-mention-cpu-2--hpa50--5 hpa50 user-mention:cpu:2 kode=0  99.000% 51.42ms replika: user-mention-service=3 
+text-cpu-2--naif--5 naif text:cpu:2 kode=0  99.000% 30.17ms replika: 
+user-mention-cpu-2--hpa70--5 hpa70 user-mention:cpu:2 kode=0  99.000% 52.13ms replika: user-mention-service=3 
+text-net-5--hpa70--5 hpa70 text:net:5 kode=0  99.000% 40.64ms replika: 
+text-net-5--naif--5 naif text:net:5 kode=0  99.000% 38.94ms replika: 
+media-cpu-2--statis--5 statis media:cpu:2 kode=0  99.000% 17.69ms replika: 
+text-net-5--hpa50--5 hpa50 text:net:5 kode=0  99.000% 39.26ms replika: 
+text-net-5--lokalisasi--5 lokalisasi text:net:5 kode=0  99.000% 39.65ms replika: 
+text-net-5--statis--5 statis text:net:5 kode=0  99.000% 39.97ms replika: 
+text-cpu-2--hpa70--5 hpa70 text:cpu:2 kode=0  99.000% 57.12ms replika: text-service=3 
+user-mention-cpu-2--naif--5 naif user-mention:cpu:2 kode=0  99.000% 26.05ms replika: 
+user-mention-cpu-2--statis--5 statis user-mention:cpu:2 kode=0  99.000% 38.05ms replika: 
+media-cpu-2--lokalisasi--5 lokalisasi media:cpu:2 kode=0  99.000% 10.49ms replika: 
+text-cpu-2--statis--5 statis text:cpu:2 kode=0  99.000% 38.37ms replika: 
+media-cpu-2--naif--5 naif media:cpu:2 kode=0  99.000% 9.32ms replika: 

@@ -1,0 +1,6 @@
+SLO 12.35 ms, CI_MIN 4.0; jendela injeksi dengan p99_cp > SLO pada run statis
+skenario               n   naif  lokal  RI saja  diam  CI sasaran (min-maks)  salah pilih lokalisasi
+media:cpu:2           34   1.00   0.18     0.97    19    1.0-9.5              {'user-mention-service': 4, 'home-timeline-service': 2, 'text-service': 1, 'social-graph-service': 1, 'url-shorten-service': 1}
+text:cpu:2            40   0.62   1.00     1.00     0   63.3-137.1            {}
+text:net:5            39   0.67   0.00     0.10    29    1.0-2.1              {'user-mention-service': 1, 'social-graph-service': 5, 'home-timeline-service': 2, 'post-storage-service': 2}
+user-mention:cpu:2    40   0.97   1.00     0.75     0   69.0-268.7            {}
