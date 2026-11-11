@@ -1,0 +1,3 @@
+compose: Successfully upload post
+home-timeline: [{"timestamp":"1794321731912","user_mentions":[{"user_id":"2","username":"username_2"}],"post_id":"933390188058804224","text":"uji asap @username_2 http:\/\/short-url\/p6ygi7kTbE","req_id":"2032839150
+layanan di Jaeger: {"data":["nginx-web-server","social-graph-service","post-storage-service","unique-id-service","url-shorten-service","user-service","user-timeline-service","compose-post-service","home-timeline-service","text-service","media-service","user-mention-service"],"total":12,"limit":0,"offset":0,"errors":null}

@@ -1,0 +1,186 @@
+== Prasyarat
+docker server 29.8.2
+== Image
+sha256:0bd7dca6272a09aa20d8cfeec14bb54aab3ecaff686e269c2911d6bc473ec888
+sha256:e1ce84ca797cd705e49e7f82cb90571f6a8fc4f0ca7aebd08d34ef19096a09b2
+sha256:9c35df5d8e7f600565dfb783bc20be96b0dc3fb20b2128b8572fef0b7da26665
+Image: "social-network-inj:6ecb097" with ID "sha256:0bd7dca6272a09aa20d8cfeec14bb54aab3ecaff686e269c2911d6bc473ec888" not yet present on node "mylab99-worker", loading...
+Image: "social-network-inj:6ecb097" with ID "sha256:0bd7dca6272a09aa20d8cfeec14bb54aab3ecaff686e269c2911d6bc473ec888" not yet present on node "mylab99-worker2", loading...
+Image: "social-network-inj:6ecb097" with ID "sha256:0bd7dca6272a09aa20d8cfeec14bb54aab3ecaff686e269c2911d6bc473ec888" not yet present on node "mylab99-control-plane", loading...
+Image: "social-network-inj:6ecb097" with ID "sha256:0bd7dca6272a09aa20d8cfeec14bb54aab3ecaff686e269c2911d6bc473ec888" not yet present on node "mylab99-worker3", loading...
+Image: "social-network-berkas:6ecb097" with ID "sha256:e1ce84ca797cd705e49e7f82cb90571f6a8fc4f0ca7aebd08d34ef19096a09b2" not yet present on node "mylab99-worker", loading...
+Image: "social-network-berkas:6ecb097" with ID "sha256:e1ce84ca797cd705e49e7f82cb90571f6a8fc4f0ca7aebd08d34ef19096a09b2" not yet present on node "mylab99-worker2", loading...
+Image: "social-network-berkas:6ecb097" with ID "sha256:e1ce84ca797cd705e49e7f82cb90571f6a8fc4f0ca7aebd08d34ef19096a09b2" not yet present on node "mylab99-control-plane", loading...
+Image: "social-network-berkas:6ecb097" with ID "sha256:e1ce84ca797cd705e49e7f82cb90571f6a8fc4f0ca7aebd08d34ef19096a09b2" not yet present on node "mylab99-worker3", loading...
+Image: "wrk2-social:6ecb097-p10" with ID "sha256:9c35df5d8e7f600565dfb783bc20be96b0dc3fb20b2128b8572fef0b7da26665" not yet present on node "mylab99-worker", loading...
+Image: "wrk2-social:6ecb097-p10" with ID "sha256:9c35df5d8e7f600565dfb783bc20be96b0dc3fb20b2128b8572fef0b7da26665" not yet present on node "mylab99-worker2", loading...
+Image: "wrk2-social:6ecb097-p10" with ID "sha256:9c35df5d8e7f600565dfb783bc20be96b0dc3fb20b2128b8572fef0b7da26665" not yet present on node "mylab99-control-plane", loading...
+Image: "wrk2-social:6ecb097-p10" with ID "sha256:9c35df5d8e7f600565dfb783bc20be96b0dc3fb20b2128b8572fef0b7da26665" not yet present on node "mylab99-worker3", loading...
+[social-network-inj:6ecb097] sha256:0bd7dca6272a09aa20d8cfeec14bb54aab3ecaff686e269c2911d6bc473ec888
+[social-network-berkas:6ecb097] sha256:e1ce84ca797cd705e49e7f82cb90571f6a8fc4f0ca7aebd08d34ef19096a09b2
+[wrk2-social:6ecb097-p10] sha256:9c35df5d8e7f600565dfb783bc20be96b0dc3fb20b2128b8572fef0b7da26665
+== Manifest (sampling Jaeger 0.1)
+namespace/social-net created
+configmap/compose-post-service created
+configmap/home-timeline-redis created
+configmap/home-timeline-service created
+configmap/jaeger created
+configmap/media-frontend created
+configmap/media-memcached created
+configmap/media-mongodb created
+configmap/media-service created
+configmap/nginx-thrift created
+configmap/post-storage-memcached created
+configmap/post-storage-mongodb created
+configmap/post-storage-service created
+configmap/social-graph-mongodb created
+configmap/social-graph-redis created
+configmap/social-graph-service created
+configmap/text-service created
+configmap/unique-id-service created
+configmap/url-shorten-memcached created
+configmap/url-shorten-mongodb created
+configmap/url-shorten-service created
+configmap/user-memcached created
+configmap/user-mention-service created
+configmap/user-mongodb created
+configmap/user-service created
+configmap/user-timeline-mongodb created
+configmap/user-timeline-redis created
+configmap/user-timeline-service created
+service/compose-post-service created
+service/home-timeline-redis created
+service/home-timeline-service created
+service/jaeger created
+service/media-frontend created
+service/media-memcached created
+service/media-mongodb created
+service/media-service created
+service/nginx-thrift created
+service/post-storage-memcached created
+service/post-storage-mongodb created
+service/post-storage-service created
+service/social-graph-mongodb created
+service/social-graph-redis created
+service/social-graph-service created
+service/text-service created
+service/unique-id-service created
+service/url-shorten-memcached created
+service/url-shorten-mongodb created
+service/url-shorten-service created
+service/user-memcached created
+service/user-mention-service created
+service/user-mongodb created
+service/user-service created
+service/user-timeline-mongodb created
+service/user-timeline-redis created
+service/user-timeline-service created
+deployment.apps/compose-post-service created
+deployment.apps/home-timeline-redis created
+deployment.apps/home-timeline-service created
+deployment.apps/jaeger created
+deployment.apps/media-frontend created
+deployment.apps/media-memcached created
+deployment.apps/media-mongodb created
+deployment.apps/media-service created
+deployment.apps/nginx-thrift created
+deployment.apps/post-storage-memcached created
+deployment.apps/post-storage-mongodb created
+deployment.apps/post-storage-service created
+deployment.apps/social-graph-mongodb created
+deployment.apps/social-graph-redis created
+deployment.apps/social-graph-service created
+deployment.apps/text-service created
+deployment.apps/unique-id-service created
+deployment.apps/url-shorten-memcached created
+deployment.apps/url-shorten-mongodb created
+deployment.apps/url-shorten-service created
+deployment.apps/user-memcached created
+deployment.apps/user-mention-service created
+deployment.apps/user-mongodb created
+deployment.apps/user-service created
+deployment.apps/user-timeline-mongodb created
+deployment.apps/user-timeline-redis created
+deployment.apps/user-timeline-service created
+ingress.networking.k8s.io/social created
+deployment.apps/wrk2 created
+Waiting for deployment "compose-post-service" rollout to finish: 0 of 1 updated replicas are available...
+deployment "compose-post-service" successfully rolled out
+Waiting for deployment "home-timeline-redis" rollout to finish: 0 of 1 updated replicas are available...
+deployment "home-timeline-redis" successfully rolled out
+deployment "home-timeline-service" successfully rolled out
+deployment "jaeger" successfully rolled out
+Waiting for deployment "media-frontend" rollout to finish: 0 of 1 updated replicas are available...
+deployment "media-frontend" successfully rolled out
+deployment "media-memcached" successfully rolled out
+deployment "media-mongodb" successfully rolled out
+deployment "media-service" successfully rolled out
+Waiting for deployment "nginx-thrift" rollout to finish: 0 of 1 updated replicas are available...
+deployment "nginx-thrift" successfully rolled out
+deployment "post-storage-memcached" successfully rolled out
+deployment "post-storage-mongodb" successfully rolled out
+deployment "post-storage-service" successfully rolled out
+deployment "social-graph-mongodb" successfully rolled out
+deployment "social-graph-redis" successfully rolled out
+deployment "social-graph-service" successfully rolled out
+deployment "text-service" successfully rolled out
+deployment "unique-id-service" successfully rolled out
+deployment "url-shorten-memcached" successfully rolled out
+deployment "url-shorten-mongodb" successfully rolled out
+deployment "url-shorten-service" successfully rolled out
+deployment "user-memcached" successfully rolled out
+deployment "user-mention-service" successfully rolled out
+deployment "user-mongodb" successfully rolled out
+deployment "user-service" successfully rolled out
+deployment "user-timeline-mongodb" successfully rolled out
+Waiting for deployment "user-timeline-redis" rollout to finish: 0 of 1 updated replicas are available...
+deployment "user-timeline-redis" successfully rolled out
+deployment "user-timeline-service" successfully rolled out
+deployment "wrk2" successfully rolled out
+NAME                                      READY   STATUS    RESTARTS   AGE   IP             NODE              NOMINATED NODE   READINESS GATES
+compose-post-service-5c79664fb9-xf45n     1/1     Running   0          46s   10.244.1.93    mylab99-worker2   <none>           <none>
+home-timeline-redis-7db5684d6c-j5ktz      1/1     Running   0          46s   10.244.1.94    mylab99-worker2   <none>           <none>
+home-timeline-service-765bc8cb97-dj74g    1/1     Running   0          46s   10.244.2.7     mylab99-worker3   <none>           <none>
+jaeger-98bd68dcd-g2vls                    1/1     Running   0          46s   10.244.2.8     mylab99-worker3   <none>           <none>
+media-frontend-5f5c788b86-2s6pr           1/1     Running   0          46s   10.244.3.57    mylab99-worker    <none>           <none>
+media-memcached-74984dcf-qcc5x            1/1     Running   0          46s   10.244.1.95    mylab99-worker2   <none>           <none>
+media-mongodb-67569f6859-hhbnx            1/1     Running   0          46s   10.244.1.96    mylab99-worker2   <none>           <none>
+media-service-5dfb5b5fdf-c64ff            1/1     Running   0          46s   10.244.2.9     mylab99-worker3   <none>           <none>
+nginx-thrift-79d74d89d4-7pf4p             1/1     Running   0          46s   10.244.1.97    mylab99-worker2   <none>           <none>
+post-storage-memcached-79455b654f-znxwx   1/1     Running   0          45s   10.244.3.58    mylab99-worker    <none>           <none>
+post-storage-mongodb-6569c4fb59-799qr     1/1     Running   0          45s   10.244.3.59    mylab99-worker    <none>           <none>
+post-storage-service-7f47bb5674-s48ck     1/1     Running   0          45s   10.244.3.60    mylab99-worker    <none>           <none>
+social-graph-mongodb-569b65c86c-268v2     1/1     Running   0          45s   10.244.3.61    mylab99-worker    <none>           <none>
+social-graph-redis-78599cdcd6-g582k       1/1     Running   0          45s   10.244.1.98    mylab99-worker2   <none>           <none>
+social-graph-service-6864df4bf6-qr5s4     1/1     Running   0          44s   10.244.2.10    mylab99-worker3   <none>           <none>
+text-service-8695bfcbc8-krs65             1/1     Running   0          44s   10.244.2.11    mylab99-worker3   <none>           <none>
+unique-id-service-59d64dbb99-wd4l8        1/1     Running   0          44s   10.244.2.12    mylab99-worker3   <none>           <none>
+url-shorten-memcached-6cbcd4895-64ncl     1/1     Running   0          44s   10.244.2.13    mylab99-worker3   <none>           <none>
+url-shorten-mongodb-64789db778-xwl2t      1/1     Running   0          44s   10.244.3.62    mylab99-worker    <none>           <none>
+url-shorten-service-f4c54bd7f-q5mxg       1/1     Running   0          44s   10.244.2.14    mylab99-worker3   <none>           <none>
+user-memcached-77cc7449b5-8s45j           1/1     Running   0          43s   10.244.3.63    mylab99-worker    <none>           <none>
+user-mention-service-75b98dc986-gdncc     1/1     Running   0          43s   10.244.2.15    mylab99-worker3   <none>           <none>
+user-mongodb-9c87784b4-pldqd              1/1     Running   0          43s   10.244.1.99    mylab99-worker2   <none>           <none>
+user-service-74896cd554-gft5x             1/1     Running   0          43s   10.244.1.100   mylab99-worker2   <none>           <none>
+user-timeline-mongodb-6d996fb74b-46vfl    1/1     Running   0          42s   10.244.1.101   mylab99-worker2   <none>           <none>
+user-timeline-redis-8455fdbdf5-c8wsz      1/1     Running   0          42s   10.244.3.64    mylab99-worker    <none>           <none>
+user-timeline-service-54f4f84b85-lt92p    1/1     Running   0          42s   10.244.2.16    mylab99-worker3   <none>           <none>
+wrk2-664f865f47-d7j84                     1/1     Running   0          42s   10.244.2.17    mylab99-worker3   <none>           <none>
+docker.io/jaegertracing/all-in-one:1.57.0 docker.io/jaegertracing/all-in-one@sha256:8f165334f418ca53691ce358c19b4244226ed35c5d18408c5acf305af2065fb9
+docker.io/library/memcached:1.6.7 docker.io/library/memcached@sha256:007b9ca55759c6ef3dcc9a08be6b45b31147bdd1db28358280fd62360387b9dd
+docker.io/library/mongo:4.4.6 docker.io/library/mongo@sha256:6efa052039903e731e4a5550c68a13c4869ddc93742c716332883fd9c77eb79b
+docker.io/library/redis:6.2.4 docker.io/library/redis@sha256:6bc98f513258e0c17bd150a7a26f38a8ce3e7d584f0c451cf31df70d461a200a
+docker.io/library/social-network-inj:6ecb097 docker.io/library/import-2026-11-10@sha256:447b5857e4100f517bd5df2e6ea2f6fe9fa4cb4e9378c16a1db92c83c8ead0e1
+docker.io/library/wrk2-social:6ecb097-p10 sha256:91109edabbbd1b432259099902b81c8249a390e4ba45bd1383baa2a1e754d410
+docker.io/yg397/media-frontend:xenial docker.io/yg397/media-frontend@sha256:272049995f2929435b91da34f20fc16216a7f974d1b8f9afa0ccbb529f1a9840
+docker.io/yg397/openresty-thrift:xenial docker.io/yg397/openresty-thrift@sha256:6c295fda3c2f6b941d85ebf16421bafac0dcf72450c96f53a2d031b29d8c81ef
+== Graf sosial socfb-Reed98 (962 pengguna, 18.812 follow) + postingan awal
+9500
+9550
+9600
+9650
+Succeeded: 9699
+compose: Successfully upload post
+home-timeline: [{"timestamp":"1794321731912","user_mentions":[{"user_id":"2","username":"username_2"}],"post_id":"933390188058804224","text":"uji asap @username_2 http:\/\/short-url\/p6ygi7kTbE","req_id":"2032839150
+layanan di Jaeger: {"data":["nginx-web-server","social-graph-service","post-storage-service","unique-id-service","url-shorten-service","user-service","user-timeline-service","compose-post-service","home-timeline-service","text-service","media-service","user-mention-service"],"total":12,"limit":0,"offset":0,"errors":null}
+Bukti S-F0 di /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/my-experiment/social/results/f0-20261110T143904Z

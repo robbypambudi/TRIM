@@ -1,0 +1,45 @@
+# Override chart helm socialnetwork (DeathStarBench 6ecb097). Setiap baris adalah penyesuaian yang dicatat di
+# k8s/PENYESUAIAN.md. Prinsipnya sama dengan studi kasus Hotel supaya kedua studi kasus sebanding.
+global:
+  # S2: CPU sama dengan Hotel (request 100m, limit 1 core). Batas memori chart (128Mi) dihapus oleh rapikan.py
+  #     tidak membatasi memori dan MongoDB/Redis dapat OOM dengan 128Mi.
+  resources:
+    requests: {cpu: 100m}
+    limits: {cpu: 1000m}
+  # S3: image service dibangun lokal dari source commit yang dipatok (bukan :latest Docker Hub).
+  defaultImageVersion: "6ecb097"
+  jaeger:
+    samplerParam: 0.1          # S4: sama dengan Hotel (bawaan chart juga 0,1)
+
+# S3: semua service C++ memakai image lokal (source 6ecb097 + stress-ng + iproute2).
+compose-post-service:   &svc {container: {image: library/social-network-inj, imagePullPolicy: Never}}
+home-timeline-service:  *svc
+media-service:          *svc
+post-storage-service:   *svc
+social-graph-service:   *svc
+text-service:           *svc
+unique-id-service:      *svc
+url-shorten-service:    *svc
+user-mention-service:   *svc
+user-service:           *svc
+user-timeline-service:  *svc
+
+# S5: Jaeger dipatok ke versi yang sama dengan Hotel.
+jaeger:
+  container: {imageVersion: "1.57.0"}
+
+# S1: initContainer "git clone fork" diganti image berisi berkas dari commit yang dipatok.
+nginx-thrift:
+  initContainer:
+    image: library/social-network-berkas
+    imageVersion: "6ecb097"
+    imagePullPolicy: Never
+    command: /bin/sh
+    args: ["-c", "cp -r /src/gen-lua/* /gen-lua/ && cp -r /src/lua-thrift/* /lua-thrift/ && cp -r /src/lua-scripts/* /lua-scripts/ && cp -r /src/pages/* /pages/ && cp /src/keys/* /keys/"]
+media-frontend:
+  initContainer:
+    image: library/social-network-berkas
+    imageVersion: "6ecb097"
+    imagePullPolicy: Never
+    command: /bin/sh
+    args: ["-c", "cp -r /src/media-lua-scripts/* /lua-scripts/"]

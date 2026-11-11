@@ -1,0 +1,3 @@
+[social-network-inj:6ecb097] sha256:0bd7dca6272a09aa20d8cfeec14bb54aab3ecaff686e269c2911d6bc473ec888
+[social-network-berkas:6ecb097] sha256:e1ce84ca797cd705e49e7f82cb90571f6a8fc4f0ca7aebd08d34ef19096a09b2
+[wrk2-social:6ecb097-p10] sha256:9c35df5d8e7f600565dfb783bc20be96b0dc3fb20b2128b8572fef0b7da26665

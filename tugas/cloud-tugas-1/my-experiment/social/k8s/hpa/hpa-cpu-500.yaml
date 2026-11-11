@@ -1,0 +1,122 @@
+# HPA-CPU baseline Social Network: target rata-rata 500m per pod, maks 3 replika (= LIMIT_MAKS autoscaler 3 core). Sama dengan Hotel.
+---
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata: {name: compose-post-service, namespace: social-net}
+spec:
+  scaleTargetRef: {apiVersion: apps/v1, kind: Deployment, name: compose-post-service}
+  minReplicas: 1
+  maxReplicas: 3
+  metrics:
+  - type: Resource
+    resource: {name: cpu, target: {type: AverageValue, averageValue: 500m}}
+---
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata: {name: home-timeline-service, namespace: social-net}
+spec:
+  scaleTargetRef: {apiVersion: apps/v1, kind: Deployment, name: home-timeline-service}
+  minReplicas: 1
+  maxReplicas: 3
+  metrics:
+  - type: Resource
+    resource: {name: cpu, target: {type: AverageValue, averageValue: 500m}}
+---
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata: {name: media-service, namespace: social-net}
+spec:
+  scaleTargetRef: {apiVersion: apps/v1, kind: Deployment, name: media-service}
+  minReplicas: 1
+  maxReplicas: 3
+  metrics:
+  - type: Resource
+    resource: {name: cpu, target: {type: AverageValue, averageValue: 500m}}
+---
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata: {name: post-storage-service, namespace: social-net}
+spec:
+  scaleTargetRef: {apiVersion: apps/v1, kind: Deployment, name: post-storage-service}
+  minReplicas: 1
+  maxReplicas: 3
+  metrics:
+  - type: Resource
+    resource: {name: cpu, target: {type: AverageValue, averageValue: 500m}}
+---
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata: {name: social-graph-service, namespace: social-net}
+spec:
+  scaleTargetRef: {apiVersion: apps/v1, kind: Deployment, name: social-graph-service}
+  minReplicas: 1
+  maxReplicas: 3
+  metrics:
+  - type: Resource
+    resource: {name: cpu, target: {type: AverageValue, averageValue: 500m}}
+---
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata: {name: text-service, namespace: social-net}
+spec:
+  scaleTargetRef: {apiVersion: apps/v1, kind: Deployment, name: text-service}
+  minReplicas: 1
+  maxReplicas: 3
+  metrics:
+  - type: Resource
+    resource: {name: cpu, target: {type: AverageValue, averageValue: 500m}}
+---
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata: {name: unique-id-service, namespace: social-net}
+spec:
+  scaleTargetRef: {apiVersion: apps/v1, kind: Deployment, name: unique-id-service}
+  minReplicas: 1
+  maxReplicas: 3
+  metrics:
+  - type: Resource
+    resource: {name: cpu, target: {type: AverageValue, averageValue: 500m}}
+---
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata: {name: url-shorten-service, namespace: social-net}
+spec:
+  scaleTargetRef: {apiVersion: apps/v1, kind: Deployment, name: url-shorten-service}
+  minReplicas: 1
+  maxReplicas: 3
+  metrics:
+  - type: Resource
+    resource: {name: cpu, target: {type: AverageValue, averageValue: 500m}}
+---
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata: {name: user-mention-service, namespace: social-net}
+spec:
+  scaleTargetRef: {apiVersion: apps/v1, kind: Deployment, name: user-mention-service}
+  minReplicas: 1
+  maxReplicas: 3
+  metrics:
+  - type: Resource
+    resource: {name: cpu, target: {type: AverageValue, averageValue: 500m}}
+---
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata: {name: user-service, namespace: social-net}
+spec:
+  scaleTargetRef: {apiVersion: apps/v1, kind: Deployment, name: user-service}
+  minReplicas: 1
+  maxReplicas: 3
+  metrics:
+  - type: Resource
+    resource: {name: cpu, target: {type: AverageValue, averageValue: 500m}}
+---
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata: {name: user-timeline-service, namespace: social-net}
+spec:
+  scaleTargetRef: {apiVersion: apps/v1, kind: Deployment, name: user-timeline-service}
+  minReplicas: 1
+  maxReplicas: 3
+  metrics:
+  - type: Resource
+    resource: {name: cpu, target: {type: AverageValue, averageValue: 500m}}

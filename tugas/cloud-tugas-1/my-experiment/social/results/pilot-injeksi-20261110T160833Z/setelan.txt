@@ -1,0 +1,1 @@
+RPS=200 SEBELUM=45 LAMA=60 SESUDAH=45 skenario: text:cpu:2 media:cpu:2 user:cpu:2 unique-id:cpu:2 compose-post:cpu:2 post-storage:cpu:2 home-timeline:cpu:2 text:net:2 text:net:5

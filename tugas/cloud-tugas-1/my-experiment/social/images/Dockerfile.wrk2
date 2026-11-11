@@ -1,0 +1,5 @@
+# wrk2 DeathStarBench + patch jam monotonic (P10 dari studi kasus Hotel) + skrip Lua Social Network asli.
+ARG BASE
+FROM ${BASE}
+COPY compose-post.lua mixed-workload.lua read-home-timeline.lua read-user-timeline.lua /skrip/
+CMD ["sleep", "infinity"]

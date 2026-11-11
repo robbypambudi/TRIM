@@ -1,0 +1,13 @@
+== Prasyarat
+docker server 29.8.2
+== Image
+sha256:4efc8e767cf3a5561afa809b1d9b03decbabd9e2cf0c82256045c856cff952e5
+sha256:a8ba554060a744810c1db2365e59b6fd9638c8a254139827461efc6d6b1bd351
+Dockerfile.berkas:11
+--------------------
+   9 |     COPY nginx-web-server/pages /src/pages
+  10 |     COPY keys /src/keys
+  11 | >>> COPY media-frontend/lua-scripts /src/media-lua-scripts
+  12 |     
+--------------------
+ERROR: failed to build: failed to solve: failed to compute cache key: failed to calculate checksum of ref 88si68wyah003hawqx79phjv6::z1k321d5mdo1nipkq5g4hjt7a: "/media-frontend/lua-scripts": not found

@@ -1,0 +1,10 @@
+text:cpu:2 kode=0  99.000% 44.99ms
+media:cpu:2 kode=0  99.000% 27.89ms
+user:cpu:2 kode=0  99.000% 26.88ms
+unique-id:cpu:2 kode=0  99.000% 17.68ms
+compose-post:cpu:2 kode=0  99.000% 54.27ms
+post-storage:cpu:2 kode=0  99.000% 43.74ms
+home-timeline:cpu:2 kode=0  99.000% 37.95ms
+text:net:2 kode=0  99.000% 17.15ms
+text:net:5 kode=0  99.000% 38.14ms
+Hasil: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/my-experiment/social/results/pilot-injeksi-20261110T160833Z

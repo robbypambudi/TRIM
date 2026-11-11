@@ -1,0 +1,6 @@
+langkah dianalisis: >= 100 RPS (langkah lebih rendah = pemanasan)
+p99 dasar (median, 100 RPS): 8.91 ms; batas sehat p99 <= 26.73 ms
+knee per ulangan: {1: 400, 2: 500, 3: 400}
+knee F1 (median): 400 RPS (min 400, maks 500)
+beban 50% knee: 200 RPS; beban 70% knee: 280 RPS
+SLO = 2 x median p99 pada 200 RPS (9.17 ms) = 18.34 ms

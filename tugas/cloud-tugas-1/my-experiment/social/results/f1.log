@@ -1,0 +1,43 @@
+== ulangan 1: reset
+reset selesai 2026-11-10T15:07:25Z
+u1 R=50 kode=0 restart=0->0  99.000% 7.70ms
+u1 R=100 kode=0 restart=0->0  99.000% 8.73ms
+u1 R=150 kode=0 restart=0->0  99.000% 8.25ms
+u1 R=200 kode=0 restart=0->0  99.000% 8.45ms
+u1 R=250 kode=0 restart=0->0  99.000% 9.48ms
+u1 R=300 kode=0 restart=0->0  99.000% 10.22ms
+u1 R=350 kode=0 restart=0->0  99.000% 9.00ms
+u1 R=400 kode=0 restart=0->0  99.000% 18.14ms
+u1 R=500 kode=0 restart=0->0  99.000% 58.05ms
+u1 R=600 kode=0 restart=0->0  99.000% 4.52s 
+u1 R=700 kode=0 restart=0->0  99.000% 18.51s 
+u1 R=800 kode=0 restart=0->0  99.000% 29.25s 
+== ulangan 2: reset
+reset selesai 2026-11-10T15:27:49Z
+u2 R=50 kode=0 restart=0->0  99.000% 8.73ms
+u2 R=100 kode=0 restart=0->0  99.000% 8.91ms
+u2 R=150 kode=0 restart=0->0  99.000% 8.42ms
+u2 R=200 kode=0 restart=0->0  99.000% 9.42ms
+u2 R=250 kode=0 restart=0->0  99.000% 8.87ms
+u2 R=300 kode=0 restart=0->0  99.000% 12.14ms
+u2 R=350 kode=0 restart=0->0  99.000% 9.24ms
+u2 R=400 kode=0 restart=0->0  99.000% 24.86ms
+u2 R=500 kode=0 restart=0->0  99.000% 24.64ms
+u2 R=600 kode=0 restart=0->0  99.000% 4.43s 
+u2 R=700 kode=0 restart=0->0  99.000% 19.17s 
+u2 R=800 kode=0 restart=0->0  99.000% 30.38s 
+== ulangan 3: reset
+reset selesai 2026-11-10T15:48:08Z
+u3 R=50 kode=0 restart=0->0  99.000% 7.85ms
+u3 R=100 kode=0 restart=0->0  99.000% 8.98ms
+u3 R=150 kode=0 restart=0->0  99.000% 8.47ms
+u3 R=200 kode=0 restart=0->0  99.000% 9.17ms
+u3 R=250 kode=0 restart=0->0  99.000% 9.20ms
+u3 R=300 kode=0 restart=0->0  99.000% 10.01ms
+u3 R=350 kode=0 restart=0->0  99.000% 9.36ms
+u3 R=400 kode=0 restart=0->0  99.000% 21.07ms
+u3 R=500 kode=0 restart=0->0  99.000% 32.67ms
+u3 R=600 kode=0 restart=0->0  99.000% 7.05s 
+u3 R=700 kode=0 restart=0->0  99.000% 19.27s 
+u3 R=800 kode=0 restart=0->0  99.000% 31.56s 
+Hasil: /home/ds/cloud-experimental-environment/tugas/cloud-tugas-1/my-experiment/social/results/f1-20261110T150643Z

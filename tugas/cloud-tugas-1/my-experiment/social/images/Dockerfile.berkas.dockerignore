@@ -1,0 +1,9 @@
+# Dockerfile.berkas memakai konteks DeathStarBench/socialNetwork, yang .dockerignore-nya hanya mengizinkan source C++.
+# File ini (dibaca BuildKit khusus untuk Dockerfile.berkas) mengizinkan berkas Lua/HTML/kunci yang dibutuhkan.
+*
+!/gen-lua/
+!/docker/openresty-thrift/lua-thrift/
+!/nginx-web-server/lua-scripts/
+!/nginx-web-server/pages/
+!/keys/
+!/media-frontend/lua-scripts/

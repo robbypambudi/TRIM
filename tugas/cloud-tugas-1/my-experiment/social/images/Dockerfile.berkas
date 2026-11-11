@@ -1,0 +1,11 @@
+# Berkas statis nginx-thrift dan media-frontend dari commit DeathStarBench yang dipatok.
+# Chart asli menyalin berkas ini lewat initContainer "git clone github.com/dimoibiehg/DeathStarBench" (fork, tanpa commit
+# tetap) saat pod start. Itu tidak reprodusibel, jadi initContainer diganti image ini (penyesuaian S1).
+# Konteks build: folder socialNetwork/ pada clone DeathStarBench.
+FROM alpine:3.20
+COPY gen-lua /src/gen-lua
+COPY docker/openresty-thrift/lua-thrift /src/lua-thrift
+COPY nginx-web-server/lua-scripts /src/lua-scripts
+COPY nginx-web-server/pages /src/pages
+COPY keys /src/keys
+COPY media-frontend/lua-scripts /src/media-lua-scripts
