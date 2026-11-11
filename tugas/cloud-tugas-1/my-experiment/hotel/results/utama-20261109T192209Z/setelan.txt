@@ -1,0 +1,7 @@
+SKENARIO=geo:cpu:2 rate:cpu:2 reservation:cpu:2 geo:net:2
+KEBIJAKAN=statis hpa50 hpa70 naif lokalisasi
+ULANGAN=5 SEED=20261110
+git=f3607f4f87363d477f713a932c413b3cd2bc5f32 dirty=1
+mulai=2026-11-09T19:22:09Z
+terhenti=2026-11-10T01:35:50Z (WSL restart, kernel update) saat run reservation-cpu-2--naif--4 sebelum injeksi; run itu tidak tercatat di run.csv dan diulang penuh; dilanjutkan=2026-11-10T08:42:34Z
+selesai=2026-11-10T11:29:28Z
