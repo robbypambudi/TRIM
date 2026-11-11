@@ -9,6 +9,7 @@ set -eu
 SOCIAL=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
 . "$SOCIAL/env-social.sh"
 export URL_JAEGER NAMESPACE SLO_MS CI_MIN RPS
+[ -n "${THR_MIN:-}" ] && export THR_MIN
 OUT=$1; mkdir -p "$OUT"
 SKENARIO=${SKENARIO:?SKENARIO wajib (dari pra-registrasi)}
 KEBIJAKAN=${KEBIJAKAN:-"statis hpa50 hpa70 naif lokalisasi"}

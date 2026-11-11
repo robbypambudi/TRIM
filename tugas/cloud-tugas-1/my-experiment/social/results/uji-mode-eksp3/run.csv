@@ -1,0 +1,3 @@
+id,kebijakan,skenario,mulai_unix,selesai_unix,kode_wrk,restart_sebelum,restart_sesudah,replika_akhir
+uji-trim,trim,text:cpu:2,1794404651,1794404877,0,0,0,
+uji-throttle,throttle,text:cpu:2,1794405000,1794405226,0,0,0,

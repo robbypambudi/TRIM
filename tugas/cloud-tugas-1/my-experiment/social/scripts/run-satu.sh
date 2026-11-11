@@ -2,7 +2,9 @@
 # Satu run eksperimen utama: reset -> pasang kebijakan -> warm-up -> beban tetap + injeksi -> simpan bukti.
 #
 # Pemakaian: sh scripts/run-satu.sh <kebijakan> <svc:jenis:intensitas> <folder_keluaran> <id_run>
-#   kebijakan: statis | hpa50 | hpa70 | naif | lokalisasi
+#   kebijakan: statis | hpa50 | hpa70 | naif | lokalisasi | throttle | trim
+#   skenario : svc:jenis:intensitas, atau beberapa gangguan serentak digabung "+" (Eksp. 3),
+#              mis. text:net:5+media:cpu:1 (semua mulai bersamaan; tiap gangguan dicatat satu baris di injeksi.csv)
 # Semua kebijakan menjalankan autoscaler.py (statis/HPA dalam mode "statis" = hanya mencatat fitur),
 # sehingga log per jendela tersedia dengan format yang sama untuk semua kebijakan.
 set -eu
@@ -10,7 +12,6 @@ SOCIAL=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
 . "$SOCIAL/env-social.sh"
 KEB=$1; SK=$2; OUT=$3; ID=$4
 RPS=${RPS:?RPS wajib (dari F1)}; SEBELUM=${SEBELUM:-45}; LAMA=${LAMA:-120}; SESUDAH=${SESUDAH:-60}
-svc=${SK%%:*}; sisa=${SK#*:}; jenis=${sisa%%:*}; inten=${sisa#*:}
 c=$(( (RPS + 19) / 20 )); [ $c -lt 4 ] && c=4
 TOTAL=$((SEBELUM + LAMA + SESUDAH))
 mkdir -p "$OUT"
@@ -22,7 +23,7 @@ sh "$SOCIAL/scripts/reset-social.sh" >/dev/null
 case "$KEB" in
   hpa50) kubectl apply -f "$SOCIAL/k8s/hpa/hpa-cpu-500.yaml" >/dev/null; MODE=statis ;;
   hpa70) kubectl apply -f "$SOCIAL/k8s/hpa/hpa-cpu-700.yaml" >/dev/null; MODE=statis ;;
-  statis|naif|lokalisasi) MODE=$KEB ;;
+  statis|naif|lokalisasi|throttle|trim) MODE=$KEB ;;
   *) echo "kebijakan tidak dikenal: $KEB" >&2; exit 2 ;;
 esac
 kubectl -n "$NAMESPACE" exec deploy/wrk2 -- wrk -D exp -t 4 -c "$c" -d 60s -R 50 \
@@ -37,7 +38,14 @@ kubectl -n "$NAMESPACE" exec deploy/wrk2 -- wrk -D exp -t 4 -c "$c" -d "${TOTAL}
   -s /skrip/compose-post.lua http://nginx-thrift:8080/wrk2-api/post/compose > "$OUT/$ID.wrk.txt" 2>&1 &
 W=$!
 sleep "$SEBELUM"
-sh "$SOCIAL/scripts/injeksi.sh" "$svc" "$jenis" "$inten" "$LAMA" "$OUT/injeksi.csv"
+[ -f "$OUT/injeksi.csv" ] || echo "service,jenis,intensitas,mulai_unix,selesai_unix,pod_terkena" > "$OUT/injeksi.csv"
+PID_INJ=""
+for g in $(echo "$SK" | tr '+' ' '); do
+  svc=${g%%:*}; sisa=${g#*:}; jenis=${sisa%%:*}; inten=${sisa#*:}
+  sh "$SOCIAL/scripts/injeksi.sh" "$svc" "$jenis" "$inten" "$LAMA" "$OUT/injeksi.csv" &
+  PID_INJ="$PID_INJ $!"
+done
+for j in $PID_INJ; do wait "$j"; done
 wait $W || kode=$?
 wait $A || true
 t1=$(date +%s)

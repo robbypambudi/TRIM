@@ -7,6 +7,8 @@
 #   sh scripts/injeksi.sh <service tanpa akhiran -service> cpu <jumlah_worker> <detik> <log.csv>
 #       stress-ng N worker beban penuh (memakan kuota CFS container sasaran). Pilot 9 Nov 2026:
 #       1 worker --cpu-load 80-100 hampir tidak berdampak (p99 run 6,8-7,2 ms), jadi dipakai worker penuh.
+#       [Eksp. 3] intensitas "N@L" = N worker dengan beban L% (stress-ng --cpu-load L), mis. 2@60 = ~1,2 core.
+#       Catatan: 1 worker penuh (= limit 1 core) tidak memicu throttling; throttling baru muncul bila permintaan > limit.
 #   sh scripts/injeksi.sh <service tanpa akhiran -service> net <delay_ms> <detik> <log.csv>
 #       tc netem delay pada eth0 container sasaran (paket keluar dari pod)
 set -eu
@@ -23,7 +25,9 @@ while :; do
              --field-selector=status.phase=Running -o jsonpath='{.items[*].metadata.name}'); do
     case "$sudah" in *" $p "*) continue ;; esac
     if [ "$JENIS" = cpu ]; then
-      kubectl -n "$NAMESPACE" exec "$p" -- stress-ng --cpu "$INTENSITAS" --timeout "${sisa}s" --quiet \
+      case "$INTENSITAS" in *@*) beban="--cpu-load ${INTENSITAS#*@}" ;; *) beban="" ;; esac
+      # shellcheck disable=SC2086
+      kubectl -n "$NAMESPACE" exec "$p" -- stress-ng --cpu "${INTENSITAS%@*}" $beban --timeout "${sisa}s" --quiet \
         >/dev/null 2>&1 &
     else
       kubectl -n "$NAMESPACE" exec "$p" -- tc qdisc add dev eth0 root netem delay "${INTENSITAS}ms" >/dev/null 2>&1 || continue

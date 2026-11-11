@@ -1,0 +1,4 @@
+text-net-5+media-cpu-2_40 statis text:net:5+media:cpu:2@40 kode=0  99.000% 44.54ms replika: 
+text-net-5+media-cpu-2_60 statis text:net:5+media:cpu:2@60 kode=0  99.000% 46.14ms replika: 
+text-net-5+media-cpu-2_80 statis text:net:5+media:cpu:2@80 kode=0  99.000% 45.15ms replika: 
+SELESAI

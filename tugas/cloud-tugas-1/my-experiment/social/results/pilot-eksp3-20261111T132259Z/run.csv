@@ -1,0 +1,4 @@
+id,kebijakan,skenario,mulai_unix,selesai_unix,kode_wrk,restart_sebelum,restart_sesudah,replika_akhir
+text-net-5+media-cpu-2_40,statis,text:net:5+media:cpu:2@40,1794403503,1794403729,0,0,0,
+text-net-5+media-cpu-2_60,statis,text:net:5+media:cpu:2@60,1794403853,1794404079,0,0,0,
+text-net-5+media-cpu-2_80,statis,text:net:5+media:cpu:2@80,1794404202,1794404428,0,0,0,

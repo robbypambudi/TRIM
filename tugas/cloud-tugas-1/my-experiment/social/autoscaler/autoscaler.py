@@ -8,6 +8,12 @@ Mode (satu-satunya perbedaan antar-mode adalah cara MEMILIH service; pemicu dan 
                 di critical path sehingga kedua definisi sama; di Social Network tahap 1 paralel, jadi berbeda.
   lokalisasi  : pilih service ala FIRM: di antara service dengan CI >= CI_MIN, ambil RI terbesar
                 (aturan pengganti SVM; ambang disetel dari data pilot, bukan dari data uji)
+  [Eksp. 3] throttle : pilih service dengan rasio CPU throttling terbesar, hanya bila >= THR_MIN (tanpa trace)
+  [Eksp. 3] trim     : TRIM = pilih service dengan RI terbesar (critical path, tanpa filter CI), lalu beraksi
+                       HANYA bila service itu throttled (rasio >= THR_MIN); bila tidak, tidak beraksi.
+  Rasio throttling = delta nr_throttled / delta nr_periods dari cgroup container (cpu.stat) selama jendela
+  terakhir, dibaca langsung lewat kubectl exec (cAdvisor/Prometheus hanya memperbarui tiap ~15-19 s).
+  Rasio ini dicatat untuk SEMUA mode (kolom <service>_thr), sehingga pilihan kontrafaktual bisa diaudit.
 
 Setiap JENDELA detik:
   1. ambil trace POST /compose dari Jaeger untuk jendela terakhir, hitung fitur (analisis/jejak_sn.py)
@@ -26,6 +32,7 @@ import pathlib
 import subprocess
 import sys
 import time
+from concurrent.futures import ThreadPoolExecutor
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / "analisis"))
 import jejak_sn as jejak  # noqa: E402
@@ -41,6 +48,8 @@ KONFIG = {
     "REQUEST_M": 100,       # request bawaan; harus ikut di patch resize (lihat catatan F2)
     "TURUN_SETELAH": 4,     # jendela tenang berturut-turut sebelum menurunkan limit
     "CI_MIN": float(os.environ["CI_MIN"]),
+    # [Eksp. 3] ambang rasio throttling (dari data Eksperimen 2, ditetapkan di pra-registrasi Eksp. 3)
+    "THR_MIN": float(os.environ.get("THR_MIN", "nan")),
 }
 CONTAINER = {s: s for s in jejak.SASARAN}   # [SN] nama container = nama service
 NS = os.environ.get("NAMESPACE", "social-net")
@@ -58,10 +67,45 @@ def set_limit(service, milicore):
         kubectl("patch", p, "--subresource", "resize", "--type", "merge", "-p", patch)
 
 
-def pilih(mode, f):
+def baca_cpustat(service):
+    """(nr_periods, nr_throttled) cgroup container service, atau None bila gagal."""
+    try:
+        out = subprocess.run(["kubectl", "-n", NS, "exec", f"deploy/{service}", "-c", CONTAINER[service], "--",
+                              "cat", "/sys/fs/cgroup/cpu.stat"], capture_output=True, text=True, timeout=5).stdout
+        d = dict(b.split() for b in out.splitlines() if len(b.split()) == 2)
+        return int(d["nr_periods"]), int(d["nr_throttled"])
+    except Exception:
+        return None
+
+
+def baca_semua(pool):
+    return dict(zip(jejak.SASARAN, pool.map(baca_cpustat, jejak.SASARAN)))
+
+
+def rasio_thr(lama, baru):
+    """Rasio periode yang di-throttle selama jendela; 0 bila container tidak memakai CPU (tidak ada periode)."""
+    hasil = {}
+    for s in jejak.SASARAN:
+        a, b = lama.get(s), baru.get(s)
+        if a is None or b is None or b[0] < a[0]:      # gagal baca atau pod diganti (counter mulai ulang)
+            hasil[s] = None
+        else:
+            dp = b[0] - a[0]
+            hasil[s] = (b[1] - a[1]) / dp if dp > 0 else 0.0
+    return hasil
+
+
+def pilih(mode, f, thr=None):
     kandidat = {s: f[s] for s in jejak.SASARAN if s in f}
+    if mode == "throttle":
+        sibuk = {s: v for s, v in (thr or {}).items() if v is not None and v >= KONFIG["THR_MIN"]}
+        return max(sibuk, key=sibuk.get) if sibuk else None
     if not kandidat:
         return None
+    if mode == "trim":
+        s = max(kandidat, key=lambda s: kandidat[s]["ri"])
+        v = (thr or {}).get(s)
+        return s if v is not None and v >= KONFIG["THR_MIN"] else None
     if mode == "naif":
         return max(kandidat, key=lambda s: kandidat[s]["p99_ms"])
     if mode == "lokalisasi":
@@ -74,25 +118,33 @@ def pilih(mode, f):
 
 def main():
     mode, keluaran, total = sys.argv[1], sys.argv[2], int(sys.argv[3])
-    if mode not in ("statis", "naif", "lokalisasi"):
+    if mode not in ("statis", "naif", "lokalisasi", "throttle", "trim"):
         sys.exit(f"mode tidak dikenal: {mode}")
+    if mode in ("throttle", "trim") and KONFIG["THR_MIN"] != KONFIG["THR_MIN"]:
+        sys.exit("THR_MIN belum diisi")
     if mode == "lokalisasi" and KONFIG["CI_MIN"] != KONFIG["CI_MIN"]:
         sys.exit("CI_MIN belum diisi")
     url = os.environ["URL_JAEGER"]
     limit = {s: KONFIG["LIMIT_AWAL_M"] for s in jejak.SASARAN}
     riwayat_naik, tenang = [], 0
     kolom = ["t_unix", "mode", "n_trace", "p99_cp_ms", "aksi", "service", "limit_baru_m", "terpilih"] + \
-            [f"{s}_{k}" for s in jejak.SASARAN for k in ("ri", "ci", "p99_ms", "p99_cp_ms", "porsi_cp")] + [f"limit_{s}_m" for s in jejak.SASARAN]
+            [f"{s}_{k}" for s in jejak.SASARAN for k in ("ri", "ci", "p99_ms", "p99_cp_ms", "porsi_cp")] + \
+            [f"limit_{s}_m" for s in jejak.SASARAN] + [f"{s}_thr" for s in jejak.SASARAN]
     with open(keluaran, "w", newline="") as fh:
         w = csv.DictWriter(fh, kolom)
         w.writeheader()
         json.dump(KONFIG, open(keluaran + ".konfig.json", "w"), indent=1)
+        pool = ThreadPoolExecutor(len(jejak.SASARAN))
+        stat_lama = baca_semua(pool)
         mulai = time.time()
         tick = mulai + KONFIG["JENDELA"]
         while time.time() - mulai < total:
             time.sleep(max(0, tick - time.time()))
             akhir = int((tick - KONFIG["TUNDA_JAEGER"]) * 1e6)
             tick += KONFIG["JENDELA"]
+            stat_baru = baca_semua(pool)                      # dibaca tepat di akhir jendela
+            thr = rasio_thr(stat_lama, stat_baru)
+            stat_lama = stat_baru
             try:
                 f = jejak.fitur(jejak.ambil_trace(url, akhir - KONFIG["JENDELA"] * 1_000_000, akhir))
             except Exception as e:  # Jaeger sesaat tidak menjawab: catat dan lanjut
@@ -100,7 +152,7 @@ def main():
             p99 = f.get("p99_cp_ms")
             baris = {"t_unix": round(time.time(), 1), "mode": mode, "n_trace": f["n_trace"],
                      "p99_cp_ms": None if p99 is None else round(p99, 3), "aksi": "-"}
-            terpilih = pilih(mode, f) if p99 is not None and p99 > KONFIG["SLO_MS"] else None
+            terpilih = pilih(mode, f, thr) if p99 is not None and p99 > KONFIG["SLO_MS"] else None
             baris["terpilih"] = terpilih or ""
             if terpilih and limit[terpilih] < KONFIG["LIMIT_MAKS_M"]:
                 limit[terpilih] += KONFIG["LANGKAH_M"]
@@ -125,6 +177,7 @@ def main():
                                   f"{s}_p99_ms": round(v["p99_ms"], 3),
                                   f"{s}_p99_cp_ms": round(v["p99_cp_ms"], 3), f"{s}_porsi_cp": round(v["porsi_cp"], 3)})
                 baris[f"limit_{s}_m"] = limit[s]
+                baris[f"{s}_thr"] = None if thr[s] is None else round(thr[s], 3)
             w.writerow(baris)
             fh.flush()
 
