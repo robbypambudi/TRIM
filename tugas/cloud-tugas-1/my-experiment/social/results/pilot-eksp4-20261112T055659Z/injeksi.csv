@@ -1,0 +1,7 @@
+service,jenis,intensitas,mulai_unix,selesai_unix,pod_terkena
+text,cpu,2,1794463187,1794463307,1
+text,cpu,2,1794463535,1794463657,1
+semua,beban,600,1794463883,1794464003,0
+semua,beban,200,1794464233,1794464354,0
+post-storage,cpu,2,1794464581,1794464702,1
+semua,beban,600,1794464955,1794465075,0

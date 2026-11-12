@@ -3,6 +3,8 @@
 #
 # Pemakaian: sh scripts/run-satu.sh <kebijakan> <svc:jenis:intensitas> <folder_keluaran> <id_run>
 #   kebijakan: statis | hpa50 | hpa70 | naif | lokalisasi | throttle | trim
+#              [Eksp. 4] naif2 | lokalisasi2 | throttle2 | trim2 = kebijakan yang sama dengan langkah x2 (LANGKAH=ganda)
+#   [Eksp. 4] LIMIT_AWAL_M (bawaan 1000): limit CPU awal 11 service; gangguan "semua:beban:<RPS tambahan>" = lonjakan beban
 #   skenario : svc:jenis:intensitas, atau beberapa gangguan serentak digabung "+" (Eksp. 3),
 #              mis. text:net:5+media:cpu:1 (semua mulai bersamaan; tiap gangguan dicatat satu baris di injeksi.csv)
 # Semua kebijakan menjalankan autoscaler.py (statis/HPA dalam mode "statis" = hanya mencatat fitur),
@@ -24,8 +26,17 @@ case "$KEB" in
   hpa50) kubectl apply -f "$SOCIAL/k8s/hpa/hpa-cpu-500.yaml" >/dev/null; MODE=statis ;;
   hpa70) kubectl apply -f "$SOCIAL/k8s/hpa/hpa-cpu-700.yaml" >/dev/null; MODE=statis ;;
   statis|naif|lokalisasi|throttle|trim) MODE=$KEB ;;
+  naif2|lokalisasi2|throttle2|trim2) MODE=${KEB%2}; export LANGKAH=ganda ;;   # [Eksp. 4] langkah x2
   *) echo "kebijakan tidak dikenal: $KEB" >&2; exit 2 ;;
 esac
+if [ "${LIMIT_AWAL_M:-1000}" != 1000 ]; then   # [Eksp. 4] limit awal disesuaikan beban (in-place, tanpa restart)
+  export LIMIT_AWAL_M
+  for p in $(kubectl -n "$NAMESPACE" get pods -l service -o name | grep -- '-service-'); do
+    n=${p#pod/}; n=${n%-*-*}
+    kubectl -n "$NAMESPACE" patch "$p" --subresource resize --type merge -p \
+      "{\"spec\":{\"containers\":[{\"name\":\"$n\",\"resources\":{\"requests\":{\"cpu\":\"100m\"},\"limits\":{\"cpu\":\"${LIMIT_AWAL_M}m\"}}}]}}" >/dev/null
+  done
+fi
 kubectl -n "$NAMESPACE" exec deploy/wrk2 -- wrk -D exp -t 4 -c "$c" -d 60s -R 50 \
   -s /skrip/compose-post.lua http://nginx-thrift:8080/wrk2-api/post/compose >/dev/null 2>&1 || true
 sleep 20

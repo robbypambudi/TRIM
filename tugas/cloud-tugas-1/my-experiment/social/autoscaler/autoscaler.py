@@ -43,8 +43,10 @@ KONFIG = {
     # [SN] Ambang ditetapkan dari pilot Social Network (aturan sama dengan Hotel) lewat lingkungan; tanpa nilai bawaan.
     "SLO_MS": float(os.environ["SLO_MS"]),
     "LANGKAH_M": 500,       # milicore per aksi
-    "LIMIT_AWAL_M": 1000,   # limit bawaan DeathStarBench
+    "LIMIT_AWAL_M": int(os.environ.get("LIMIT_AWAL_M", "1000")),   # bawaan DeathStarBench; [Eksp. 4] bisa diubah
     "LIMIT_MAKS_M": 3000,
+    # [Eksp. 4] ukuran aksi: "tetap" = +LANGKAH_M (Eksp. 1-3); "ganda" = limit x 2 (dibatasi LIMIT_MAKS_M)
+    "LANGKAH": os.environ.get("LANGKAH", "tetap"),
     "REQUEST_M": 100,       # request bawaan; harus ikut di patch resize (lihat catatan F2)
     "TURUN_SETELAH": 4,     # jendela tenang berturut-turut sebelum menurunkan limit
     "CI_MIN": float(os.environ["CI_MIN"]),
@@ -124,6 +126,8 @@ def main():
         sys.exit("THR_MIN belum diisi")
     if mode == "lokalisasi" and KONFIG["CI_MIN"] != KONFIG["CI_MIN"]:
         sys.exit("CI_MIN belum diisi")
+    if KONFIG["LANGKAH"] not in ("tetap", "ganda"):
+        sys.exit(f"LANGKAH tidak dikenal: {KONFIG['LANGKAH']}")
     url = os.environ["URL_JAEGER"]
     limit = {s: KONFIG["LIMIT_AWAL_M"] for s in jejak.SASARAN}
     riwayat_naik, tenang = [], 0
@@ -155,16 +159,16 @@ def main():
             terpilih = pilih(mode, f, thr) if p99 is not None and p99 > KONFIG["SLO_MS"] else None
             baris["terpilih"] = terpilih or ""
             if terpilih and limit[terpilih] < KONFIG["LIMIT_MAKS_M"]:
-                limit[terpilih] += KONFIG["LANGKAH_M"]
+                riwayat_naik.append((terpilih, limit[terpilih]))      # simpan limit lama untuk aturan turun
+                baru = limit[terpilih] * 2 if KONFIG["LANGKAH"] == "ganda" else limit[terpilih] + KONFIG["LANGKAH_M"]
+                limit[terpilih] = min(KONFIG["LIMIT_MAKS_M"], baru)
                 set_limit(terpilih, limit[terpilih])
-                riwayat_naik.append(terpilih)
                 baris.update(aksi="naik", service=terpilih, limit_baru_m=limit[terpilih])
                 tenang = 0
             elif p99 is not None and p99 < 0.5 * KONFIG["SLO_MS"]:
                 tenang += 1
                 if tenang >= KONFIG["TURUN_SETELAH"] and riwayat_naik and mode != "statis":
-                    s = riwayat_naik.pop()
-                    limit[s] -= KONFIG["LANGKAH_M"]
+                    s, limit[s] = riwayat_naik.pop()                 # kembali ke limit sebelum aksi terakhir
                     set_limit(s, limit[s])
                     baris.update(aksi="turun", service=s, limit_baru_m=limit[s])
                     tenang = 0

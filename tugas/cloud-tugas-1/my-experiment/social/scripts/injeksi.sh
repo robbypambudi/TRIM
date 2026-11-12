@@ -9,6 +9,7 @@
 #       1 worker --cpu-load 80-100 hampir tidak berdampak (p99 run 6,8-7,2 ms), jadi dipakai worker penuh.
 #       [Eksp. 3] intensitas "N@L" = N worker dengan beban L% (stress-ng --cpu-load L), mis. 2@60 = ~1,2 core.
 #       Catatan: 1 worker penuh (= limit 1 core) tidak memicu throttling; throttling baru muncul bila permintaan > limit.
+#   sh scripts/injeksi.sh semua beban <rps_tambahan> <detik> <log.csv>      [Eksp. 4] lonjakan beban (wrk2 kedua)
 #   sh scripts/injeksi.sh <service tanpa akhiran -service> net <delay_ms> <detik> <log.csv>
 #       tc netem delay pada eth0 container sasaran (paket keluar dari pod)
 set -eu
@@ -16,7 +17,15 @@ SOCIAL=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
 . "$SOCIAL/env-social.sh"
 SVC=$1; JENIS=$2; INTENSITAS=$3; DETIK=$4; LOG=$5
 [ -f "$LOG" ] || echo "service,jenis,intensitas,mulai_unix,selesai_unix,pod_terkena" > "$LOG"
-case "$JENIS" in cpu|net) ;; *) echo "jenis tidak dikenal: $JENIS" >&2; exit 2 ;; esac
+case "$JENIS" in cpu|net|beban) ;; *) echo "jenis tidak dikenal: $JENIS" >&2; exit 2 ;; esac
+
+if [ "$JENIS" = beban ]; then   # [Eksp. 4] lonjakan beban: wrk2 kedua menambah INTENSITAS RPS selama DETIK (service diabaikan)
+  t0=$(date +%s); cb=$(( (INTENSITAS + 19) / 20 )); [ $cb -lt 4 ] && cb=4
+  kubectl -n "$NAMESPACE" exec deploy/wrk2 -- wrk -D exp -t 4 -c "$cb" -d "${DETIK}s" -R "$INTENSITAS" \
+    -s /skrip/compose-post.lua http://nginx-thrift:8080/wrk2-api/post/compose >/dev/null 2>&1 || true
+  echo "$SVC,$JENIS,$INTENSITAS,$t0,$(date +%s),0" >> "$LOG"
+  exit 0
+fi
 
 t0=$(date +%s); akhir=$((t0 + DETIK)); sudah=" "
 while :; do

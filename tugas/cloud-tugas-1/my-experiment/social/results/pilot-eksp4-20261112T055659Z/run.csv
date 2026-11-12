@@ -1,0 +1,7 @@
+id,kebijakan,skenario,mulai_unix,selesai_unix,kode_wrk,restart_sebelum,restart_sesudah,replika_akhir
+uji-trim2,trim2,text:cpu:2,1794463142,1794463367,0,8,8,
+uji-naif2,naif2,text:cpu:2,1794463490,1794463716,0,8,8,
+s5a-beban600,statis,semua:beban:600,1794463838,1794464064,0,8,8,
+s5b-limit300-beban200,statis,semua:beban:200,1794464188,1794464414,0,8,8,
+s6-post-storage,statis,post-storage:cpu:2,1794464536,1794464762,0,8,8,
+s5a-trim2,trim2,semua:beban:600,1794464910,1794465136,0,8,8,
