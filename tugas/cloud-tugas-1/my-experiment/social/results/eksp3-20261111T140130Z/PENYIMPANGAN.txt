@@ -1,0 +1,4 @@
+12 Nov 2026: WSL/Windows mati antara ~07:29 dan 11:06 WIB (uptime -s = 11:06:22) saat run ke-108
+(user-net-5--trim--6) berjalan. Run itu tidak tercatat di run.csv, sehingga diulang dari awal saat dilanjutkan
+(berkas parsialnya ditimpa). 107 run sebelumnya tidak terpengaruh. Data Prometheus run lama diverifikasi masih ada.
+Run dilanjutkan dengan perintah dan env identik (run-utama.sh melewati id yang sudah ada).

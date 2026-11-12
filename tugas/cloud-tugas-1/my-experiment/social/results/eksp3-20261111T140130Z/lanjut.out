@@ -1,0 +1,13 @@
+user-net-5--trim--6 trim user:net:5 kode=0  99.000% 16.62ms replika: 
+user-cpu-2--naif--6 naif user:cpu:2 kode=0  99.000% 10.61ms replika: 
+user-cpu-2--statis--6 statis user:cpu:2 kode=0  99.000% 15.22ms replika: 
+url-shorten-cpu-2--naif--6 naif url-shorten:cpu:2 kode=0  99.000% 19.09ms replika: 
+url-shorten-cpu-2--lokalisasi--6 lokalisasi url-shorten:cpu:2 kode=0  99.000% 28.77ms replika: 
+user-net-5--throttle--6 throttle user:net:5 kode=0  99.000% 16.32ms replika: 
+user-cpu-2--trim--6 trim user:cpu:2 kode=0  99.000% 9.28ms replika: 
+url-shorten-cpu-2--throttle--6 throttle url-shorten:cpu:2 kode=0  99.000% 25.42ms replika: 
+user-net-5--lokalisasi--6 lokalisasi user:net:5 kode=0  99.000% 17.02ms replika: 
+user-cpu-2--throttle--6 throttle user:cpu:2 kode=0  99.000% 11.30ms replika: 
+url-shorten-cpu-2--trim--6 trim url-shorten:cpu:2 kode=0  99.000% 30.69ms replika: 
+text-net-5+media-cpu-2@60--naif--6 naif text:net:5+media:cpu:2@60 kode=0  99.000% 40.29ms replika: 
+url-shorten-cpu-2--statis--6 statis url-shorten:cpu:2 kode=0  99.000% 32.80ms replika: 

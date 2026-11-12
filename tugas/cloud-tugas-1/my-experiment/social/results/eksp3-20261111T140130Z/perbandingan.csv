@@ -1,0 +1,155 @@
+skenario,a,b,metrik,n,selisih_median,ik_bawah,ik_atas,kesimpulan
+text:net:5+media:cpu:2@60,trim,lokalisasi,pelanggaran_slo,2,-0.028846153846153855,-0.05769230769230771,0.0,tidak beda
+text:net:5+media:cpu:2@60,trim,lokalisasi,waktu_pulih_s,2,0.3999999761581421,-0.20000004768371582,1.0,tidak beda
+text:net:5+media:cpu:2@60,trim,lokalisasi,biaya_core_s,2,-355.0,-555.0,-155.0,BEDA
+text:net:5+media:cpu:2@60,trim,lokalisasi,p99_wrk_ms,2,4.460000000000001,0.25,8.670000000000002,BEDA
+text:net:5+media:cpu:2@60,trim,lokalisasi,aksi_sia_sia,2,-3.0,-5.0,-1.0,BEDA
+text:net:5+media:cpu:2@60,trim,lokalisasi,alokasi_menganggur_core_s,2,-354.6929060948848,-549.1929386049455,-160.19287358482407,BEDA
+text:net:5+media:cpu:2@60,trim,naif,pelanggaran_slo,4,0.0,-0.08333333333333337,0.08333333333333337,tidak beda
+text:net:5+media:cpu:2@60,trim,naif,waktu_pulih_s,4,0.5999999046325684,-2.0,29.299999952316284,tidak beda
+text:net:5+media:cpu:2@60,trim,naif,biaya_core_s,4,-540.0,-672.5,-420.0,BEDA
+text:net:5+media:cpu:2@60,trim,naif,p99_wrk_ms,4,-1.1050000000000004,-14.82,9.82,tidak beda
+text:net:5+media:cpu:2@60,trim,naif,aksi_sia_sia,4,-6.5,-7.0,-5.0,BEDA
+text:net:5+media:cpu:2@60,trim,naif,alokasi_menganggur_core_s,4,-530.0736342223395,-682.3320968765099,-416.3997667778618,BEDA
+text:net:5+media:cpu:2@60,trim,throttle,pelanggaran_slo,4,0.03205128205128205,0.0,0.08333333333333326,tidak beda
+text:net:5+media:cpu:2@60,trim,throttle,waktu_pulih_s,4,-0.20000004768371582,-1.0,1.0,tidak beda
+text:net:5+media:cpu:2@60,trim,throttle,biaya_core_s,4,-55.0,-82.5,-5.0,BEDA
+text:net:5+media:cpu:2@60,trim,throttle,p99_wrk_ms,4,-0.5,-4.350000000000001,9.019999999999996,tidak beda
+text:net:5+media:cpu:2@60,trim,throttle,aksi_sia_sia,4,0.0,0.0,0.0,tidak beda
+text:net:5+media:cpu:2@60,trim,throttle,alokasi_menganggur_core_s,4,-42.8306792334363,-69.3087671097113,-1.8950025134321677,BEDA
+text:net:5+media:cpu:2@60,trim,statis,pelanggaran_slo,3,0.0,-0.08974358974358976,0.16666666666666663,tidak beda
+text:net:5+media:cpu:2@60,trim,statis,waktu_pulih_s,3,0.0,-1,28.5,tidak beda
+text:net:5+media:cpu:2@60,trim,statis,biaya_core_s,3,52.5,0.0,75.0,tidak beda
+text:net:5+media:cpu:2@60,trim,statis,p99_wrk_ms,3,0.21999999999999886,-5.700000000000003,12.760000000000005,tidak beda
+text:net:5+media:cpu:2@60,trim,statis,aksi_sia_sia,3,0,0,0,tidak beda
+text:net:5+media:cpu:2@60,trim,statis,alokasi_menganggur_core_s,3,47.30712641517593,0.0,62.116765356282606,tidak beda
+text:net:5+media:cpu:2@60,lokalisasi,naif,pelanggaran_slo,4,0.028846153846153855,-0.08333333333333337,0.15384615384615385,tidak beda
+text:net:5+media:cpu:2@60,lokalisasi,naif,waktu_pulih_s,4,-1.0,-29.5,0.39999985694885254,tidak beda
+text:net:5+media:cpu:2@60,lokalisasi,naif,biaya_core_s,4,-166.25,-442.5,107.5,tidak beda
+text:net:5+media:cpu:2@60,lokalisasi,naif,p99_wrk_ms,4,2.049999999999997,0.9299999999999997,16.82999999999999,BEDA
+text:net:5+media:cpu:2@60,lokalisasi,naif,aksi_sia_sia,4,-4.0,-6.0,0.0,tidak beda
+text:net:5+media:cpu:2@60,lokalisasi,naif,alokasi_menganggur_core_s,4,-155.69600132122304,-442.5,115.51017889793195,tidak beda
+text:net:5+media:cpu:2@60,lokalisasi,naif,waktu_deteksi_s,4,0.09999990463256836,-14.799999952316284,45.5,tidak beda
+text:net:5+media:cpu:2@60,naif,statis,pelanggaran_slo,5,0.0,-0.17307692307692313,0.25,tidak beda
+text:net:5+media:cpu:2@60,naif,statis,waktu_pulih_s,5,0,-30.299999952316284,30.5,tidak beda
+text:net:5+media:cpu:2@60,naif,statis,biaya_core_s,5,562.5,472.5,747.5,BEDA
+text:net:5+media:cpu:2@60,naif,statis,p99_wrk_ms,5,-0.9600000000000009,-4.289999999999999,27.580000000000005,tidak beda
+text:net:5+media:cpu:2@60,naif,statis,aksi_sia_sia,5,7,6,7,BEDA
+text:net:5+media:cpu:2@60,naif,statis,alokasi_menganggur_core_s,5,562.5,463.7068931930378,744.4488622327925,BEDA
+url-shorten:cpu:2,trim,lokalisasi,pelanggaran_slo,4,0.022435897435897453,-0.33333333333333326,0.08333333333333337,tidak beda
+url-shorten:cpu:2,trim,lokalisasi,waktu_pulih_s,4,0.5,0.0,14.5,tidak beda
+url-shorten:cpu:2,trim,lokalisasi,biaya_core_s,4,-52.5,-300.0,72.5,tidak beda
+url-shorten:cpu:2,trim,lokalisasi,p99_wrk_ms,4,1.4100000000000001,-6.099999999999998,1.9200000000000017,tidak beda
+url-shorten:cpu:2,trim,lokalisasi,aksi_sia_sia,4,-0.5,-3.0,0.0,tidak beda
+url-shorten:cpu:2,trim,lokalisasi,alokasi_menganggur_core_s,4,-56.123112173440646,-305.27347439325564,41.59082048062076,tidak beda
+url-shorten:cpu:2,trim,lokalisasi,waktu_deteksi_s,4,0.3500000238418579,-0.39999985694885254,15.400000095367432,tidak beda
+url-shorten:cpu:2,trim,naif,pelanggaran_slo,5,0.0,-0.25,0.5,tidak beda
+url-shorten:cpu:2,trim,naif,waktu_pulih_s,5,0,-119.29999995231628,74.40000009536743,tidak beda
+url-shorten:cpu:2,trim,naif,biaya_core_s,5,-75.0,-345.0,0.0,tidak beda
+url-shorten:cpu:2,trim,naif,p99_wrk_ms,5,4.960000000000001,-12.439999999999998,19.51,tidak beda
+url-shorten:cpu:2,trim,naif,aksi_sia_sia,5,-1,-3,0,tidak beda
+url-shorten:cpu:2,trim,naif,alokasi_menganggur_core_s,5,-72.64480387544606,-340.82567708733467,-21.214322447796064,BEDA
+url-shorten:cpu:2,trim,naif,waktu_deteksi_s,5,-0.09999990463256836,-0.7000000476837158,0.6999998092651367,tidak beda
+url-shorten:cpu:2,trim,throttle,pelanggaran_slo,6,-0.05448717948717949,-0.49999999999999994,0.16666666666666669,tidak beda
+url-shorten:cpu:2,trim,throttle,waktu_pulih_s,6,0.5,-81.85000002384186,29.449999928474426,tidak beda
+url-shorten:cpu:2,trim,throttle,biaya_core_s,6,0.0,-2.5,35.0,tidak beda
+url-shorten:cpu:2,trim,throttle,p99_wrk_ms,6,0.36999999999999744,-11.19,6.220000000000001,tidak beda
+url-shorten:cpu:2,trim,throttle,aksi_sia_sia,6,0.0,0.0,0.0,tidak beda
+url-shorten:cpu:2,trim,throttle,alokasi_menganggur_core_s,6,13.32509459492654,-4.258879706920354,29.492810668045806,tidak beda
+url-shorten:cpu:2,trim,throttle,waktu_deteksi_s,6,0.05000007152557373,-0.25,0.1499999761581421,tidak beda
+url-shorten:cpu:2,trim,statis,pelanggaran_slo,6,-0.39743589743589736,-0.5929487179487178,-0.12499999999999994,BEDA
+url-shorten:cpu:2,trim,statis,waktu_pulih_s,6,-45.050000071525574,-104.45000004768372,0.0,tidak beda
+url-shorten:cpu:2,trim,statis,biaya_core_s,6,225.0,217.5,225.0,BEDA
+url-shorten:cpu:2,trim,statis,p99_wrk_ms,6,-14.765,-32.535,-3.214999999999998,BEDA
+url-shorten:cpu:2,trim,statis,aksi_sia_sia,6,0.0,0.0,0.0,tidak beda
+url-shorten:cpu:2,trim,statis,alokasi_menganggur_core_s,6,148.62222881317243,132.40366855548166,152.53768193139967,BEDA
+url-shorten:cpu:2,lokalisasi,naif,pelanggaran_slo,3,-0.06410256410256412,-0.08333333333333337,0.25,tidak beda
+url-shorten:cpu:2,lokalisasi,naif,waktu_pulih_s,3,0,-14.799999952316284,0,tidak beda
+url-shorten:cpu:2,lokalisasi,naif,biaya_core_s,3,-60.0,-72.5,-45.0,BEDA
+url-shorten:cpu:2,lokalisasi,naif,p99_wrk_ms,3,3.739999999999995,-1.6599999999999966,9.68,tidak beda
+url-shorten:cpu:2,lokalisasi,naif,aksi_sia_sia,3,0,-2,1,tidak beda
+url-shorten:cpu:2,lokalisasi,naif,alokasi_menganggur_core_s,3,-62.80514292841683,-62.820567029909,-35.55220269407903,BEDA
+url-shorten:cpu:2,lokalisasi,naif,waktu_deteksi_s,3,0.09999990463256836,-15.5,0.2999999523162842,tidak beda
+url-shorten:cpu:2,naif,statis,pelanggaran_slo,5,-0.41666666666666663,-0.5833333333333333,-0.16666666666666663,BEDA
+url-shorten:cpu:2,naif,statis,waktu_pulih_s,5,-1,-89.80000019073486,1,tidak beda
+url-shorten:cpu:2,naif,statis,biaya_core_s,5,300.0,225.0,570.0,BEDA
+url-shorten:cpu:2,naif,statis,p99_wrk_ms,5,-18.589999999999996,-23.830000000000002,-13.709999999999997,BEDA
+url-shorten:cpu:2,naif,statis,aksi_sia_sia,5,1,0,3,tidak beda
+url-shorten:cpu:2,naif,statis,alokasi_menganggur_core_s,5,224.3305278785825,156.2079296488189,490.72120122172737,BEDA
+user:cpu:2,trim,lokalisasi,pelanggaran_slo,4,-0.20833333333333337,-0.4294871794871795,0.16666666666666663,tidak beda
+user:cpu:2,trim,lokalisasi,waktu_pulih_s,4,-30.09999990463257,-90.5,1.0,tidak beda
+user:cpu:2,trim,lokalisasi,biaya_core_s,4,-183.75,-450.0,-52.5,BEDA
+user:cpu:2,trim,lokalisasi,p99_wrk_ms,4,-2.4800000000000013,-9.709999999999999,8.519999999999996,tidak beda
+user:cpu:2,trim,lokalisasi,aksi_sia_sia,4,-4.0,-6.0,-2.0,BEDA
+user:cpu:2,trim,lokalisasi,alokasi_menganggur_core_s,4,-244.81387049208234,-485.69751386785197,-102.95602929595549,BEDA
+user:cpu:2,trim,lokalisasi,waktu_deteksi_s,4,7.400000095367432,-0.5,15.700000047683716,tidak beda
+user:cpu:2,trim,naif,pelanggaran_slo,4,0.03525641025641023,-0.08333333333333334,0.25,tidak beda
+user:cpu:2,trim,naif,waktu_pulih_s,4,-8.199999928474426,-30.299999952316284,74.29999995231628,tidak beda
+user:cpu:2,trim,naif,biaya_core_s,4,-127.5,-330.0,15.0,tidak beda
+user:cpu:2,trim,naif,p99_wrk_ms,4,2.1499999999999995,-1.33,7.039999999999999,tidak beda
+user:cpu:2,trim,naif,aksi_sia_sia,4,-1.5,-3.0,0.0,tidak beda
+user:cpu:2,trim,naif,alokasi_menganggur_core_s,4,-116.51407179460283,-314.6111297323903,-0.7946436696748265,BEDA
+user:cpu:2,trim,naif,waktu_deteksi_s,4,-0.34999990463256836,-0.39999985694885254,0.5999999046325684,tidak beda
+user:cpu:2,trim,throttle,pelanggaran_slo,3,-0.08333333333333334,-0.08333333333333337,0.07051282051282053,tidak beda
+user:cpu:2,trim,throttle,waktu_pulih_s,3,0,-0.39999985694885254,14.900000095367432,tidak beda
+user:cpu:2,trim,throttle,biaya_core_s,3,0.0,-67.5,77.5,tidak beda
+user:cpu:2,trim,throttle,p99_wrk_ms,3,0.9100000000000001,-2.0200000000000014,1.0899999999999999,tidak beda
+user:cpu:2,trim,throttle,aksi_sia_sia,3,0,0,0,tidak beda
+user:cpu:2,trim,throttle,alokasi_menganggur_core_s,3,0.8954812495415467,-72.58390238030762,45.022367014610595,tidak beda
+user:cpu:2,trim,throttle,waktu_deteksi_s,3,-0.20000004768371582,-0.2999999523162842,0.20000004768371582,tidak beda
+user:cpu:2,trim,statis,pelanggaran_slo,3,-0.4294871794871795,-0.5,0.08333333333333326,tidak beda
+user:cpu:2,trim,statis,waktu_pulih_s,3,-89.69999980926514,-104.90000009536743,-1,BEDA
+user:cpu:2,trim,statis,biaya_core_s,3,157.5,157.5,157.5,BEDA
+user:cpu:2,trim,statis,p99_wrk_ms,3,-4.9399999999999995,-5.940000000000001,3.8399999999999963,tidak beda
+user:cpu:2,trim,statis,aksi_sia_sia,3,0,0,0,tidak beda
+user:cpu:2,trim,statis,alokasi_menganggur_core_s,3,82.1048332232946,81.42908810568431,88.30310807679828,BEDA
+user:cpu:2,lokalisasi,naif,pelanggaran_slo,6,0.2916666666666667,0.08333333333333331,0.41666666666666674,BEDA
+user:cpu:2,lokalisasi,naif,waktu_pulih_s,6,22.399999976158142,-1.0,66.75,tidak beda
+user:cpu:2,lokalisasi,naif,biaya_core_s,6,86.25,18.75,211.25,BEDA
+user:cpu:2,lokalisasi,naif,p99_wrk_ms,6,8.085,-0.6249999999999982,11.265,tidak beda
+user:cpu:2,lokalisasi,naif,aksi_sia_sia,6,3.0,2.0,3.5,BEDA
+user:cpu:2,lokalisasi,naif,alokasi_menganggur_core_s,6,146.99703435894855,87.37282290725804,273.29064380763594,BEDA
+user:cpu:2,lokalisasi,naif,waktu_deteksi_s,6,-7.650000095367432,-15.5,0.3500000238418579,tidak beda
+user:cpu:2,naif,statis,pelanggaran_slo,5,-0.41666666666666663,-0.49999999999999994,0.0,tidak beda
+user:cpu:2,naif,statis,waktu_pulih_s,5,0,-74.60000014305115,0,tidak beda
+user:cpu:2,naif,statis,biaya_core_s,5,242.5,142.5,487.5,BEDA
+user:cpu:2,naif,statis,p99_wrk_ms,5,-5.859999999999999,-10.82,-3.200000000000003,BEDA
+user:cpu:2,naif,statis,aksi_sia_sia,5,1,0,3,tidak beda
+user:cpu:2,naif,statis,alokasi_menganggur_core_s,5,159.80422679635177,82.89947689296943,396.0402178380746,BEDA
+user:net:5,trim,lokalisasi,pelanggaran_slo,6,0.0,-0.14423076923076927,0.08333333333333336,tidak beda
+user:net:5,trim,lokalisasi,waktu_pulih_s,6,-8.100000023841858,-67.44999992847443,7.549999952316284,tidak beda
+user:net:5,trim,lokalisasi,biaya_core_s,6,-225.0,-431.25,-103.75,BEDA
+user:net:5,trim,lokalisasi,p99_wrk_ms,6,-0.03999999999999915,-566.3349999999999,0.5999999999999996,tidak beda
+user:net:5,trim,lokalisasi,aksi_sia_sia,6,-2.5,-4.5,-1.5,BEDA
+user:net:5,trim,lokalisasi,alokasi_menganggur_core_s,6,-225.0,-431.25,-103.75,BEDA
+user:net:5,trim,naif,pelanggaran_slo,6,-0.04166666666666663,-0.08333333333333337,0.041666666666666685,tidak beda
+user:net:5,trim,naif,waktu_pulih_s,6,0.0,-36.950000047683716,37.39999997615814,tidak beda
+user:net:5,trim,naif,biaya_core_s,6,-248.75,-472.5,-160.0,BEDA
+user:net:5,trim,naif,p99_wrk_ms,6,-0.9849999999999994,-5.93,0.41499999999999915,tidak beda
+user:net:5,trim,naif,aksi_sia_sia,6,-3.5,-4.5,-2.5,BEDA
+user:net:5,trim,naif,alokasi_menganggur_core_s,6,-248.75,-472.5,-160.0,BEDA
+user:net:5,trim,throttle,pelanggaran_slo,5,0.08333333333333326,-0.5384615384615384,0.16666666666666669,tidak beda
+user:net:5,trim,throttle,waktu_pulih_s,5,0,-59.700000047683716,44.90000009536743,tidak beda
+user:net:5,trim,throttle,biaya_core_s,5,0.0,0.0,0.0,tidak beda
+user:net:5,trim,throttle,p99_wrk_ms,5,-0.4499999999999993,-9.879999999999999,0.3999999999999986,tidak beda
+user:net:5,trim,throttle,aksi_sia_sia,5,0,0,0,tidak beda
+user:net:5,trim,throttle,alokasi_menganggur_core_s,5,0.0,0.0,0.0,tidak beda
+user:net:5,trim,statis,pelanggaran_slo,5,0.08333333333333334,-0.038461538461538436,0.26282051282051283,tidak beda
+user:net:5,trim,statis,waktu_pulih_s,5,1,-15.200000047683716,45.39999985694885,tidak beda
+user:net:5,trim,statis,biaya_core_s,5,0.0,0.0,0.0,tidak beda
+user:net:5,trim,statis,p99_wrk_ms,5,0.3500000000000014,-3.1099999999999994,1.7100000000000009,tidak beda
+user:net:5,trim,statis,aksi_sia_sia,5,0,0,0,tidak beda
+user:net:5,trim,statis,alokasi_menganggur_core_s,5,0.0,0.0,0.0,tidak beda
+user:net:5,lokalisasi,naif,pelanggaran_slo,6,1.3877787807814457e-17,-0.125,0.10256410256410259,tidak beda
+user:net:5,lokalisasi,naif,waktu_pulih_s,6,1.0,-22.350000023841858,89.79999995231628,tidak beda
+user:net:5,lokalisasi,naif,biaya_core_s,6,-45.0,-123.75,47.5,tidak beda
+user:net:5,lokalisasi,naif,p99_wrk_ms,6,0.03999999999999915,-1.17,560.405,tidak beda
+user:net:5,lokalisasi,naif,aksi_sia_sia,6,-0.5,-2.0,0.5,tidak beda
+user:net:5,lokalisasi,naif,alokasi_menganggur_core_s,6,-45.0,-123.75,47.5,tidak beda
+user:net:5,lokalisasi,naif,waktu_deteksi_s,6,0.25,-7.75,15.650000095367432,tidak beda
+user:net:5,naif,statis,pelanggaran_slo,5,0.16666666666666663,-0.038461538461538436,0.17948717948717946,tidak beda
+user:net:5,naif,statis,waktu_pulih_s,5,1,-90.0,75.0,tidak beda
+user:net:5,naif,statis,biaya_core_s,5,190.0,155.0,577.5,BEDA
+user:net:5,naif,statis,p99_wrk_ms,5,1.2900000000000027,-0.16000000000000014,6.75,tidak beda
+user:net:5,naif,statis,aksi_sia_sia,5,3,2,5,BEDA
+user:net:5,naif,statis,alokasi_menganggur_core_s,5,190.0,155.0,577.5,BEDA

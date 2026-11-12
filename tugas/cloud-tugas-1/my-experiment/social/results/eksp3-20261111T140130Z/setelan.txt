@@ -1,0 +1,6 @@
+SKENARIO=user:cpu:2 url-shorten:cpu:2 user:net:5 text:net:5+media:cpu:2@60
+KEBIJAKAN=statis naif lokalisasi throttle trim
+ULANGAN=6 SEED=20261111
+git=491f4be9f51530d51c8ef10cece06d9726a40ddc dirty=1
+mulai=2026-11-11T14:01:30Z
+selesai=2026-11-12T05:26:40Z
