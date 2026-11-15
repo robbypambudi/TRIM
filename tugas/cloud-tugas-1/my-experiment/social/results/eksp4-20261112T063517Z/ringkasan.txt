@@ -1,0 +1,201 @@
+run total 150, sah 120, dikeluarkan (O6): ['semua-beban-600--trim2--1', 'semua-beban-600--trim--1', 'semua-beban-600--trim--2', 'user-net-5--trim--2', 'user-cpu-2--naif2--2', 'semua-beban-600--trim2--2', 'semua-beban-600--naif2--2', 'text-net-5+media-cpu-2@60--throttle2--2', 'post-storage-cpu-2--trim2--2', 'semua-beban-600--throttle2--3', 'text-net-5+media-cpu-2@60--naif2--3', 'semua-beban-600--trim--3', 'semua-beban-600--trim2--3', 'text-net-5+media-cpu-2@60--statis--3', 'semua-beban-600--naif2--3', 'semua-beban-600--statis--3', 'user-cpu-2--trim--3', 'user-net-5--trim2--4', 'semua-beban-600--trim--4', 'text-net-5+media-cpu-2@60--naif2--4', 'semua-beban-600--trim2--4', 'user-cpu-2--throttle2--4', 'semua-beban-600--naif2--4', 'semua-beban-600--statis--5', 'text-net-5+media-cpu-2@60--throttle2--5', 'semua-beban-600--naif2--5', 'semua-beban-600--trim--5', 'user-cpu-2--throttle2--6', 'semua-beban-600--trim--6', 'post-storage-cpu-2--naif2--6']
+
+== skenario post-storage:cpu:2
+  naif2       n=5 pelanggaran_slo=0.667 waktu_pulih_s=181 biaya_core_s=550 p99_wrk_ms=27.7 aksi_sia_sia=1 alokasi_menganggur_core_s=462 waktu_deteksi_s=16.5 n_aksi=2 akurasi=0.50
+  statis      n=6 pelanggaran_slo=0.833 waktu_pulih_s=180 biaya_core_s=0 p99_wrk_ms=43.5 aksi_sia_sia=0 alokasi_menganggur_core_s=0 waktu_deteksi_s=- n_aksi=0 akurasi=-
+  throttle2   n=6 pelanggaran_slo=0.333 waktu_pulih_s=54.1 biaya_core_s=315 p99_wrk_ms=21.6 aksi_sia_sia=0 alokasi_menganggur_core_s=232 waktu_deteksi_s=16.6 n_aksi=2 akurasi=1.00
+  trim        n=6 pelanggaran_slo=0.583 waktu_pulih_s=135 biaya_core_s=142 p99_wrk_ms=21.6 aksi_sia_sia=0 alokasi_menganggur_core_s=77.9 waktu_deteksi_s=17 n_aksi=2 akurasi=1.00
+  trim2       n=5 pelanggaran_slo=0.25 waktu_pulih_s=75.9 biaya_core_s=305 p99_wrk_ms=19.8 aksi_sia_sia=0 alokasi_menganggur_core_s=218 waktu_deteksi_s=17.6 n_aksi=2 akurasi=1.00
+    trim2-trim pelanggaran_slo: +0 [-0.436, +0.5] tidak beda
+    trim2-trim waktu_pulih_s: +0.4 [-105, +90.1] tidak beda
+    trim2-trim biaya_core_s: +148 [+12.5, +172] BEDA
+    trim2-trim p99_wrk_ms: +2.15 [-20.2, +18.8] tidak beda
+    trim2-trim aksi_sia_sia: +0 [+0, +0] tidak beda
+    trim2-trim alokasi_menganggur_core_s: +140 [+2.62, +145] BEDA
+    trim2-trim waktu_deteksi_s: +0.7 [-15.5, +15.5] tidak beda
+    trim2-naif2 pelanggaran_slo: +0.0833 [+0.0641, +0.0833] BEDA
+    trim2-naif2 waktu_pulih_s: +7.9 [+0, +29.4] tidak beda
+    trim2-naif2 biaya_core_s: -322 [-700, -30] BEDA
+    trim2-naif2 p99_wrk_ms: +2.3 [-6.14, +5.65] tidak beda
+    trim2-naif2 aksi_sia_sia: -1 [-4, +0] tidak beda
+    trim2-naif2 alokasi_menganggur_core_s: -318 [-707, -4.72] BEDA
+    trim2-naif2 waktu_deteksi_s: +14.9 [+0.8, +15.8] BEDA
+    trim2-throttle2 pelanggaran_slo: +0.0833 [+0, +0.417] tidak beda
+    trim2-throttle2 waktu_pulih_s: +15.5 [-0.7, +120] tidak beda
+    trim2-throttle2 biaya_core_s: -10 [-165, +10] tidak beda
+    trim2-throttle2 p99_wrk_ms: +0.82 [-2.16, +10.9] tidak beda
+    trim2-throttle2 aksi_sia_sia: +0 [+0, +0] tidak beda
+    trim2-throttle2 alokasi_menganggur_core_s: -14.8 [-158, +2.66] tidak beda
+    trim2-throttle2 waktu_deteksi_s: +1 [-0.7, +15.7] tidak beda
+    trim2-statis pelanggaran_slo: -0.365 [-0.603, +0.0833] tidak beda
+    trim2-statis waktu_pulih_s: -74.3 [-105, +0] tidak beda
+    trim2-statis biaya_core_s: +305 [+150, +315] BEDA
+    trim2-statis p99_wrk_ms: -25.8 [-30.1, -4.87] BEDA
+    trim2-statis aksi_sia_sia: +0 [+0, +0] tidak beda
+    trim2-statis alokasi_menganggur_core_s: +218 [+74.6, +229] BEDA
+    naif2-statis pelanggaran_slo: -0.167 [-0.667, +0] tidak beda
+    naif2-statis waktu_pulih_s: -1 [-134, +1] tidak beda
+    naif2-statis biaya_core_s: +550 [+305, +1e+03] BEDA
+    naif2-statis p99_wrk_ms: -24 [-31.5, -8.93] BEDA
+    naif2-statis aksi_sia_sia: +1 [+0, +4] tidak beda
+    naif2-statis alokasi_menganggur_core_s: +462 [+222, +923] BEDA
+    throttle2-statis pelanggaran_slo: -0.436 [-0.571, -0.0417] BEDA
+    throttle2-statis waktu_pulih_s: -89.5 [-128, +0] tidak beda
+    throttle2-statis biaya_core_s: +315 [+310, +315] BEDA
+    throttle2-statis p99_wrk_ms: -25.9 [-30, -7.48] BEDA
+    throttle2-statis aksi_sia_sia: +0 [+0, +0] tidak beda
+    throttle2-statis alokasi_menganggur_core_s: +232 [+229, +239] BEDA
+
+== skenario semua:beban:600
+  naif2       n=2 pelanggaran_slo=0.458 waktu_pulih_s=91.4 biaya_core_s=362 p99_wrk_ms=5.98e+03 aksi_sia_sia=- alokasi_menganggur_core_s=348 waktu_deteksi_s=16.4 n_aksi=2.5 akurasi=-
+  statis      n=4 pelanggaran_slo=0.875 waktu_pulih_s=180 biaya_core_s=0 p99_wrk_ms=4.59e+04 aksi_sia_sia=- alokasi_menganggur_core_s=0 waktu_deteksi_s=- n_aksi=0 akurasi=-
+  throttle2   n=5 pelanggaran_slo=0.25 waktu_pulih_s=46.6 biaya_core_s=315 p99_wrk_ms=6.32e+03 aksi_sia_sia=- alokasi_menganggur_core_s=308 waktu_deteksi_s=16.3 n_aksi=2 akurasi=-
+  trim2       n=2 pelanggaran_slo=0.625 waktu_pulih_s=114 biaya_core_s=368 p99_wrk_ms=9.74e+03 aksi_sia_sia=- alokasi_menganggur_core_s=324 waktu_deteksi_s=17 n_aksi=2.5 akurasi=-
+    trim2-throttle2 pelanggaran_slo: +0.417 [+0, +0.833] tidak beda
+    trim2-throttle2 waktu_pulih_s: +67.5 [+0.7, +134] BEDA
+    trim2-throttle2 biaya_core_s: +130 [+105, +155] BEDA
+    trim2-throttle2 p99_wrk_ms: +3.77e+03 [+1.29e+03, +6.25e+03] BEDA
+    trim2-throttle2 alokasi_menganggur_core_s: +94 [+37, +151] BEDA
+    trim2-throttle2 waktu_deteksi_s: +0.75 [+0.6, +0.9] BEDA
+    naif2-statis pelanggaran_slo: -0.417 [-0.583, -0.25] BEDA
+    naif2-statis waktu_pulih_s: -88.6 [-133, -43.7] BEDA
+    naif2-statis biaya_core_s: +362 [+305, +420] BEDA
+    naif2-statis p99_wrk_ms: -4e+04 [-4.01e+04, -3.98e+04] BEDA
+    naif2-statis alokasi_menganggur_core_s: +348 [+302, +394] BEDA
+    throttle2-statis pelanggaran_slo: -0.542 [-0.667, +0] tidak beda
+    throttle2-statis waktu_pulih_s: -134 [-134, +1] tidak beda
+    throttle2-statis biaya_core_s: +315 [+160, +435] BEDA
+    throttle2-statis p99_wrk_ms: -3.9e+04 [-4.06e+04, -3.74e+04] BEDA
+    throttle2-statis alokasi_menganggur_core_s: +309 [+155, +361] BEDA
+
+== skenario text:net:5+media:cpu:2@60
+  naif2       n=4 pelanggaran_slo=0.721 waktu_pulih_s=152 biaya_core_s=700 p99_wrk_ms=45.5 aksi_sia_sia=4 alokasi_menganggur_core_s=689 waktu_deteksi_s=16.5 n_aksi=4.5 akurasi=0.18
+  statis      n=5 pelanggaran_slo=0.75 waktu_pulih_s=151 biaya_core_s=0 p99_wrk_ms=43.5 aksi_sia_sia=0 alokasi_menganggur_core_s=0 waktu_deteksi_s=- n_aksi=0 akurasi=-
+  throttle2   n=4 pelanggaran_slo=0.692 waktu_pulih_s=152 biaya_core_s=165 p99_wrk_ms=49.1 aksi_sia_sia=0 alokasi_menganggur_core_s=151 waktu_deteksi_s=16.2 n_aksi=1 akurasi=1.00
+  trim        n=6 pelanggaran_slo=0.792 waktu_pulih_s=166 biaya_core_s=0 p99_wrk_ms=54 aksi_sia_sia=0 alokasi_menganggur_core_s=0 waktu_deteksi_s=31.9 n_aksi=0 akurasi=1.00
+  trim2       n=6 pelanggaran_slo=0.792 waktu_pulih_s=152 biaya_core_s=57.5 p99_wrk_ms=53.8 aksi_sia_sia=0 alokasi_menganggur_core_s=53.9 waktu_deteksi_s=61.5 n_aksi=0.5 akurasi=1.00
+    trim2-trim pelanggaran_slo: +0.0288 [-0.154, +0.125] tidak beda
+    trim2-trim waktu_pulih_s: -0.05 [-14.9, +0.65] tidak beda
+    trim2-trim biaya_core_s: +20 [+0, +120] tidak beda
+    trim2-trim p99_wrk_ms: -3.02 [-43.8, +2.61] tidak beda
+    trim2-trim aksi_sia_sia: +0 [+0, +0] tidak beda
+    trim2-trim alokasi_menganggur_core_s: +23.1 [+0, +110] tidak beda
+    trim2-naif2 pelanggaran_slo: +0.0994 [-0.0577, +0.154] tidak beda
+    trim2-naif2 waktu_pulih_s: -0.05 [-1, +0] tidak beda
+    trim2-naif2 biaya_core_s: -700 [-845, -405] BEDA
+    trim2-naif2 p99_wrk_ms: +4.54 [-0.42, +10.8] tidak beda
+    trim2-naif2 aksi_sia_sia: -4 [-5, -3] BEDA
+    trim2-naif2 alokasi_menganggur_core_s: -689 [-851, -414] BEDA
+    trim2-throttle2 pelanggaran_slo: +0.0288 [+0, +0.141] tidak beda
+    trim2-throttle2 waktu_pulih_s: +0.25 [-0.4, +1] tidak beda
+    trim2-throttle2 biaya_core_s: -47.5 [-160, -45] BEDA
+    trim2-throttle2 p99_wrk_ms: -0.1 [-6.79, +0.8] tidak beda
+    trim2-throttle2 aksi_sia_sia: +0 [+0, +0] tidak beda
+    trim2-throttle2 alokasi_menganggur_core_s: -42.9 [-145, -41.2] BEDA
+    trim2-statis pelanggaran_slo: +0.0577 [-0.308, +0.141] tidak beda
+    trim2-statis waktu_pulih_s: +0 [-29.3, +0.6] tidak beda
+    trim2-statis biaya_core_s: +0 [+0, +120] tidak beda
+    trim2-statis p99_wrk_ms: -1.67 [-7.04, +11.1] tidak beda
+    trim2-statis aksi_sia_sia: +0 [+0, +0] tidak beda
+    trim2-statis alokasi_menganggur_core_s: +0 [+0, +111] tidak beda
+    naif2-statis pelanggaran_slo: -0.0353 [-0.25, +0] tidak beda
+    naif2-statis waktu_pulih_s: +0.65 [-29.3, +1] tidak beda
+    naif2-statis biaya_core_s: +700 [+525, +960] BEDA
+    naif2-statis p99_wrk_ms: -2.76 [-17.9, +5.37] tidak beda
+    naif2-statis aksi_sia_sia: +4 [+3, +5] BEDA
+    naif2-statis alokasi_menganggur_core_s: +689 [+525, +959] BEDA
+    throttle2-statis pelanggaran_slo: +0 [-0.0577, +0] tidak beda
+    throttle2-statis waktu_pulih_s: +0.3 [+0.2, +0.5] BEDA
+    throttle2-statis biaya_core_s: +165 [+160, +165] BEDA
+    throttle2-statis p99_wrk_ms: -1.76 [-3.49, +17.9] tidak beda
+    throttle2-statis aksi_sia_sia: +0 [+0, +0] tidak beda
+    throttle2-statis alokasi_menganggur_core_s: +151 [+145, +152] BEDA
+
+== skenario user:cpu:2
+  naif2       n=5 pelanggaran_slo=0.167 waktu_pulih_s=46.4 biaya_core_s=305 p99_wrk_ms=12.1 aksi_sia_sia=0 alokasi_menganggur_core_s=211 waktu_deteksi_s=15.8 n_aksi=2 akurasi=1.00
+  statis      n=6 pelanggaran_slo=0.875 waktu_pulih_s=180 biaya_core_s=0 p99_wrk_ms=29.2 aksi_sia_sia=0 alokasi_menganggur_core_s=0 waktu_deteksi_s=- n_aksi=0 akurasi=-
+  throttle2   n=4 pelanggaran_slo=0.542 waktu_pulih_s=113 biaya_core_s=310 p99_wrk_ms=17.2 aksi_sia_sia=0 alokasi_menganggur_core_s=230 waktu_deteksi_s=16.6 n_aksi=2 akurasi=1.00
+  trim        n=5 pelanggaran_slo=0.167 waktu_pulih_s=46.4 biaya_core_s=158 p99_wrk_ms=11.3 aksi_sia_sia=0 alokasi_menganggur_core_s=81.7 waktu_deteksi_s=16.4 n_aksi=2 akurasi=1.00
+  trim2       n=6 pelanggaran_slo=0.317 waktu_pulih_s=53.6 biaya_core_s=165 p99_wrk_ms=16.2 aksi_sia_sia=0 alokasi_menganggur_core_s=89.4 waktu_deteksi_s=16.1 n_aksi=1 akurasi=1.00
+    trim2-trim pelanggaran_slo: -0.0128 [-0.532, +0.769] tidak beda
+    trim2-trim waktu_pulih_s: +14.2 [-135, +120] tidak beda
+    trim2-trim biaya_core_s: +7.5 [+2.5, +50] BEDA
+    trim2-trim p99_wrk_ms: -0.03 [-9.49, +18.3] tidak beda
+    trim2-trim aksi_sia_sia: +0 [+0, +0] tidak beda
+    trim2-trim alokasi_menganggur_core_s: +5.85 [-3.9, +23.4] tidak beda
+    trim2-trim waktu_deteksi_s: -0.4 [-1.4, +1.2] tidak beda
+    trim2-naif2 pelanggaran_slo: +0 [-0.167, +0.0962] tidak beda
+    trim2-naif2 waktu_pulih_s: +1 [-15.5, +29.8] tidak beda
+    trim2-naif2 biaya_core_s: -140 [-620, +0] tidak beda
+    trim2-naif2 p99_wrk_ms: +1.29 [+0.21, +2.4] BEDA
+    trim2-naif2 aksi_sia_sia: +0 [-2, +0] tidak beda
+    trim2-naif2 alokasi_menganggur_core_s: -132 [-611, +0.983] tidak beda
+    trim2-naif2 waktu_deteksi_s: +0 [-0.4, +16] tidak beda
+    trim2-throttle2 pelanggaran_slo: -0.0833 [-0.532, +0.833] tidak beda
+    trim2-throttle2 waktu_pulih_s: +14.1 [-134, +135] tidak beda
+    trim2-throttle2 biaya_core_s: -77.5 [-155, +0] tidak beda
+    trim2-throttle2 p99_wrk_ms: +0.37 [-21.1, +16.4] tidak beda
+    trim2-throttle2 aksi_sia_sia: +0 [+0, +0] tidak beda
+    trim2-throttle2 alokasi_menganggur_core_s: -77.2 [-153, +8.74] tidak beda
+    trim2-throttle2 waktu_deteksi_s: -0.45 [-0.8, +1.1] tidak beda
+    trim2-statis pelanggaran_slo: -0.522 [-0.587, -0.125] BEDA
+    trim2-statis waktu_pulih_s: -97.8 [-127, -0.5] BEDA
+    trim2-statis biaya_core_s: +165 [+160, +235] BEDA
+    trim2-statis p99_wrk_ms: -14.7 [-18, -7.05] BEDA
+    trim2-statis aksi_sia_sia: +0 [+0, +0] tidak beda
+    trim2-statis alokasi_menganggur_core_s: +89.4 [+79.6, +161] BEDA
+    naif2-statis pelanggaran_slo: -0.5 [-0.679, +0] tidak beda
+    naif2-statis waktu_pulih_s: -89.9 [-149, +0] tidak beda
+    naif2-statis biaya_core_s: +305 [+165, +780] BEDA
+    naif2-statis p99_wrk_ms: -15 [-19.5, -2.72] BEDA
+    naif2-statis aksi_sia_sia: +0 [+0, +2] tidak beda
+    naif2-statis alokasi_menganggur_core_s: +211 [+94.5, +700] BEDA
+    throttle2-statis pelanggaran_slo: -0.375 [-0.833, +0.0833] tidak beda
+    throttle2-statis waktu_pulih_s: -67.9 [-148, +0] tidak beda
+    throttle2-statis biaya_core_s: +310 [+165, +315] BEDA
+    throttle2-statis p99_wrk_ms: -15.6 [-17.9, +5.41] tidak beda
+    throttle2-statis aksi_sia_sia: +0 [+0, +0] tidak beda
+    throttle2-statis alokasi_menganggur_core_s: +230 [+81.3, +242] BEDA
+
+== skenario user:net:5
+  naif2       n=6 pelanggaran_slo=0.641 waktu_pulih_s=158 biaya_core_s=415 p99_wrk_ms=23.9 aksi_sia_sia=2 alokasi_menganggur_core_s=415 waktu_deteksi_s=16.8 n_aksi=2 akurasi=0.00
+  statis      n=6 pelanggaran_slo=0.394 waktu_pulih_s=106 biaya_core_s=0 p99_wrk_ms=19.6 aksi_sia_sia=0 alokasi_menganggur_core_s=0 waktu_deteksi_s=- n_aksi=0 akurasi=-
+  throttle2   n=6 pelanggaran_slo=0.5 waktu_pulih_s=129 biaya_core_s=0 p99_wrk_ms=22.2 aksi_sia_sia=0 alokasi_menganggur_core_s=0 waktu_deteksi_s=- n_aksi=0 akurasi=-
+  trim        n=5 pelanggaran_slo=0.231 waktu_pulih_s=1.5 biaya_core_s=0 p99_wrk_ms=17.8 aksi_sia_sia=0 alokasi_menganggur_core_s=0 waktu_deteksi_s=- n_aksi=0 akurasi=-
+  trim2       n=5 pelanggaran_slo=0.417 waktu_pulih_s=121 biaya_core_s=0 p99_wrk_ms=18.3 aksi_sia_sia=0 alokasi_menganggur_core_s=0 waktu_deteksi_s=- n_aksi=0 akurasi=-
+    trim2-trim pelanggaran_slo: -0.228 [-0.756, +0.333] tidak beda
+    trim2-trim waktu_pulih_s: -14.7 [-150, +120] tidak beda
+    trim2-trim biaya_core_s: +0 [+0, +0] tidak beda
+    trim2-trim p99_wrk_ms: -0.73 [-11.1, +0.98] tidak beda
+    trim2-trim aksi_sia_sia: +0 [+0, +0] tidak beda
+    trim2-trim alokasi_menganggur_core_s: +0 [+0, +0] tidak beda
+    trim2-naif2 pelanggaran_slo: -0.301 [-0.667, +0.333] tidak beda
+    trim2-naif2 waktu_pulih_s: -29.4 [-179, +120] tidak beda
+    trim2-naif2 biaya_core_s: -500 [-960, -105] BEDA
+    trim2-naif2 p99_wrk_ms: -5.55 [-13.7, +5.16] tidak beda
+    trim2-naif2 aksi_sia_sia: -2 [-4, -1] BEDA
+    trim2-naif2 alokasi_menganggur_core_s: -500 [-960, -105] BEDA
+    trim2-throttle2 pelanggaran_slo: -0.0833 [-0.673, +0.186] tidak beda
+    trim2-throttle2 waktu_pulih_s: +0 [-136, +120] tidak beda
+    trim2-throttle2 biaya_core_s: +0 [+0, +0] tidak beda
+    trim2-throttle2 p99_wrk_ms: +0.7 [-7.76, +1.38] tidak beda
+    trim2-throttle2 aksi_sia_sia: +0 [+0, +0] tidak beda
+    trim2-throttle2 alokasi_menganggur_core_s: +0 [+0, +0] tidak beda
+    trim2-statis pelanggaran_slo: -0.167 [-0.538, +0.263] tidak beda
+    trim2-statis waktu_pulih_s: -30.4 [-150, +75.3] tidak beda
+    trim2-statis biaya_core_s: +0 [+0, +0] tidak beda
+    trim2-statis p99_wrk_ms: -4.16 [-11.6, +0.28] tidak beda
+    trim2-statis aksi_sia_sia: +0 [+0, +0] tidak beda
+    trim2-statis alokasi_menganggur_core_s: +0 [+0, +0] tidak beda
+    naif2-statis pelanggaran_slo: -0.0737 [-0.128, +0.256] tidak beda
+    naif2-statis waktu_pulih_s: -0.5 [-52.3, +59.9] tidak beda
+    naif2-statis biaya_core_s: +415 [+95, +750] BEDA
+    naif2-statis p99_wrk_ms: +0.745 [-8.78, +7.96] tidak beda
+    naif2-statis aksi_sia_sia: +2 [+1, +3] BEDA
+    naif2-statis alokasi_menganggur_core_s: +415 [+95, +750] BEDA
+    throttle2-statis pelanggaran_slo: -0.0417 [-0.311, +0.298] tidak beda
+    throttle2-statis waktu_pulih_s: -16.2 [-97.2, +75.6] tidak beda
+    throttle2-statis biaya_core_s: +0 [+0, +0] tidak beda
+    throttle2-statis p99_wrk_ms: -0.5 [-9.51, +4.46] tidak beda
+    throttle2-statis aksi_sia_sia: +0 [+0, +0] tidak beda
+    throttle2-statis alokasi_menganggur_core_s: +0 [+0, +0] tidak beda

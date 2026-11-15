@@ -1,0 +1,6 @@
+SKENARIO=user:cpu:2 user:net:5 text:net:5+media:cpu:2@60 semua:beban:600 post-storage:cpu:2
+KEBIJAKAN=statis naif2 throttle2 trim2 trim
+ULANGAN=6 SEED=20261112
+git=1e0e6e315681a85dacac60b97b17b271d8483baa dirty=1
+mulai=2026-11-12T06:35:17Z
+selesai=2026-11-12T21:11:29Z

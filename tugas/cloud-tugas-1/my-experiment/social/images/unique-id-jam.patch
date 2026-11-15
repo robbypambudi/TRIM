@@ -1,0 +1,12 @@
+--- a/socialNetwork/src/UniqueIdService/UniqueIdHandler.h
++++ b/socialNetwork/src/UniqueIdService/UniqueIdHandler.h
+@@ -75,6 +75,9 @@
+       duration_cast<milliseconds>(system_clock::now().time_since_epoch())
+           .count() -
+       CUSTOM_EPOCH;
++  // [TRIM Eksp. 4b] Jam sistem WSL2 mundur 1-2 ms tiap 30 s; aslinya service keluar (exit) di GetCounter.
++  // Bila jam mundur, pakai timestamp terakhir; keunikan ID tetap dijaga oleh counter.
++  if (timestamp < current_timestamp) timestamp = current_timestamp;
+   int idx = GetCounter(timestamp);
+   _thread_lock->unlock();
+ 

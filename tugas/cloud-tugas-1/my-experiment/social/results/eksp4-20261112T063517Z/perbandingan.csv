@@ -1,0 +1,167 @@
+skenario,a,b,metrik,n,selisih_median,ik_bawah,ik_atas,kesimpulan
+post-storage:cpu:2,trim2,trim,pelanggaran_slo,5,0.0,-0.43589743589743585,0.5,tidak beda
+post-storage:cpu:2,trim2,trim,waktu_pulih_s,5,0.39999985694885254,-105.09999990463257,90.09999990463257,tidak beda
+post-storage:cpu:2,trim2,trim,biaya_core_s,5,147.5,12.5,172.5,BEDA
+post-storage:cpu:2,trim2,trim,p99_wrk_ms,5,2.1499999999999986,-20.19,18.799999999999997,tidak beda
+post-storage:cpu:2,trim2,trim,aksi_sia_sia,5,0,0,0,tidak beda
+post-storage:cpu:2,trim2,trim,alokasi_menganggur_core_s,5,139.8900765447653,2.616422024487292,144.7586045738077,BEDA
+post-storage:cpu:2,trim2,trim,waktu_deteksi_s,5,0.7000000476837158,-15.5,15.5,tidak beda
+post-storage:cpu:2,trim2,naif2,pelanggaran_slo,4,0.0833333333333333,0.06410256410256412,0.08333333333333337,BEDA
+post-storage:cpu:2,trim2,naif2,waktu_pulih_s,4,7.899999976158142,0.0,29.40000009536743,tidak beda
+post-storage:cpu:2,trim2,naif2,biaya_core_s,4,-322.5,-700.0,-30.0,BEDA
+post-storage:cpu:2,trim2,naif2,p99_wrk_ms,4,2.3049999999999997,-6.140000000000001,5.649999999999999,tidak beda
+post-storage:cpu:2,trim2,naif2,aksi_sia_sia,4,-1.0,-4.0,0.0,tidak beda
+post-storage:cpu:2,trim2,naif2,alokasi_menganggur_core_s,4,-318.1744218848906,-707.2802810225025,-4.72389361004474,BEDA
+post-storage:cpu:2,trim2,naif2,waktu_deteksi_s,4,14.899999976158142,0.7999999523162842,15.800000190734863,BEDA
+post-storage:cpu:2,trim2,throttle2,pelanggaran_slo,5,0.08333333333333334,0.0,0.41666666666666663,tidak beda
+post-storage:cpu:2,trim2,throttle2,waktu_pulih_s,5,15.5,-0.7000000476837158,119.5,tidak beda
+post-storage:cpu:2,trim2,throttle2,biaya_core_s,5,-10.0,-165.0,10.0,tidak beda
+post-storage:cpu:2,trim2,throttle2,p99_wrk_ms,5,0.8200000000000003,-2.16,10.939999999999998,tidak beda
+post-storage:cpu:2,trim2,throttle2,aksi_sia_sia,5,0,0,0,tidak beda
+post-storage:cpu:2,trim2,throttle2,alokasi_menganggur_core_s,5,-14.844829338000068,-158.24062266476545,2.6554151946040463,tidak beda
+post-storage:cpu:2,trim2,throttle2,waktu_deteksi_s,5,1.0,-0.7000000476837158,15.700000047683716,tidak beda
+post-storage:cpu:2,trim2,statis,pelanggaran_slo,5,-0.3653846153846154,-0.6025641025641026,0.08333333333333337,tidak beda
+post-storage:cpu:2,trim2,statis,waktu_pulih_s,5,-74.29999995231628,-105.09999990463257,0,tidak beda
+post-storage:cpu:2,trim2,statis,biaya_core_s,5,305.0,150.0,315.0,BEDA
+post-storage:cpu:2,trim2,statis,p99_wrk_ms,5,-25.820000000000004,-30.11,-4.8700000000000045,BEDA
+post-storage:cpu:2,trim2,statis,aksi_sia_sia,5,0,0,0,tidak beda
+post-storage:cpu:2,trim2,statis,alokasi_menganggur_core_s,5,218.24513245533683,74.62165850760746,229.36301684017175,BEDA
+post-storage:cpu:2,naif2,statis,pelanggaran_slo,5,-0.16666666666666674,-0.6666666666666667,0.0,tidak beda
+post-storage:cpu:2,naif2,statis,waktu_pulih_s,5,-1,-134.5,1,tidak beda
+post-storage:cpu:2,naif2,statis,biaya_core_s,5,550.0,305.0,1005.0,BEDA
+post-storage:cpu:2,naif2,statis,p99_wrk_ms,5,-23.97,-31.470000000000002,-8.93,BEDA
+post-storage:cpu:2,naif2,statis,aksi_sia_sia,5,1,0,4,tidak beda
+post-storage:cpu:2,naif2,statis,alokasi_menganggur_core_s,5,461.6627541097147,221.9703926129351,922.8785086021028,BEDA
+post-storage:cpu:2,throttle2,statis,pelanggaran_slo,6,-0.43589743589743596,-0.5705128205128205,-0.041666666666666685,BEDA
+post-storage:cpu:2,throttle2,statis,waktu_pulih_s,6,-89.5,-127.75,0.0,tidak beda
+post-storage:cpu:2,throttle2,statis,biaya_core_s,6,315.0,310.0,315.0,BEDA
+post-storage:cpu:2,throttle2,statis,p99_wrk_ms,6,-25.895,-30.020000000000003,-7.475000000000001,BEDA
+post-storage:cpu:2,throttle2,statis,aksi_sia_sia,6,0.0,0.0,0.0,tidak beda
+post-storage:cpu:2,throttle2,statis,alokasi_menganggur_core_s,6,232.05661303887985,228.65751836274202,239.28348894079426,BEDA
+semua:beban:600,trim2,throttle2,pelanggaran_slo,2,0.4166666666666667,0.0,0.8333333333333334,tidak beda
+semua:beban:600,trim2,throttle2,waktu_pulih_s,2,67.54999995231628,0.6999998092651367,134.40000009536743,BEDA
+semua:beban:600,trim2,throttle2,biaya_core_s,2,130.0,105.0,155.0,BEDA
+semua:beban:600,trim2,throttle2,p99_wrk_ms,2,3770.0,1290.0,6250.0,BEDA
+semua:beban:600,trim2,throttle2,alokasi_menganggur_core_s,2,94.02904178435773,37.00837687091757,151.0497066977979,BEDA
+semua:beban:600,trim2,throttle2,waktu_deteksi_s,2,0.7499998807907104,0.5999999046325684,0.8999998569488525,BEDA
+semua:beban:600,naif2,statis,pelanggaran_slo,2,-0.4166666666666667,-0.5833333333333334,-0.25,BEDA
+semua:beban:600,naif2,statis,waktu_pulih_s,2,-88.55000007152557,-133.40000009536743,-43.700000047683716,BEDA
+semua:beban:600,naif2,statis,biaya_core_s,2,362.5,305.0,420.0,BEDA
+semua:beban:600,naif2,statis,p99_wrk_ms,2,-39955.0,-40110.0,-39800.0,BEDA
+semua:beban:600,naif2,statis,alokasi_menganggur_core_s,2,347.86201223133577,301.6015224031954,394.1225020594761,BEDA
+semua:beban:600,throttle2,statis,pelanggaran_slo,4,-0.5416666666666667,-0.6666666666666666,0.0,tidak beda
+semua:beban:600,throttle2,statis,waktu_pulih_s,4,-133.54999995231628,-134.20000004768372,1.0,tidak beda
+semua:beban:600,throttle2,statis,biaya_core_s,4,315.0,160.0,435.0,BEDA
+semua:beban:600,throttle2,statis,p99_wrk_ms,4,-39025.0,-40640.0,-37420.0,BEDA
+semua:beban:600,throttle2,statis,alokasi_menganggur_core_s,4,309.1505528813525,155.1096511402029,360.6518703868137,BEDA
+text:net:5+media:cpu:2@60,trim2,trim,pelanggaran_slo,6,0.028846153846153855,-0.15384615384615385,0.125,tidak beda
+text:net:5+media:cpu:2@60,trim2,trim,waktu_pulih_s,6,-0.04999995231628418,-14.850000023841858,0.6500000953674316,tidak beda
+text:net:5+media:cpu:2@60,trim2,trim,biaya_core_s,6,20.0,0.0,120.0,tidak beda
+text:net:5+media:cpu:2@60,trim2,trim,p99_wrk_ms,6,-3.0249999999999986,-43.760000000000005,2.6050000000000004,tidak beda
+text:net:5+media:cpu:2@60,trim2,trim,aksi_sia_sia,6,0.0,0.0,0.0,tidak beda
+text:net:5+media:cpu:2@60,trim2,trim,alokasi_menganggur_core_s,6,23.14023601637771,0.0,110.36001809000298,tidak beda
+text:net:5+media:cpu:2@60,trim2,naif2,pelanggaran_slo,4,0.0993589743589744,-0.05769230769230771,0.15384615384615385,tidak beda
+text:net:5+media:cpu:2@60,trim2,naif2,waktu_pulih_s,4,-0.04999995231628418,-1.0,0.0,tidak beda
+text:net:5+media:cpu:2@60,trim2,naif2,biaya_core_s,4,-700.0,-845.0,-405.0,BEDA
+text:net:5+media:cpu:2@60,trim2,naif2,p99_wrk_ms,4,4.539999999999999,-0.4200000000000017,10.810000000000002,tidak beda
+text:net:5+media:cpu:2@60,trim2,naif2,aksi_sia_sia,4,-4.0,-5.0,-3.0,BEDA
+text:net:5+media:cpu:2@60,trim2,naif2,alokasi_menganggur_core_s,4,-689.311697604677,-851.084276834102,-414.0977634687778,BEDA
+text:net:5+media:cpu:2@60,trim2,throttle2,pelanggaran_slo,4,0.028846153846153855,0.0,0.14102564102564108,tidak beda
+text:net:5+media:cpu:2@60,trim2,throttle2,waktu_pulih_s,4,0.25000011920928955,-0.40000009536743164,1.0,tidak beda
+text:net:5+media:cpu:2@60,trim2,throttle2,biaya_core_s,4,-47.5,-160.0,-45.0,BEDA
+text:net:5+media:cpu:2@60,trim2,throttle2,p99_wrk_ms,4,-0.09999999999999787,-6.789999999999999,0.8000000000000043,tidak beda
+text:net:5+media:cpu:2@60,trim2,throttle2,aksi_sia_sia,4,0.0,0.0,0.0,tidak beda
+text:net:5+media:cpu:2@60,trim2,throttle2,alokasi_menganggur_core_s,4,-42.85471880818368,-144.80893959509856,-41.18754543064013,BEDA
+text:net:5+media:cpu:2@60,trim2,statis,pelanggaran_slo,5,0.05769230769230771,-0.3076923076923077,0.14102564102564108,tidak beda
+text:net:5+media:cpu:2@60,trim2,statis,waktu_pulih_s,5,0,-29.299999952316284,0.6000001430511475,tidak beda
+text:net:5+media:cpu:2@60,trim2,statis,biaya_core_s,5,0.0,0.0,120.0,tidak beda
+text:net:5+media:cpu:2@60,trim2,statis,p99_wrk_ms,5,-1.6700000000000017,-7.039999999999999,11.130000000000003,tidak beda
+text:net:5+media:cpu:2@60,trim2,statis,aksi_sia_sia,5,0,0,0,tidak beda
+text:net:5+media:cpu:2@60,trim2,statis,alokasi_menganggur_core_s,5,0.0,0.0,110.90223653122216,tidak beda
+text:net:5+media:cpu:2@60,naif2,statis,pelanggaran_slo,4,-0.03525641025641024,-0.25,0.0,tidak beda
+text:net:5+media:cpu:2@60,naif2,statis,waktu_pulih_s,4,0.6500000953674316,-29.299999952316284,1.0,tidak beda
+text:net:5+media:cpu:2@60,naif2,statis,biaya_core_s,4,700.0,525.0,960.0,BEDA
+text:net:5+media:cpu:2@60,naif2,statis,p99_wrk_ms,4,-2.764999999999997,-17.85,5.3700000000000045,tidak beda
+text:net:5+media:cpu:2@60,naif2,statis,aksi_sia_sia,4,4.0,3.0,5.0,BEDA
+text:net:5+media:cpu:2@60,naif2,statis,alokasi_menganggur_core_s,4,689.311697604677,525.0,958.8769230638695,BEDA
+text:net:5+media:cpu:2@60,throttle2,statis,pelanggaran_slo,3,0.0,-0.05769230769230771,0.0,tidak beda
+text:net:5+media:cpu:2@60,throttle2,statis,waktu_pulih_s,3,0.3000001907348633,0.20000004768371582,0.5,BEDA
+text:net:5+media:cpu:2@60,throttle2,statis,biaya_core_s,3,165.0,160.0,165.0,BEDA
+text:net:5+media:cpu:2@60,throttle2,statis,p99_wrk_ms,3,-1.7600000000000051,-3.490000000000002,17.92,tidak beda
+text:net:5+media:cpu:2@60,throttle2,statis,aksi_sia_sia,3,0,0,0,tidak beda
+text:net:5+media:cpu:2@60,throttle2,statis,alokasi_menganggur_core_s,3,150.7842725902098,144.80893959509856,152.0897819618623,BEDA
+user:cpu:2,trim2,trim,pelanggaran_slo,5,-0.012820512820512803,-0.5320512820512819,0.7692307692307692,tidak beda
+user:cpu:2,trim2,trim,waktu_pulih_s,5,14.200000047683716,-134.79999995231628,120.0,tidak beda
+user:cpu:2,trim2,trim,biaya_core_s,5,7.5,2.5,50.0,BEDA
+user:cpu:2,trim2,trim,p99_wrk_ms,5,-0.02999999999999936,-9.489999999999998,18.32,tidak beda
+user:cpu:2,trim2,trim,aksi_sia_sia,5,0,0,0,tidak beda
+user:cpu:2,trim2,trim,alokasi_menganggur_core_s,5,5.848004310385619,-3.8956810317532558,23.432461814304745,tidak beda
+user:cpu:2,trim2,trim,waktu_deteksi_s,5,-0.40000009536743164,-1.3999998569488525,1.2000000476837158,tidak beda
+user:cpu:2,trim2,naif2,pelanggaran_slo,5,0.0,-0.16666666666666674,0.09615384615384615,tidak beda
+user:cpu:2,trim2,naif2,waktu_pulih_s,5,1,-15.5,29.799999952316284,tidak beda
+user:cpu:2,trim2,naif2,biaya_core_s,5,-140.0,-620.0,0.0,tidak beda
+user:cpu:2,trim2,naif2,p99_wrk_ms,5,1.2899999999999991,0.21000000000000085,2.400000000000002,BEDA
+user:cpu:2,trim2,naif2,aksi_sia_sia,5,0,-2,0,tidak beda
+user:cpu:2,trim2,naif2,alokasi_menganggur_core_s,5,-131.55799231081716,-611.0974464543161,0.9825896216458005,tidak beda
+user:cpu:2,trim2,naif2,waktu_deteksi_s,5,0.0,-0.40000009536743164,16.0,tidak beda
+user:cpu:2,trim2,throttle2,pelanggaran_slo,4,-0.08333333333333334,-0.5320512820512819,0.8333333333333334,tidak beda
+user:cpu:2,trim2,throttle2,waktu_pulih_s,4,14.149999976158142,-133.79999995231628,134.70000004768372,tidak beda
+user:cpu:2,trim2,throttle2,biaya_core_s,4,-77.5,-155.0,0.0,tidak beda
+user:cpu:2,trim2,throttle2,p99_wrk_ms,4,0.3700000000000019,-21.060000000000002,16.439999999999998,tidak beda
+user:cpu:2,trim2,throttle2,aksi_sia_sia,4,0.0,0.0,0.0,tidak beda
+user:cpu:2,trim2,throttle2,alokasi_menganggur_core_s,4,-77.18380461666008,-153.14648932523454,8.737787340332247,tidak beda
+user:cpu:2,trim2,throttle2,waktu_deteksi_s,4,-0.4500000476837158,-0.7999999523162842,1.0999999046325684,tidak beda
+user:cpu:2,trim2,statis,pelanggaran_slo,6,-0.5224358974358974,-0.5865384615384615,-0.125,BEDA
+user:cpu:2,trim2,statis,waktu_pulih_s,6,-97.799999833107,-126.85000002384186,-0.5,BEDA
+user:cpu:2,trim2,statis,biaya_core_s,6,165.0,160.0,235.0,BEDA
+user:cpu:2,trim2,statis,p99_wrk_ms,6,-14.659999999999998,-18.009999999999998,-7.05,BEDA
+user:cpu:2,trim2,statis,aksi_sia_sia,6,0.0,0.0,0.0,tidak beda
+user:cpu:2,trim2,statis,alokasi_menganggur_core_s,6,89.39366337610672,79.60217313355535,161.03786963053287,BEDA
+user:cpu:2,naif2,statis,pelanggaran_slo,5,-0.5,-0.6794871794871795,0.0,tidak beda
+user:cpu:2,naif2,statis,waktu_pulih_s,5,-89.89999985694885,-148.70000004768372,0,tidak beda
+user:cpu:2,naif2,statis,biaya_core_s,5,305.0,165.0,780.0,BEDA
+user:cpu:2,naif2,statis,p99_wrk_ms,5,-15.02,-19.51,-2.719999999999999,BEDA
+user:cpu:2,naif2,statis,aksi_sia_sia,5,0,0,2,tidak beda
+user:cpu:2,naif2,statis,alokasi_menganggur_core_s,5,211.40833238069408,94.47547042037792,699.8707504819956,BEDA
+user:cpu:2,throttle2,statis,pelanggaran_slo,4,-0.375,-0.8333333333333334,0.08333333333333337,tidak beda
+user:cpu:2,throttle2,statis,waktu_pulih_s,4,-67.85000002384186,-148.20000004768372,0.0,tidak beda
+user:cpu:2,throttle2,statis,biaya_core_s,4,310.0,165.0,315.0,BEDA
+user:cpu:2,throttle2,statis,p99_wrk_ms,4,-15.564999999999998,-17.869999999999997,5.410000000000004,tidak beda
+user:cpu:2,throttle2,statis,aksi_sia_sia,4,0.0,0.0,0.0,tidak beda
+user:cpu:2,throttle2,statis,alokasi_menganggur_core_s,4,230.17680724826727,81.27623538420171,241.90547350597546,BEDA
+user:net:5,trim2,trim,pelanggaran_slo,4,-0.22756410256410253,-0.7564102564102564,0.33333333333333337,tidak beda
+user:net:5,trim2,trim,waktu_pulih_s,4,-14.650000095367432,-150.5,119.79999995231628,tidak beda
+user:net:5,trim2,trim,biaya_core_s,4,0.0,0.0,0.0,tidak beda
+user:net:5,trim2,trim,p99_wrk_ms,4,-0.7300000000000004,-11.120000000000001,0.9800000000000004,tidak beda
+user:net:5,trim2,trim,aksi_sia_sia,4,0.0,0.0,0.0,tidak beda
+user:net:5,trim2,trim,alokasi_menganggur_core_s,4,0.0,0.0,0.0,tidak beda
+user:net:5,trim2,naif2,pelanggaran_slo,5,-0.3012820512820512,-0.6666666666666666,0.33333333333333337,tidak beda
+user:net:5,trim2,naif2,waktu_pulih_s,5,-29.40000009536743,-178.90000009536743,120.20000004768372,tidak beda
+user:net:5,trim2,naif2,biaya_core_s,5,-500.0,-960.0,-105.0,BEDA
+user:net:5,trim2,naif2,p99_wrk_ms,5,-5.550000000000001,-13.719999999999999,5.16,tidak beda
+user:net:5,trim2,naif2,aksi_sia_sia,5,-2,-4,-1,BEDA
+user:net:5,trim2,naif2,alokasi_menganggur_core_s,5,-500.0,-960.0,-105.0,BEDA
+user:net:5,trim2,throttle2,pelanggaran_slo,5,-0.08333333333333333,-0.6730769230769231,0.1858974358974359,tidak beda
+user:net:5,trim2,throttle2,waktu_pulih_s,5,0.0,-135.89999985694885,120.40000009536743,tidak beda
+user:net:5,trim2,throttle2,biaya_core_s,5,0.0,0.0,0.0,tidak beda
+user:net:5,trim2,throttle2,p99_wrk_ms,5,0.6999999999999993,-7.759999999999998,1.3800000000000026,tidak beda
+user:net:5,trim2,throttle2,aksi_sia_sia,5,0,0,0,tidak beda
+user:net:5,trim2,throttle2,alokasi_menganggur_core_s,5,0.0,0.0,0.0,tidak beda
+user:net:5,trim2,statis,pelanggaran_slo,5,-0.16666666666666663,-0.5384615384615384,0.26282051282051283,tidak beda
+user:net:5,trim2,statis,waktu_pulih_s,5,-30.40000009536743,-149.80000019073486,75.29999995231628,tidak beda
+user:net:5,trim2,statis,biaya_core_s,5,0.0,0.0,0.0,tidak beda
+user:net:5,trim2,statis,p99_wrk_ms,5,-4.16,-11.579999999999998,0.28000000000000114,tidak beda
+user:net:5,trim2,statis,aksi_sia_sia,5,0,0,0,tidak beda
+user:net:5,trim2,statis,alokasi_menganggur_core_s,5,0.0,0.0,0.0,tidak beda
+user:net:5,naif2,statis,pelanggaran_slo,6,-0.0737179487179487,-0.12820512820512822,0.2564102564102564,tidak beda
+user:net:5,naif2,statis,waktu_pulih_s,6,-0.5,-52.25000011920929,59.949999928474426,tidak beda
+user:net:5,naif2,statis,biaya_core_s,6,415.0,95.0,750.0,BEDA
+user:net:5,naif2,statis,p99_wrk_ms,6,0.745000000000001,-8.784999999999998,7.959999999999999,tidak beda
+user:net:5,naif2,statis,aksi_sia_sia,6,2.0,1.0,3.0,BEDA
+user:net:5,naif2,statis,alokasi_menganggur_core_s,6,415.0,95.0,750.0,BEDA
+user:net:5,throttle2,statis,pelanggaran_slo,6,-0.041666666666666685,-0.3108974358974359,0.298076923076923,tidak beda
+user:net:5,throttle2,statis,waktu_pulih_s,6,-16.200000047683716,-97.200000166893,75.59999990463257,tidak beda
+user:net:5,throttle2,statis,biaya_core_s,6,0.0,0.0,0.0,tidak beda
+user:net:5,throttle2,statis,p99_wrk_ms,6,-0.4999999999999982,-9.510000000000002,4.465,tidak beda
+user:net:5,throttle2,statis,aksi_sia_sia,6,0.0,0.0,0.0,tidak beda
+user:net:5,throttle2,statis,alokasi_menganggur_core_s,6,0.0,0.0,0.0,tidak beda

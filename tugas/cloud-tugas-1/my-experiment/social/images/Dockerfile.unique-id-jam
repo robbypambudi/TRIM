@@ -1,0 +1,8 @@
+# [Eksp. 4b] Image sama persis dengan social-network-inj, kecuali binary UniqueIdService yang dibangun
+# dari source commit yang sama + images/unique-id-jam.patch (tidak keluar saat jam sistem mundur).
+# Hanya dipakai oleh unique-id-service; 10 service lain tetap memakai image asli.
+ARG SRC
+ARG BASE
+FROM ${SRC} AS sumber
+FROM ${BASE}
+COPY --from=sumber /usr/local/bin/UniqueIdService /usr/local/bin/UniqueIdService

@@ -1,0 +1,13 @@
+{
+ "JENDELA": 15,
+ "TUNDA_JAEGER": 3,
+ "SLO_MS": 12.35,
+ "LANGKAH_M": 500,
+ "LIMIT_AWAL_M": 1000,
+ "LIMIT_MAKS_M": 3000,
+ "LANGKAH": "ganda",
+ "REQUEST_M": 100,
+ "TURUN_SETELAH": 4,
+ "CI_MIN": 4.0,
+ "THR_MIN": 0.5
+}
