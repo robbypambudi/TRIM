@@ -2,7 +2,7 @@
 
 ## 1. Status
 
-- **Status:** **TERKUNCI**, belum dikunci. Dokumen ini dikunci dengan commit git **sebelum** run utama pertama dijalankan. Setelah dikunci, perubahan hanya boleh ditulis sebagai amandemen bertanggal di §10, beserta keterangan apakah data utama sudah dilihat.
+- **Status:** **TERKUNCI** (15 Des 2026), di-*commit* **sebelum** run utama pertama dijalankan. Setelah dikunci, perubahan hanya boleh ditulis sebagai amandemen bertanggal di §10, beserta keterangan apakah data utama sudah dilihat.
 - **Tanggal draf:** 15 Desember 2026.
 - **Commit penguncian:** kode dan daftar run dikunci di commit `c5871354b795ac64157c3145a059018be3ad9a38` (15 Des 2026); dokumen ini di-*commit* sesudahnya dan sebelum run utama pertama.
 - ***Seed*:** `20261216`. Daftar run `rancangan-utama.csv` sha256 `39f6d7e815e0661f38e438fde6f2ba1bd34f67fc5525102e863d5faa5b076112` (250 run; blok 1–10 = 190 run, blok 11–20 = 60 run). *Seed* yang sama dipakai untuk urutan run (`rancangan_utama.py`) dan *bootstrap* (`analisis_utama.py`).
