@@ -1,0 +1,114 @@
+Analisis pra-registrasi Tugas 2 — EKSPLORATIF (replikasi lengkap 0 < 8; §5.4)
+Masukan: results/uji-t2-20261215T051850Z
+Run: 1  replikasi lengkap (blok 1-10): 0  B = 10000  seed = 20261216
+
+Pengecualian (alasan pertama): tidak ada
+Basis O7(a): jendela_injeksi = 1
+
+=== Varian: utama (run sah: 1) ===
+H1a: TIDAK DAPAT DIPUTUSKAN (run sah < 8: {'media:cpu:2': 0, 'user:cpu:2': 0, 'text:cpu:2': 0, 'user-mention:cpu:2': 0})
+    n sah per sel = {'media:cpu:2': 0, 'user:cpu:2': 0, 'text:cpu:2': 0, 'user-mention:cpu:2': 0}
+    - akurasi lokalisasi media:cpu:2 < 0.50: est NA [NA; NA] -> tidak meyakinkan
+    - akurasi lokalisasi user:cpu:2 < 0.50: est NA [NA; NA] -> tidak meyakinkan
+    - akurasi lokalisasi text:cpu:2 > 0.90: est NA [NA; NA] -> tidak meyakinkan
+    - akurasi lokalisasi user-mention:cpu:2 > 0.90: est NA [NA; NA] -> tidak meyakinkan
+H1b: TIDAK DAPAT DIPUTUSKAN (run sah < 8: {'media:cpu:2': 0, 'user:cpu:2': 0, 'text:cpu:2': 0, 'user-mention:cpu:2': 0})
+    n sah per sel = {'media:cpu:2': 0, 'user:cpu:2': 0, 'text:cpu:2': 0, 'user-mention:cpu:2': 0}
+    - porsi lolos CI media:cpu:2 < 0.50: est NA [NA; NA] -> tidak meyakinkan
+    - porsi lolos CI user:cpu:2 < 0.50: est NA [NA; NA] -> tidak meyakinkan
+    - porsi lolos CI text:cpu:2 > 0.90: est NA [NA; NA] -> tidak meyakinkan
+    - porsi lolos CI user-mention:cpu:2 > 0.90: est NA [NA; NA] -> tidak meyakinkan
+    - akurasi RI saja media:cpu:2 > 0.80: est NA [NA; NA] -> tidak meyakinkan
+    - akurasi RI saja user:cpu:2 > 0.80: est NA [NA; NA] -> tidak meyakinkan
+H2a: TIDAK DAPAT DIPUTUSKAN (run sah < 8: {'media:cpu:2': 0})
+    n sah per sel = {'media:cpu:2': 0}
+    - [media:cpu:2] CI semua span > 4.00: est NA [NA; NA] -> tidak meyakinkan
+    - [media:cpu:2] CI di-CP < 4.00: est NA [NA; NA] -> tidak meyakinkan
+    - [media:cpu:2] R_all < 1.50: est NA [NA; NA] -> tidak meyakinkan
+    - [media:cpu:2] R_cp > 2.00: est NA [NA; NA] -> tidak meyakinkan
+H2b: TIDAK DAPAT DIPUTUSKAN (run sah < 8: {'E-S media:cpu:2': 1, 'E-S user:cpu:2': 0})
+    n sah per sel = {'E-S media:cpu:2': 1, 'E-S user:cpu:2': 0}
+    - CI di-CP media:cpu:2 pada sampling 1,0 < 4.00: est 2.880 [2.880; 2.880] -> didukung
+    - CI di-CP user:cpu:2 pada sampling 1,0 < 4.00: est NA [NA; NA] -> tidak meyakinkan
+H3a: TIDAK DAPAT DIPUTUSKAN (run sah < 8: {'H3a 0 core': 0, 'H3a 0.5 core': 0, 'H3a 1 core': 0, 'H3a 1.2 core': 0, 'H3a 1.4 core': 0, 'H3a 1.6 core': 0, 'H3a 2 core': 0, 'H3a 4 core': 0})
+    n sah per sel = {'H3a 0 core': 0, 'H3a 0.5 core': 0, 'H3a 1 core': 0, 'H3a 1.2 core': 0, 'H3a 1.4 core': 0, 'H3a 1.6 core': 0, 'H3a 2 core': 0, 'H3a 4 core': 0}
+H3b: TIDAK DAPAT DIPUTUSKAN (run sah < 8: {'H3b 0 core': 0, 'H3b 0.25 core': 0, 'H3b 0.5 core': 0, 'H3b 1 core': 0, 'H3b 1.2 core': 0, 'H3b 2 core': 0})
+    n sah per sel = {'H3b 0 core': 0, 'H3b 0.25 core': 0, 'H3b 0.5 core': 0, 'H3b 1 core': 0, 'H3b 1.2 core': 0, 'H3b 2 core': 0}
+H4: TIDAK DAPAT DIPUTUSKAN (run sah < 8: {'text:net:5': 0})
+    n sah per sel = {'text:net:5': 0}
+    - θ text < 0.10: est NA [NA; NA] -> tidak meyakinkan
+    - CI di-CP text < 4.00: est NA [NA; NA] -> tidak meyakinkan
+    - R_all text > 2.00: est NA [NA; NA] -> tidak meyakinkan
+  H2a replikasi user:cpu:2 (tidak menentukan putusan): tidak dapat diputuskan (run sah < 8: {'user:cpu:2': 0})
+
+=== Varian: sensitivitas_tanpa_O6b_O7 (run sah: 1) ===
+H1a: TIDAK DAPAT DIPUTUSKAN (run sah < 8: {'media:cpu:2': 0, 'user:cpu:2': 0, 'text:cpu:2': 0, 'user-mention:cpu:2': 0})
+    n sah per sel = {'media:cpu:2': 0, 'user:cpu:2': 0, 'text:cpu:2': 0, 'user-mention:cpu:2': 0}
+    - akurasi lokalisasi media:cpu:2 < 0.50: est NA [NA; NA] -> tidak meyakinkan
+    - akurasi lokalisasi user:cpu:2 < 0.50: est NA [NA; NA] -> tidak meyakinkan
+    - akurasi lokalisasi text:cpu:2 > 0.90: est NA [NA; NA] -> tidak meyakinkan
+    - akurasi lokalisasi user-mention:cpu:2 > 0.90: est NA [NA; NA] -> tidak meyakinkan
+H1b: TIDAK DAPAT DIPUTUSKAN (run sah < 8: {'media:cpu:2': 0, 'user:cpu:2': 0, 'text:cpu:2': 0, 'user-mention:cpu:2': 0})
+    n sah per sel = {'media:cpu:2': 0, 'user:cpu:2': 0, 'text:cpu:2': 0, 'user-mention:cpu:2': 0}
+    - porsi lolos CI media:cpu:2 < 0.50: est NA [NA; NA] -> tidak meyakinkan
+    - porsi lolos CI user:cpu:2 < 0.50: est NA [NA; NA] -> tidak meyakinkan
+    - porsi lolos CI text:cpu:2 > 0.90: est NA [NA; NA] -> tidak meyakinkan
+    - porsi lolos CI user-mention:cpu:2 > 0.90: est NA [NA; NA] -> tidak meyakinkan
+    - akurasi RI saja media:cpu:2 > 0.80: est NA [NA; NA] -> tidak meyakinkan
+    - akurasi RI saja user:cpu:2 > 0.80: est NA [NA; NA] -> tidak meyakinkan
+H2a: TIDAK DAPAT DIPUTUSKAN (run sah < 8: {'media:cpu:2': 0})
+    n sah per sel = {'media:cpu:2': 0}
+    - [media:cpu:2] CI semua span > 4.00: est NA [NA; NA] -> tidak meyakinkan
+    - [media:cpu:2] CI di-CP < 4.00: est NA [NA; NA] -> tidak meyakinkan
+    - [media:cpu:2] R_all < 1.50: est NA [NA; NA] -> tidak meyakinkan
+    - [media:cpu:2] R_cp > 2.00: est NA [NA; NA] -> tidak meyakinkan
+H2b: TIDAK DAPAT DIPUTUSKAN (run sah < 8: {'E-S media:cpu:2': 1, 'E-S user:cpu:2': 0})
+    n sah per sel = {'E-S media:cpu:2': 1, 'E-S user:cpu:2': 0}
+    - CI di-CP media:cpu:2 pada sampling 1,0 < 4.00: est 2.880 [2.880; 2.880] -> didukung
+    - CI di-CP user:cpu:2 pada sampling 1,0 < 4.00: est NA [NA; NA] -> tidak meyakinkan
+H3a: TIDAK DAPAT DIPUTUSKAN (run sah < 8: {'H3a 0 core': 0, 'H3a 0.5 core': 0, 'H3a 1 core': 0, 'H3a 1.2 core': 0, 'H3a 1.4 core': 0, 'H3a 1.6 core': 0, 'H3a 2 core': 0, 'H3a 4 core': 0})
+    n sah per sel = {'H3a 0 core': 0, 'H3a 0.5 core': 0, 'H3a 1 core': 0, 'H3a 1.2 core': 0, 'H3a 1.4 core': 0, 'H3a 1.6 core': 0, 'H3a 2 core': 0, 'H3a 4 core': 0}
+H3b: TIDAK DAPAT DIPUTUSKAN (run sah < 8: {'H3b 0 core': 0, 'H3b 0.25 core': 0, 'H3b 0.5 core': 0, 'H3b 1 core': 0, 'H3b 1.2 core': 0, 'H3b 2 core': 0})
+    n sah per sel = {'H3b 0 core': 0, 'H3b 0.25 core': 0, 'H3b 0.5 core': 0, 'H3b 1 core': 0, 'H3b 1.2 core': 0, 'H3b 2 core': 0}
+H4: TIDAK DAPAT DIPUTUSKAN (run sah < 8: {'text:net:5': 0})
+    n sah per sel = {'text:net:5': 0}
+    - θ text < 0.10: est NA [NA; NA] -> tidak meyakinkan
+    - CI di-CP text < 4.00: est NA [NA; NA] -> tidak meyakinkan
+    - R_all text > 2.00: est NA [NA; NA] -> tidak meyakinkan
+  H2a replikasi user:cpu:2 (tidak menentukan putusan): tidak dapat diputuskan (run sah < 8: {'user:cpu:2': 0})
+
+=== Varian: sensitivitas_boundary_semua_replikasi (run sah: 1) ===
+H1a: TIDAK DAPAT DIPUTUSKAN (run sah < 8: {'media:cpu:2': 0, 'user:cpu:2': 0, 'text:cpu:2': 0, 'user-mention:cpu:2': 0})
+    n sah per sel = {'media:cpu:2': 0, 'user:cpu:2': 0, 'text:cpu:2': 0, 'user-mention:cpu:2': 0}
+    - akurasi lokalisasi media:cpu:2 < 0.50: est NA [NA; NA] -> tidak meyakinkan
+    - akurasi lokalisasi user:cpu:2 < 0.50: est NA [NA; NA] -> tidak meyakinkan
+    - akurasi lokalisasi text:cpu:2 > 0.90: est NA [NA; NA] -> tidak meyakinkan
+    - akurasi lokalisasi user-mention:cpu:2 > 0.90: est NA [NA; NA] -> tidak meyakinkan
+H1b: TIDAK DAPAT DIPUTUSKAN (run sah < 8: {'media:cpu:2': 0, 'user:cpu:2': 0, 'text:cpu:2': 0, 'user-mention:cpu:2': 0})
+    n sah per sel = {'media:cpu:2': 0, 'user:cpu:2': 0, 'text:cpu:2': 0, 'user-mention:cpu:2': 0}
+    - porsi lolos CI media:cpu:2 < 0.50: est NA [NA; NA] -> tidak meyakinkan
+    - porsi lolos CI user:cpu:2 < 0.50: est NA [NA; NA] -> tidak meyakinkan
+    - porsi lolos CI text:cpu:2 > 0.90: est NA [NA; NA] -> tidak meyakinkan
+    - porsi lolos CI user-mention:cpu:2 > 0.90: est NA [NA; NA] -> tidak meyakinkan
+    - akurasi RI saja media:cpu:2 > 0.80: est NA [NA; NA] -> tidak meyakinkan
+    - akurasi RI saja user:cpu:2 > 0.80: est NA [NA; NA] -> tidak meyakinkan
+H2a: TIDAK DAPAT DIPUTUSKAN (run sah < 8: {'media:cpu:2': 0})
+    n sah per sel = {'media:cpu:2': 0}
+    - [media:cpu:2] CI semua span > 4.00: est NA [NA; NA] -> tidak meyakinkan
+    - [media:cpu:2] CI di-CP < 4.00: est NA [NA; NA] -> tidak meyakinkan
+    - [media:cpu:2] R_all < 1.50: est NA [NA; NA] -> tidak meyakinkan
+    - [media:cpu:2] R_cp > 2.00: est NA [NA; NA] -> tidak meyakinkan
+H2b: TIDAK DAPAT DIPUTUSKAN (run sah < 8: {'E-S media:cpu:2': 1, 'E-S user:cpu:2': 0})
+    n sah per sel = {'E-S media:cpu:2': 1, 'E-S user:cpu:2': 0}
+    - CI di-CP media:cpu:2 pada sampling 1,0 < 4.00: est 2.880 [2.880; 2.880] -> didukung
+    - CI di-CP user:cpu:2 pada sampling 1,0 < 4.00: est NA [NA; NA] -> tidak meyakinkan
+H3a: TIDAK DAPAT DIPUTUSKAN (run sah < 8: {'H3a 0 core': 0, 'H3a 0.5 core': 0, 'H3a 1 core': 0, 'H3a 1.2 core': 0, 'H3a 1.4 core': 0, 'H3a 1.6 core': 0, 'H3a 2 core': 0, 'H3a 4 core': 0})
+    n sah per sel = {'H3a 0 core': 0, 'H3a 0.5 core': 0, 'H3a 1 core': 0, 'H3a 1.2 core': 0, 'H3a 1.4 core': 0, 'H3a 1.6 core': 0, 'H3a 2 core': 0, 'H3a 4 core': 0}
+H3b: TIDAK DAPAT DIPUTUSKAN (run sah < 8: {'H3b 0 core': 0, 'H3b 0.25 core': 0, 'H3b 0.5 core': 0, 'H3b 1 core': 0, 'H3b 1.2 core': 0, 'H3b 2 core': 0})
+    n sah per sel = {'H3b 0 core': 0, 'H3b 0.25 core': 0, 'H3b 0.5 core': 0, 'H3b 1 core': 0, 'H3b 1.2 core': 0, 'H3b 2 core': 0}
+H4: TIDAK DAPAT DIPUTUSKAN (run sah < 8: {'text:net:5': 0})
+    n sah per sel = {'text:net:5': 0}
+    - θ text < 0.10: est NA [NA; NA] -> tidak meyakinkan
+    - CI di-CP text < 4.00: est NA [NA; NA] -> tidak meyakinkan
+    - R_all text > 2.00: est NA [NA; NA] -> tidak meyakinkan
+  H2a replikasi user:cpu:2 (tidak menentukan putusan): tidak dapat diputuskan (run sah < 8: {'user:cpu:2': 0})

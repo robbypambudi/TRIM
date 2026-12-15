@@ -1,0 +1,9 @@
+2026-12-15T05:18:50Z sesi mulai: rancangan 39f6d7e815e0661f38e438fde6f2ba1bd34f67fc5525102e863d5faa5b076112 seed 20261216 commit 737040f84c75943f8847bf4e9b14acf16ffb5f3c dirty=28 folder results/uji-t2-20261215T051850Z
+2026-12-15T05:18:50Z ganti sampling 0.1 -> 1.0
+sampling Jaeger -> 1.0 (nginx: "param":1.0)
+2026-12-15T05:18:53Z mulai b01-media-cpu-2-s100 (urutan 16, blok 1/16, E-S|media:cpu:2|s1.0)
+b01-media-cpu-2-s100 media:cpu:2 kode=0 sehat=ok cek=stress-ng=3  99.000% 24.21ms
+2026-12-15T05:25:51Z selesai b01-media-cpu-2-s100; Jaeger basis=jendela_injeksi dibuang=6186 diterima=789264 porsi=0.0078; sampling meta=1.0
+2026-12-15T05:25:51Z sesi selesai: 1 run dijalankan
+sampling Jaeger -> 0.1 (nginx: "param":0.1)
+2026-12-15T05:25:54Z sampling akhir: 0.1

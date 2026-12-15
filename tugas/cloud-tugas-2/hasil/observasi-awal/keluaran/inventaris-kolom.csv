@@ -1,0 +1,6 @@
+eksperimen,n_kolom,kolom_global,sinyal_per_service,jendela_per_run_median,jendela_min,durasi_run_s_median,n_trace_median,n_trace_min,ri_kosong,thr_kosong,p99_cp_kosong
+utama,74,t_unix mode n_trace p99_cp_ms aksi service limit_baru_m terpilih,ci m p99_cp_ms p99_ms porsi_cp ri,15.0,15,225.0,258.0,133,1/16500,tidak dicatat,1/18000
+eksp3,85,t_unix mode n_trace p99_cp_ms aksi service limit_baru_m terpilih,ci m p99_cp_ms p99_ms porsi_cp ri thr,15.0,15,226.0,268.0,39,2/19800,19/19800,2/21600
+eksp4,85,t_unix mode n_trace p99_cp_ms aksi service limit_baru_m terpilih,ci m p99_cp_ms p99_ms porsi_cp ri thr,15.0,15,226.0,270.0,0,32/24750,190/24750,34/27000
+eksp4b,85,t_unix mode n_trace p99_cp_ms aksi service limit_baru_m terpilih,ci m p99_cp_ms p99_ms porsi_cp ri thr,15.0,15,227.0,477.0,161,0/4950,12/4950,0/5400
+eksp4c,85,t_unix mode n_trace p99_cp_ms aksi service limit_baru_m terpilih,ci m p99_cp_ms p99_ms porsi_cp ri thr,15.0,15,226.0,552.5,147,0/4950,0/4950,0/5400

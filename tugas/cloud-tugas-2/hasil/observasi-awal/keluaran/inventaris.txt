@@ -1,0 +1,11 @@
+utama   total 100  O6  95  O6+O6b  95  thr=TIDAK  ulangan=5 SEED=20261110  media:cpu:2 | text:cpu:2 | text:net:5 | user-mention:cpu:2
+eksp3   total 120  O6 106  O6+O6b  79  thr=ya  ulangan=6 SEED=20261111  text:net:5+media:cpu:2@60 | url-shorten:cpu:2 | user:cpu:2 | user:net:5
+eksp4   total 150  O6 120  O6+O6b  86  thr=ya  ulangan=6 SEED=20261112  post-storage:cpu:2 | semua:beban:600 | text:net:5+media:cpu:2@60 | user:cpu:2 | user:net:5
+eksp4b  total  30  O6  30  O6+O6b   4  thr=ya  ulangan=6 SEED=20261115  semua:beban:600
+eksp4c  total  30  O6  30  O6+O6b  20  thr=ya  ulangan=6 SEED=20261116  semua:beban:600
+
+utama   kolom 74  jendela/run 15.0 (min 15)  n_trace median 258.0 (min 133)  RI kosong 1/16500  thr kosong tidak dicatat  p99 kosong 1/18000
+eksp3   kolom 85  jendela/run 15.0 (min 15)  n_trace median 268.0 (min 39)  RI kosong 2/19800  thr kosong 19/19800  p99 kosong 2/21600
+eksp4   kolom 85  jendela/run 15.0 (min 15)  n_trace median 270.0 (min 0)  RI kosong 32/24750  thr kosong 190/24750  p99 kosong 34/27000
+eksp4b  kolom 85  jendela/run 15.0 (min 15)  n_trace median 477.0 (min 161)  RI kosong 0/4950  thr kosong 12/4950  p99 kosong 0/5400
+eksp4c  kolom 85  jendela/run 15.0 (min 15)  n_trace median 552.5 (min 147)  RI kosong 0/4950  thr kosong 0/4950  p99 kosong 0/5400

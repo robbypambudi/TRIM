@@ -1,0 +1,13 @@
+media-cpu-2at60--1 media:cpu:2@60 kode=0 sehat=ok cek=stress-ng=3  99.000% 11.82ms
+media-cpu-2at60--2 media:cpu:2@60 kode=0 sehat=ok cek=stress-ng=3  99.000% 10.64ms
+media-cpu-1at50--1 media:cpu:1@50 kode=0 sehat=ok cek=stress-ng=2  99.000% 10.85ms
+media-cpu-2--2 media:cpu:2 kode=0 sehat=ok cek=stress-ng=3  99.000% 28.33ms
+user-mention-cpu-2--1 user-mention:cpu:2 kode=0 sehat=ok cek=stress-ng=3  99.000% 57.47ms
+text-net-5--1 text:net:5 kode=0 sehat=ok cek=qdisc=1  99.000% 40.96ms
+text-cpu-2--1 text:cpu:2 kode=0 sehat=ok cek=stress-ng=3  99.000% 58.56ms
+nol--1 nol kode=0 sehat=ok cek=-  99.000% 9.08ms
+text-cpu-2at60--1 text:cpu:2@60 kode=0 sehat=ok cek=stress-ng=3  99.000% 38.72ms
+media-cpu-2at80--1 media:cpu:2@80 kode=0 sehat=ok cek=stress-ng=3  99.000% 15.92ms
+media-cpu-4--1 media:cpu:4 kode=0 sehat=ok cek=stress-ng=5  99.000% 61.57ms
+media-cpu-1--1 media:cpu:1 kode=0 sehat=ok cek=stress-ng=2  99.000% 9.63ms
+media-cpu-2--1 media:cpu:2 kode=0 sehat=ok cek=stress-ng=3  99.000% 29.07ms

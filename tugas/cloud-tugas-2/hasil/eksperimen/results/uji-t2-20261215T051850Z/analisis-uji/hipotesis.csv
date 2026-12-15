@@ -1,0 +1,31 @@
+hipotesis,kriteria,op,ambang,titik,est,lo,hi,n,status,peran
+H1a,akurasi lokalisasi media:cpu:2,<,0.5,0.0,,,,0,tidak meyakinkan,
+H1a,akurasi lokalisasi user:cpu:2,<,0.5,0.0,,,,0,tidak meyakinkan,
+H1a,akurasi lokalisasi text:cpu:2,>,0.9,0.0,,,,0,tidak meyakinkan,
+H1a,akurasi lokalisasi user-mention:cpu:2,>,0.9,0.0,,,,0,tidak meyakinkan,
+H1a,PUTUSAN,,,,,,,"{""media:cpu:2"": 0, ""user:cpu:2"": 0, ""text:cpu:2"": 0, ""user-mention:cpu:2"": 0}","tidak dapat diputuskan (run sah < 8: {'media:cpu:2': 0, 'user:cpu:2': 0, 'text:cpu:2': 0, 'user-mention:cpu:2': 0})",
+H1b,porsi lolos CI media:cpu:2,<,0.5,0.0,,,,0,tidak meyakinkan,
+H1b,porsi lolos CI user:cpu:2,<,0.5,0.0,,,,0,tidak meyakinkan,
+H1b,porsi lolos CI text:cpu:2,>,0.9,0.0,,,,0,tidak meyakinkan,
+H1b,porsi lolos CI user-mention:cpu:2,>,0.9,0.0,,,,0,tidak meyakinkan,
+H1b,akurasi RI saja media:cpu:2,>,0.8,0.0,,,,0,tidak meyakinkan,
+H1b,akurasi RI saja user:cpu:2,>,0.8,0.0,,,,0,tidak meyakinkan,
+H1b,PUTUSAN,,,,,,,"{""media:cpu:2"": 0, ""user:cpu:2"": 0, ""text:cpu:2"": 0, ""user-mention:cpu:2"": 0}","tidak dapat diputuskan (run sah < 8: {'media:cpu:2': 0, 'user:cpu:2': 0, 'text:cpu:2': 0, 'user-mention:cpu:2': 0})",
+H2a,[media:cpu:2] CI semua span,>,4.0,0.0,,,,0,tidak meyakinkan,
+H2a,[media:cpu:2] CI di-CP,<,4.0,0.0,,,,0,tidak meyakinkan,
+H2a,[media:cpu:2] R_all,<,1.5,0.0,,,,0,tidak meyakinkan,
+H2a,[media:cpu:2] R_cp,>,2.0,0.0,,,,0,tidak meyakinkan,
+H2a,PUTUSAN,,,,,,,"{""media:cpu:2"": 0}",tidak dapat diputuskan (run sah < 8: {'media:cpu:2': 0}),
+H2b,"CI di-CP media:cpu:2 pada sampling 1,0",<,4.0,0.0,2.88,2.88,2.88,1,didukung,
+H2b,"CI di-CP user:cpu:2 pada sampling 1,0",<,4.0,0.0,,,,0,tidak meyakinkan,
+H2b,PUTUSAN,,,,,,,"{""E-S media:cpu:2"": 1, ""E-S user:cpu:2"": 0}","tidak dapat diputuskan (run sah < 8: {'E-S media:cpu:2': 1, 'E-S user:cpu:2': 0})",
+H3a,PUTUSAN,,,,,,,"{""H3a 0 core"": 0, ""H3a 0.5 core"": 0, ""H3a 1 core"": 0, ""H3a 1.2 core"": 0, ""H3a 1.4 core"": 0, ""H3a 1.6 core"": 0, ""H3a 2 core"": 0, ""H3a 4 core"": 0}","tidak dapat diputuskan (run sah < 8: {'H3a 0 core': 0, 'H3a 0.5 core': 0, 'H3a 1 core': 0, 'H3a 1.2 core': 0, 'H3a 1.4 core': 0, 'H3a 1.6 core': 0, 'H3a 2 core': 0, 'H3a 4 core': 0})",
+H3b,PUTUSAN,,,,,,,"{""H3b 0 core"": 0, ""H3b 0.25 core"": 0, ""H3b 0.5 core"": 0, ""H3b 1 core"": 0, ""H3b 1.2 core"": 0, ""H3b 2 core"": 0}","tidak dapat diputuskan (run sah < 8: {'H3b 0 core': 0, 'H3b 0.25 core': 0, 'H3b 0.5 core': 0, 'H3b 1 core': 0, 'H3b 1.2 core': 0, 'H3b 2 core': 0})",
+H4,θ text,<,0.1,0.0,,,,0,tidak meyakinkan,
+H4,CI di-CP text,<,4.0,0.0,,,,0,tidak meyakinkan,
+H4,R_all text,>,2.0,0.0,,,,0,tidak meyakinkan,
+H4,PUTUSAN,,,,,,,"{""text:net:5"": 0}",tidak dapat diputuskan (run sah < 8: {'text:net:5': 0}),
+H2a-replikasi,[user:cpu:2] CI semua span,>,4.0,0.0,,,,0,tidak meyakinkan,replikasi
+H2a-replikasi,[user:cpu:2] CI di-CP,<,4.0,0.0,,,,0,tidak meyakinkan,replikasi
+H2a-replikasi,[user:cpu:2] R_all,<,1.5,0.0,,,,0,tidak meyakinkan,replikasi
+H2a-replikasi,[user:cpu:2] R_cp,>,2.0,0.0,,,,0,tidak meyakinkan,replikasi

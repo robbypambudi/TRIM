@@ -1,0 +1,130 @@
+Analisis pra-registrasi Tugas 2 — EKSPLORATIF (data pilot/uji, bukan data konfirmatori)
+Masukan: results/pilot-t2-20261215T003727Z, results/pilot-t2-sampling-20261215T015554Z
+Run: 19  replikasi lengkap (blok 1-10): 1  B = 10000  seed = 20261216
+
+Pengecualian (alasan pertama): tidak ada
+Basis O7(a): tidak_ada = 14, seluruh_run = 5
+Catatan: 3 run nol tanpa cek stress-ng/netem (instrumen v2)
+
+=== Varian: utama (run sah: 19) ===
+H1a: TIDAK DAPAT DIPUTUSKAN (run sah < 8: {'media:cpu:2': 3, 'user:cpu:2': 1, 'text:cpu:2': 1, 'user-mention:cpu:2': 1})
+    n sah per sel = {'media:cpu:2': 3, 'user:cpu:2': 1, 'text:cpu:2': 1, 'user-mention:cpu:2': 1}
+    - akurasi lokalisasi media:cpu:2 < 0.50: est 0.238 [0.143; 0.429] -> didukung
+    - akurasi lokalisasi user:cpu:2 < 0.50: est 0.000 [0.000; 0.000] -> didukung
+    - akurasi lokalisasi text:cpu:2 > 0.90: est 1.000 [1.000; 1.000] -> didukung
+    - akurasi lokalisasi user-mention:cpu:2 > 0.90: est 0.857 [0.857; 0.857] -> berlawanan
+H1b: TIDAK DAPAT DIPUTUSKAN (run sah < 8: {'media:cpu:2': 3, 'user:cpu:2': 1, 'text:cpu:2': 1, 'user-mention:cpu:2': 1})
+    n sah per sel = {'media:cpu:2': 3, 'user:cpu:2': 1, 'text:cpu:2': 1, 'user-mention:cpu:2': 1}
+    - porsi lolos CI media:cpu:2 < 0.50: est 0.238 [0.143; 0.429] -> didukung
+    - porsi lolos CI user:cpu:2 < 0.50: est 0.000 [0.000; 0.000] -> didukung
+    - porsi lolos CI text:cpu:2 > 0.90: est 1.000 [1.000; 1.000] -> didukung
+    - porsi lolos CI user-mention:cpu:2 > 0.90: est 1.000 [1.000; 1.000] -> didukung
+    - akurasi RI saja media:cpu:2 > 0.80: est 1.000 [1.000; 1.000] -> didukung
+    - akurasi RI saja user:cpu:2 > 0.80: est 1.000 [1.000; 1.000] -> didukung
+H2a: TIDAK DAPAT DIPUTUSKAN (run sah < 8: {'media:cpu:2': 3})
+    n sah per sel = {'media:cpu:2': 3}
+    - [media:cpu:2] CI semua span > 4.00: est 118.710 [103.770; 142.910] -> didukung
+    - [media:cpu:2] CI di-CP < 4.00: est 2.630 [2.250; 3.070] -> didukung
+    - [media:cpu:2] R_all < 1.50: est 1.046 [1.006; 1.051] -> didukung
+    - [media:cpu:2] R_cp > 2.00: est 89.090 [70.392; 117.601] -> didukung
+H2b: TIDAK DAPAT DIPUTUSKAN (run sah < 8: {'E-S media:cpu:2': 1, 'E-S user:cpu:2': 1})
+    n sah per sel = {'E-S media:cpu:2': 1, 'E-S user:cpu:2': 1}
+    - CI di-CP media:cpu:2 pada sampling 1,0 < 4.00: est 2.490 [2.490; 2.490] -> didukung
+    - CI di-CP user:cpu:2 pada sampling 1,0 < 4.00: est 3.000 [3.000; 3.000] -> didukung
+H3a: TIDAK DAPAT DIPUTUSKAN (run sah < 8: {'media 0 core': 2, 'media 0.5 core': 1, 'media 1 core': 1, 'media 1.2 core': 2, 'media 1.4 core': 0, 'media 1.6 core': 1, 'media 2 core': 3, 'media 4 core': 1})
+    n sah per sel = {'media 0 core': 2, 'media 0.5 core': 1, 'media 1 core': 1, 'media 1.2 core': 2, 'media 1.4 core': 0, 'media 1.6 core': 1, 'media 2 core': 3, 'media 4 core': 1}
+    - (i) d = x50_SLO − x50_θ > 0.00: est 0.650 [0.650; 0.650] -> didukung
+H3b: TIDAK DAPAT DIPUTUSKAN (run sah < 8: {'text 0 core': 2, 'text 0.25 core': 0, 'text 0.5 core': 0, 'text 1 core': 0, 'text 1.2 core': 1, 'text 2 core': 1})
+    n sah per sel = {'text 0 core': 2, 'text 0.25 core': 0, 'text 0.5 core': 0, 'text 1 core': 0, 'text 1.2 core': 1, 'text 2 core': 1}
+    - estimasi titik x50_CI text di dalam [0,25; 1,2] core: est 0.600 [0.600; 0.600] -> didukung
+    - batas atas IK x50_CI text <= 1.20: est 0.600 [0.600; 0.600] -> didukung
+H4: TIDAK DAPAT DIPUTUSKAN (run sah < 8: {'text:net:5': 1})
+    n sah per sel = {'text:net:5': 1}
+    - θ text < 0.10: est 0.000 [0.000; 0.000] -> didukung
+    - CI di-CP text < 4.00: est 1.160 [1.160; 1.160] -> didukung
+    - R_all text > 2.00: est 15.506 [15.506; 15.506] -> didukung
+  H2a replikasi user:cpu:2 (tidak menentukan putusan): tidak dapat diputuskan (run sah < 8: {'user:cpu:2': 1})
+  Urutan x50 media (core): thr=0.75 < ri=1.40 < slo=1.40
+  Urutan x50 text (core): ci=0.60 < ri=0.60 < slo=0.60 < thr=0.60
+
+=== Varian: sensitivitas_tanpa_O6b_O7 (run sah: 19) ===
+H1a: TIDAK DAPAT DIPUTUSKAN (run sah < 8: {'media:cpu:2': 3, 'user:cpu:2': 1, 'text:cpu:2': 1, 'user-mention:cpu:2': 1})
+    n sah per sel = {'media:cpu:2': 3, 'user:cpu:2': 1, 'text:cpu:2': 1, 'user-mention:cpu:2': 1}
+    - akurasi lokalisasi media:cpu:2 < 0.50: est 0.238 [0.143; 0.429] -> didukung
+    - akurasi lokalisasi user:cpu:2 < 0.50: est 0.000 [0.000; 0.000] -> didukung
+    - akurasi lokalisasi text:cpu:2 > 0.90: est 1.000 [1.000; 1.000] -> didukung
+    - akurasi lokalisasi user-mention:cpu:2 > 0.90: est 0.857 [0.857; 0.857] -> berlawanan
+H1b: TIDAK DAPAT DIPUTUSKAN (run sah < 8: {'media:cpu:2': 3, 'user:cpu:2': 1, 'text:cpu:2': 1, 'user-mention:cpu:2': 1})
+    n sah per sel = {'media:cpu:2': 3, 'user:cpu:2': 1, 'text:cpu:2': 1, 'user-mention:cpu:2': 1}
+    - porsi lolos CI media:cpu:2 < 0.50: est 0.238 [0.143; 0.429] -> didukung
+    - porsi lolos CI user:cpu:2 < 0.50: est 0.000 [0.000; 0.000] -> didukung
+    - porsi lolos CI text:cpu:2 > 0.90: est 1.000 [1.000; 1.000] -> didukung
+    - porsi lolos CI user-mention:cpu:2 > 0.90: est 1.000 [1.000; 1.000] -> didukung
+    - akurasi RI saja media:cpu:2 > 0.80: est 1.000 [1.000; 1.000] -> didukung
+    - akurasi RI saja user:cpu:2 > 0.80: est 1.000 [1.000; 1.000] -> didukung
+H2a: TIDAK DAPAT DIPUTUSKAN (run sah < 8: {'media:cpu:2': 3})
+    n sah per sel = {'media:cpu:2': 3}
+    - [media:cpu:2] CI semua span > 4.00: est 118.710 [103.770; 142.910] -> didukung
+    - [media:cpu:2] CI di-CP < 4.00: est 2.630 [2.250; 3.070] -> didukung
+    - [media:cpu:2] R_all < 1.50: est 1.046 [1.006; 1.051] -> didukung
+    - [media:cpu:2] R_cp > 2.00: est 89.090 [70.392; 117.601] -> didukung
+H2b: TIDAK DAPAT DIPUTUSKAN (run sah < 8: {'E-S media:cpu:2': 1, 'E-S user:cpu:2': 1})
+    n sah per sel = {'E-S media:cpu:2': 1, 'E-S user:cpu:2': 1}
+    - CI di-CP media:cpu:2 pada sampling 1,0 < 4.00: est 2.490 [2.490; 2.490] -> didukung
+    - CI di-CP user:cpu:2 pada sampling 1,0 < 4.00: est 3.000 [3.000; 3.000] -> didukung
+H3a: TIDAK DAPAT DIPUTUSKAN (run sah < 8: {'media 0 core': 2, 'media 0.5 core': 1, 'media 1 core': 1, 'media 1.2 core': 2, 'media 1.4 core': 0, 'media 1.6 core': 1, 'media 2 core': 3, 'media 4 core': 1})
+    n sah per sel = {'media 0 core': 2, 'media 0.5 core': 1, 'media 1 core': 1, 'media 1.2 core': 2, 'media 1.4 core': 0, 'media 1.6 core': 1, 'media 2 core': 3, 'media 4 core': 1}
+    - (i) d = x50_SLO − x50_θ > 0.00: est 0.650 [0.650; 0.650] -> didukung
+H3b: TIDAK DAPAT DIPUTUSKAN (run sah < 8: {'text 0 core': 2, 'text 0.25 core': 0, 'text 0.5 core': 0, 'text 1 core': 0, 'text 1.2 core': 1, 'text 2 core': 1})
+    n sah per sel = {'text 0 core': 2, 'text 0.25 core': 0, 'text 0.5 core': 0, 'text 1 core': 0, 'text 1.2 core': 1, 'text 2 core': 1}
+    - estimasi titik x50_CI text di dalam [0,25; 1,2] core: est 0.600 [0.600; 0.600] -> didukung
+    - batas atas IK x50_CI text <= 1.20: est 0.600 [0.600; 0.600] -> didukung
+H4: TIDAK DAPAT DIPUTUSKAN (run sah < 8: {'text:net:5': 1})
+    n sah per sel = {'text:net:5': 1}
+    - θ text < 0.10: est 0.000 [0.000; 0.000] -> didukung
+    - CI di-CP text < 4.00: est 1.160 [1.160; 1.160] -> didukung
+    - R_all text > 2.00: est 15.506 [15.506; 15.506] -> didukung
+  H2a replikasi user:cpu:2 (tidak menentukan putusan): tidak dapat diputuskan (run sah < 8: {'user:cpu:2': 1})
+  Urutan x50 media (core): thr=0.75 < ri=1.40 < slo=1.40
+  Urutan x50 text (core): ci=0.60 < ri=0.60 < slo=0.60 < thr=0.60
+
+=== Varian: sensitivitas_boundary_semua_replikasi (run sah: 19) ===
+H1a: TIDAK DAPAT DIPUTUSKAN (run sah < 8: {'media:cpu:2': 3, 'user:cpu:2': 1, 'text:cpu:2': 1, 'user-mention:cpu:2': 1})
+    n sah per sel = {'media:cpu:2': 3, 'user:cpu:2': 1, 'text:cpu:2': 1, 'user-mention:cpu:2': 1}
+    - akurasi lokalisasi media:cpu:2 < 0.50: est 0.238 [0.143; 0.429] -> didukung
+    - akurasi lokalisasi user:cpu:2 < 0.50: est 0.000 [0.000; 0.000] -> didukung
+    - akurasi lokalisasi text:cpu:2 > 0.90: est 1.000 [1.000; 1.000] -> didukung
+    - akurasi lokalisasi user-mention:cpu:2 > 0.90: est 0.857 [0.857; 0.857] -> berlawanan
+H1b: TIDAK DAPAT DIPUTUSKAN (run sah < 8: {'media:cpu:2': 3, 'user:cpu:2': 1, 'text:cpu:2': 1, 'user-mention:cpu:2': 1})
+    n sah per sel = {'media:cpu:2': 3, 'user:cpu:2': 1, 'text:cpu:2': 1, 'user-mention:cpu:2': 1}
+    - porsi lolos CI media:cpu:2 < 0.50: est 0.238 [0.143; 0.429] -> didukung
+    - porsi lolos CI user:cpu:2 < 0.50: est 0.000 [0.000; 0.000] -> didukung
+    - porsi lolos CI text:cpu:2 > 0.90: est 1.000 [1.000; 1.000] -> didukung
+    - porsi lolos CI user-mention:cpu:2 > 0.90: est 1.000 [1.000; 1.000] -> didukung
+    - akurasi RI saja media:cpu:2 > 0.80: est 1.000 [1.000; 1.000] -> didukung
+    - akurasi RI saja user:cpu:2 > 0.80: est 1.000 [1.000; 1.000] -> didukung
+H2a: TIDAK DAPAT DIPUTUSKAN (run sah < 8: {'media:cpu:2': 3})
+    n sah per sel = {'media:cpu:2': 3}
+    - [media:cpu:2] CI semua span > 4.00: est 118.710 [103.770; 142.910] -> didukung
+    - [media:cpu:2] CI di-CP < 4.00: est 2.630 [2.250; 3.070] -> didukung
+    - [media:cpu:2] R_all < 1.50: est 1.046 [1.006; 1.051] -> didukung
+    - [media:cpu:2] R_cp > 2.00: est 89.090 [70.392; 117.601] -> didukung
+H2b: TIDAK DAPAT DIPUTUSKAN (run sah < 8: {'E-S media:cpu:2': 1, 'E-S user:cpu:2': 1})
+    n sah per sel = {'E-S media:cpu:2': 1, 'E-S user:cpu:2': 1}
+    - CI di-CP media:cpu:2 pada sampling 1,0 < 4.00: est 2.490 [2.490; 2.490] -> didukung
+    - CI di-CP user:cpu:2 pada sampling 1,0 < 4.00: est 3.000 [3.000; 3.000] -> didukung
+H3a: TIDAK DAPAT DIPUTUSKAN (run sah < 8: {'media 0 core': 2, 'media 0.5 core': 1, 'media 1 core': 1, 'media 1.2 core': 2, 'media 1.4 core': 0, 'media 1.6 core': 1, 'media 2 core': 3, 'media 4 core': 1})
+    n sah per sel = {'media 0 core': 2, 'media 0.5 core': 1, 'media 1 core': 1, 'media 1.2 core': 2, 'media 1.4 core': 0, 'media 1.6 core': 1, 'media 2 core': 3, 'media 4 core': 1}
+    - (i) d = x50_SLO − x50_θ > 0.00: est 0.650 [0.650; 0.650] -> didukung
+H3b: TIDAK DAPAT DIPUTUSKAN (run sah < 8: {'text 0 core': 2, 'text 0.25 core': 0, 'text 0.5 core': 0, 'text 1 core': 0, 'text 1.2 core': 1, 'text 2 core': 1})
+    n sah per sel = {'text 0 core': 2, 'text 0.25 core': 0, 'text 0.5 core': 0, 'text 1 core': 0, 'text 1.2 core': 1, 'text 2 core': 1}
+    - estimasi titik x50_CI text di dalam [0,25; 1,2] core: est 0.600 [0.600; 0.600] -> didukung
+    - batas atas IK x50_CI text <= 1.20: est 0.600 [0.600; 0.600] -> didukung
+H4: TIDAK DAPAT DIPUTUSKAN (run sah < 8: {'text:net:5': 1})
+    n sah per sel = {'text:net:5': 1}
+    - θ text < 0.10: est 0.000 [0.000; 0.000] -> didukung
+    - CI di-CP text < 4.00: est 1.160 [1.160; 1.160] -> didukung
+    - R_all text > 2.00: est 15.506 [15.506; 15.506] -> didukung
+  H2a replikasi user:cpu:2 (tidak menentukan putusan): tidak dapat diputuskan (run sah < 8: {'user:cpu:2': 1})
+  Urutan x50 media (core): thr=0.75 < ri=1.40 < slo=1.40
+  Urutan x50 text (core): ci=0.60 < ri=0.60 < slo=0.60 < thr=0.60

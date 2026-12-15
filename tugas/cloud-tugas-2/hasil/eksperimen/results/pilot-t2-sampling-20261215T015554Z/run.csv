@@ -1,0 +1,7 @@
+id,skenario,mulai_unix,selesai_unix,kode_wrk,restart_sebelum,restart_sesudah,sehat
+nol-s100--1,nol,1797299879,1797300166,0,31,31,ok
+nol-s010--1,nol,1797300299,1797300586,0,31,31,ok
+media-cpu-2-s100--1,media:cpu:2,1797300721,1797301009,0,31,31,ok
+media-cpu-2-s010--1,media:cpu:2,1797301143,1797301429,0,31,31,ok
+user-cpu-2-s100--1,user:cpu:2,1797301564,1797301852,0,31,31,ok
+user-cpu-2-s010--1,user:cpu:2,1797301985,1797302271,0,31,31,ok

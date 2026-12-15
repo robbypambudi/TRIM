@@ -1,0 +1,13 @@
+media-cpu-2at60--1 media:cpu:2@60
+media-cpu-2at60--2 media:cpu:2@60
+media-cpu-1at50--1 media:cpu:1@50
+media-cpu-2--2 media:cpu:2
+user-mention-cpu-2--1 user-mention:cpu:2
+text-net-5--1 text:net:5
+text-cpu-2--1 text:cpu:2
+nol--1 nol
+text-cpu-2at60--1 text:cpu:2@60
+media-cpu-2at80--1 media:cpu:2@80
+media-cpu-4--1 media:cpu:4
+media-cpu-1--1 media:cpu:1
+media-cpu-2--1 media:cpu:2

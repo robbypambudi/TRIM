@@ -1,0 +1,7 @@
+python 3.12.9
+numpy 2.5.5
+pandas 2.3.3
+seed 20261216
+B 10000
+label EKSPLORATIF (data pilot/uji, bukan data konfirmatori)
+perintah analisis_utama.py results/pilot-t2-20261215T003727Z results/pilot-t2-sampling-20261215T015554Z --keluaran results/pilot-t2-20261215T003727Z/analisis-uji

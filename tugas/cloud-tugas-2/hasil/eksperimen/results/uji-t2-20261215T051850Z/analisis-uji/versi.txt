@@ -1,0 +1,7 @@
+python 3.12.9
+numpy 2.5.5
+pandas 2.3.3
+seed 20261216
+B 10000
+label EKSPLORATIF (replikasi lengkap 0 < 8; §5.4)
+perintah analisis_utama.py results/uji-t2-20261215T051850Z --keluaran results/uji-t2-20261215T051850Z/analisis-uji

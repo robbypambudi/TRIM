@@ -1,0 +1,2 @@
+id,folder,eksperimen,skenario,sampling,sampling_rencana,blok,pengganti,O6,O6b,O7a,O7b,alasan_pertama,alasan,jaeger_basis,jaeger_buang,kode_wrk,restart,pod_restart_naik,sehat,cek,p99_cp_pra,n_inj,n_trace_min_inj,galat_inj,dikecualikan
+b01-media-cpu-2-s100,uji-t2-20261215T051850Z,E-S,media:cpu:2,1.0,1.0,1,0,0,0,0,0,,,jendela_injeksi,0.0078376816882564,0,0,0,ok,stress-ng=3,6.82,7,2795,0,0

@@ -1,0 +1,37 @@
+(e) Varians antar-run dan n per sel untuk lebar IK 95% <= target (pendekatan normal; SD konservatif = batas atas 80%)
+
+akurasi (target lebar 0.2 proporsi; 40 sel, n run sekarang median 5; 11 sel SD=0)
+  SD antar-run: median 0.0652, P75 0.111, maks 0.343
+  n perlu (SD titik): median 3, P75 9, maks 46;  SD konservatif: median 6, P75 21
+  simulasi bootstrap: porsi sel yang lebarnya <= target pada n=20: 0.97, n=30: 0.97
+  sel tersulit: user:net:5/ri_saja (sd 0.343, n 46); user-mention:cpu:2/ri_saja (sd 0.234, n 22); text:net:5/p99_cp (sd 0.213, n 18)
+
+M1 (target lebar 0.1 proporsi; 56 sel, n run sekarang median 5; 2 sel SD=0)
+  SD antar-run: median 0.109, P75 0.238, maks 0.459
+  n perlu (SD titik): median 23, P75 90, maks 324;  SD konservatif: median 60, P75 217
+  simulasi bootstrap: porsi sel yang lebarnya <= target pada n=20: 0.55, n=30: 0.59
+  sel tersulit: user:cpu:2/throttle2 (sd 0.459, n 324); user:net:5/trim2 (sd 0.38, n 223); user:net:5/naif2 (sd 0.377, n 219)
+
+t_langgar1 (target lebar 15.0 s; 56 sel, n run sekarang median 5; 0 sel SD=0)
+  SD antar-run: median 0.39, P75 6.84, maks 39.2
+  n perlu (SD titik): median 2, P75 4, maks 105;  SD konservatif: median 2, P75 8
+  simulasi bootstrap: porsi sel yang lebarnya <= target pada n=20: 0.91, n=30: 0.91
+  sel tersulit: user:net:5/trim2 (sd 39.2, n 105); user:net:5/throttle2 (sd 37.5, n 97); user:net:5/naif2 (sd 37.2, n 95)
+
+t_aksi1 (target lebar 15.0 s; 33 sel, n run sekarang median 5; 0 sel SD=0)
+  SD antar-run: median 0.388, P75 7.28, maks 39.8
+  n perlu (SD titik): median 2, P75 4, maks 109;  SD konservatif: median 2, P75 11
+  simulasi bootstrap: porsi sel yang lebarnya <= target pada n=20: 0.94, n=30: 0.94
+  sel tersulit: text:net:5/lokalisasi (sd 39.8, n 109); user:net:5/naif2 (sd 37.2, n 95); user:cpu:2/lokalisasi (sd 8.63, n 6)
+
+t_pulih2 (target lebar 15.0 s; 44 sel, n run sekarang median 4; 0 sel SD=0)
+  SD antar-run: median 9.05, P75 23.9, maks 60.6
+  n perlu (SD titik): median 6, P75 39, maks 251;  SD konservatif: median 18, P75 147
+  simulasi bootstrap: porsi sel yang lebarnya <= target pada n=20: 0.66, n=30: 0.75
+  sel tersulit: user:net:5/lokalisasi (sd 60.6, n 251); media:cpu:2/lokalisasi (sd 52.8, n 191); semua:beban:600/trim2 (sd 48.9, n 164)
+
+CI_sasaran (target lebar 1.0 rasio; 5 sel, n run sekarang median 7; 0 sel SD=0)
+  SD antar-run: median 0.0315, P75 0.57, maks 0.734
+  n perlu (SD titik): median 2, P75 6, maks 9;  SD konservatif: median 2, P75 10
+  simulasi bootstrap: porsi sel yang lebarnya <= target pada n=20: 1.00, n=30: 1.00
+  sel tersulit: media:cpu:2/statis (sd 0.734, n 9); user:cpu:2/statis (sd 0.57, n 6); text:net:5/statis (sd 0.00577, n 2)

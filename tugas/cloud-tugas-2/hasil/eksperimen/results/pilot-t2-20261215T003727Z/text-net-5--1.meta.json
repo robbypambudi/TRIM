@@ -1,0 +1,31 @@
+{
+ "ID": "text-net-5--1",
+ "SK": "text:net:5",
+ "RPS": "200",
+ "SEBELUM": "45",
+ "LAMA": "120",
+ "SESUDAH": "60",
+ "SLO_MS": "12.35",
+ "CI_MIN": "4.0",
+ "THR_MIN": "0.5",
+ "kode": "0",
+ "rs0": "31",
+ "rs1": "31",
+ "sehat": "ok",
+ "cek": "qdisc=1",
+ "node": "mylab99-worker",
+ "git_t2": "737040f84c75943f8847bf4e9b14acf16ffb5f3c dirty=1",
+ "sampling": "0.1",
+ "t_reset": 1797296842.845,
+ "t_warm": 1797296884.475,
+ "t0": 1797296965.195,
+ "t_inj": 1797297010.199,
+ "t1": 1797297191.327,
+ "durasi_run_s": 348.5,
+ "k8s_server": "v1.37.0",
+ "loadavg_akhir": [
+  "7.24",
+  "5.70",
+  "3.65"
+ ]
+}

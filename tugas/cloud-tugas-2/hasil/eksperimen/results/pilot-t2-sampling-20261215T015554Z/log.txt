@@ -1,0 +1,12 @@
+sampling Jaeger -> 1.0 (nginx: "param":1.0)
+nol-s100--1 nol kode=0 sehat=ok cek=-  99.000% 10.53ms
+sampling Jaeger -> 0.1 (nginx: "param":0.1)
+nol-s010--1 nol kode=0 sehat=ok cek=-  99.000% 9.45ms
+sampling Jaeger -> 1.0 (nginx: "param":1.0)
+media-cpu-2-s100--1 media:cpu:2 kode=0 sehat=ok cek=stress-ng=3  99.000% 28.90ms
+sampling Jaeger -> 0.1 (nginx: "param":0.1)
+media-cpu-2-s010--1 media:cpu:2 kode=0 sehat=ok cek=stress-ng=3  99.000% 18.83ms
+sampling Jaeger -> 1.0 (nginx: "param":1.0)
+user-cpu-2-s100--1 user:cpu:2 kode=0 sehat=ok cek=stress-ng=3  99.000% 21.25ms
+sampling Jaeger -> 0.1 (nginx: "param":0.1)
+user-cpu-2-s010--1 user:cpu:2 kode=0 sehat=ok cek=stress-ng=3  99.000% 13.62ms

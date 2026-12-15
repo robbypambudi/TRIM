@@ -1,0 +1,32 @@
+Rancangan eksperimen utama Tugas 2 — seed 20261216, Python 3.14.4
+Berkas: rancangan-utama.csv  sha256 39f6d7e815e0661f38e438fde6f2ba1bd34f67fc5525102e863d5faa5b076112
+Total run: 250  (blok 1-10: 190, blok 11-20: 60)
+Perkiraan waktu: 250 x 421 s = 29.2 jam (blok 1-10 saja: 22.2 jam; sisanya 7.0 jam)
+Pergantian sampling (termasuk pemulihan ke 0,1 di akhir): 52
+Run per eksperimen: E-U = 120, E-B1 = 60, E-B2 = 40, E-S = 30
+Run per sel:
+  E-U|nol|s0.1: 20
+  E-U|text:cpu:2|s0.1: 20
+  E-U|media:cpu:2|s0.1: 20
+  E-U|user:cpu:2|s0.1: 20
+  E-U|user-mention:cpu:2|s0.1: 20
+  E-U|text:net:5|s0.1: 20
+  E-B1|media:cpu:1@50|s0.1: 10
+  E-B1|media:cpu:1|s0.1: 10
+  E-B1|media:cpu:2@60|s0.1: 10
+  E-B1|media:cpu:2@70|s0.1: 10
+  E-B1|media:cpu:2@80|s0.1: 10
+  E-B1|media:cpu:4|s0.1: 10
+  E-B2|text:cpu:1@25|s0.1: 10
+  E-B2|text:cpu:1@50|s0.1: 10
+  E-B2|text:cpu:1|s0.1: 10
+  E-B2|text:cpu:2@60|s0.1: 10
+  E-S|nol|s1.0: 10
+  E-S|media:cpu:2|s1.0: 10
+  E-S|user:cpu:2|s1.0: 10
+Sel bersama (dipakai juga oleh eksperimen lain, analisis memakai blok 1-10 agar seimbang):
+  E-U|media:cpu:2: E-B1 (level 2,0 core); E-S (lengan sampling 0,1)
+  E-U|user:cpu:2: E-S (lengan sampling 0,1)
+  E-U|nol: E-S (lengan sampling 0,1)
+  E-U|text:cpu:2: E-B2 (level 2,0 core, analisis sensitivitas)
+Urutan blok 1 (contoh): b01-media-cpu-2at60-s010 b01-media-cpu-2at70-s010 b01-text-cpu-1at50-s010 b01-text-cpu-2at60-s010 b01-user-cpu-2-s100 b01-text-cpu-2-s010 b01-user-mention-cpu-2-s010 b01-text-cpu-1-s010 b01-nol-s100 b01-media-cpu-2-s010 b01-user-cpu-2-s010 b01-media-cpu-4-s010 b01-media-cpu-1-s010 b01-text-cpu-1at25-s010 b01-media-cpu-2at80-s010 b01-media-cpu-2-s100 b01-media-cpu-1at50-s010 b01-nol-s010 b01-text-net-5-s010

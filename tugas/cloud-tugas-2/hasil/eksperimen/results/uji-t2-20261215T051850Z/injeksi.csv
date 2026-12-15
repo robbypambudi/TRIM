@@ -1,0 +1,2 @@
+service,jenis,intensitas,mulai_unix,selesai_unix,pod_terkena,mulai_mono,selesai_mono
+media,cpu,2,1797312100,1797312220,1,18397.671,18518.061

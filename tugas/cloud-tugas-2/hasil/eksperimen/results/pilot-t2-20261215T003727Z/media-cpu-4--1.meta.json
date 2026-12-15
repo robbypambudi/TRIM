@@ -1,0 +1,31 @@
+{
+ "ID": "media-cpu-4--1",
+ "SK": "media:cpu:4",
+ "RPS": "200",
+ "SEBELUM": "45",
+ "LAMA": "120",
+ "SESUDAH": "60",
+ "SLO_MS": "12.35",
+ "CI_MIN": "4.0",
+ "THR_MIN": "0.5",
+ "kode": "0",
+ "rs0": "31",
+ "rs1": "31",
+ "sehat": "ok",
+ "cek": "stress-ng=5",
+ "node": "mylab99-worker2",
+ "git_t2": "737040f84c75943f8847bf4e9b14acf16ffb5f3c dirty=1",
+ "sampling": "0.1",
+ "t_reset": 1797298644.68,
+ "t_warm": 1797298685.89,
+ "t0": 1797298766.602,
+ "t_inj": 1797298811.606,
+ "t1": 1797298992.737,
+ "durasi_run_s": 348.1,
+ "k8s_server": "v1.37.0",
+ "loadavg_akhir": [
+  "6.52",
+  "4.73",
+  "3.58"
+ ]
+}

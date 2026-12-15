@@ -1,0 +1,7 @@
+besaran,est,lo,hi,n,status
+"cek manipulasi median n_dicp media:cpu:2 (1,0)",106.0,,,1,lulus
+"Δ ln CI media:cpu:2 (1,0 − 0,1)",-0.054247830858419555,-0.20939485112248934,0.10135249426028758,1/3,
+"cek manipulasi median n_dicp user:cpu:2 (1,0)",98.0,,,1,lulus
+"Δ ln CI user:cpu:2 (1,0 − 0,1)",0.380772495517793,0.380772495517793,0.380772495517793,1/1,
+"overhead nol: selisih median p99_cp_inj (1,0 − 0,1) [ms]",0.6775000000000002,0.3340000000000005,1.0210000000000008,1/2,
+"overhead nol: selisih median p50_cp_inj (1,0 − 0,1) [ms]",0.15149999999999997,0.125,0.17799999999999994,1/2,

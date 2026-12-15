@@ -1,0 +1,31 @@
+{
+ "ID": "user-mention-cpu-2--1",
+ "SK": "user-mention:cpu:2",
+ "RPS": "200",
+ "SEBELUM": "45",
+ "LAMA": "120",
+ "SESUDAH": "60",
+ "SLO_MS": "12.35",
+ "CI_MIN": "4.0",
+ "THR_MIN": "0.5",
+ "kode": "0",
+ "rs0": "31",
+ "rs1": "31",
+ "sehat": "ok",
+ "cek": "stress-ng=3",
+ "node": "mylab99-worker",
+ "git_t2": "737040f84c75943f8847bf4e9b14acf16ffb5f3c dirty=1",
+ "sampling": "0.1",
+ "t_reset": 1797296485.748,
+ "t_warm": 1797296526.14,
+ "t0": 1797296606.816,
+ "t_inj": 1797296651.82,
+ "t1": 1797296832.935,
+ "durasi_run_s": 347.2,
+ "k8s_server": "v1.37.0",
+ "loadavg_akhir": [
+  "1.84",
+  "2.05",
+  "2.11"
+ ]
+}

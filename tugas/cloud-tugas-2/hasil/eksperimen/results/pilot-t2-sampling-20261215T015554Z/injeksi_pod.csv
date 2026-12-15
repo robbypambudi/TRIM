@@ -1,0 +1,7 @@
+service,jenis,intensitas,pod,t_kirim_unix
+nol,nol,0,nol,1797299924.933
+nol,nol,0,nol,1797300344.917
+media,cpu,2,media-service-655599b6ff-ngt72,1797300766.690
+media,cpu,2,media-service-86f547c59-zckcg,1797301188.638
+user,cpu,2,user-service-77cfbb5cd7-qvvzs,1797301609.583
+user,cpu,2,user-service-66d6ff8cb4-hrm6w,1797302030.839

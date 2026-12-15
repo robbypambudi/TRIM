@@ -1,0 +1,2 @@
+id,skenario,mulai_unix,selesai_unix,kode_wrk,restart_sebelum,restart_sesudah,sehat
+b01-media-cpu-2-s100,media:cpu:2,1797312055,1797312342,0,31,31,ok

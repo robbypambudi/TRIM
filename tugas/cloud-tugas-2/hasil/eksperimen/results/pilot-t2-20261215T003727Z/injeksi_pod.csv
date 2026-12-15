@@ -1,0 +1,14 @@
+service,jenis,intensitas,pod,t_kirim_unix
+media,cpu,2@60,media-service-7586cf5898-2pj98,1797295219.625
+media,cpu,2@60,media-service-6b69dfbd5c-pn5cm,1797295577.888
+media,cpu,1@50,media-service-54fbf7f96f-dzgwz,1797295935.738
+media,cpu,2,media-service-7d79fc8bcb-n92gs,1797296294.407
+user-mention,cpu,2,user-mention-service-5568d67f47-nxp76,1797296651.986
+text,net,5,text-service-6dd897b8b7-lwj85,1797297010.569
+text,cpu,2,text-service-6c47d4d98f-tlwwr,1797297369.707
+nol,nol,0,nol,1797297728.105
+text,cpu,2@60,text-service-6db56d474b-8qvr5,1797298087.291
+media,cpu,2@80,media-service-7c6c78fb-xzfdg,1797298446.205
+media,cpu,4,media-service-68d9cf5d94-v69xn,1797298811.781
+media,cpu,1,media-service-5dc7cd64b-9n7qn,1797299170.587
+media,cpu,2,media-service-558d6fb949-gqblw,1797299529.161

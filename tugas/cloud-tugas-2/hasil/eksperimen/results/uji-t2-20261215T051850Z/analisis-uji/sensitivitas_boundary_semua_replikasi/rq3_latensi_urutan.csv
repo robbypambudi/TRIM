@@ -1,0 +1,16 @@
+sel,besaran,est,lo,hi,n
+text:cpu:2,porsi run L_thr <= L_SLO,,,,0
+text:cpu:2,porsi run L_ri <= L_SLO,,,,0
+text:cpu:2,porsi run L_ci <= L_SLO,,,,0
+media:cpu:2,porsi run L_thr <= L_SLO,,,,0
+media:cpu:2,porsi run L_ri <= L_SLO,,,,0
+media:cpu:2,porsi run L_ci <= L_SLO,,,,0
+user:cpu:2,porsi run L_thr <= L_SLO,,,,0
+user:cpu:2,porsi run L_ri <= L_SLO,,,,0
+user:cpu:2,porsi run L_ci <= L_SLO,,,,0
+user-mention:cpu:2,porsi run L_thr <= L_SLO,,,,0
+user-mention:cpu:2,porsi run L_ri <= L_SLO,,,,0
+user-mention:cpu:2,porsi run L_ci <= L_SLO,,,,0
+text:net:5,porsi run L_thr <= L_SLO,,,,0
+text:net:5,porsi run L_ri <= L_SLO,,,,0
+text:net:5,porsi run L_ci <= L_SLO,,,,0

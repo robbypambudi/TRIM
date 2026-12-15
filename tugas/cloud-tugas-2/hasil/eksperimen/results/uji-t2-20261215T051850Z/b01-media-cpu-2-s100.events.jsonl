@@ -1,0 +1,183 @@
+{"t_unix": 1797311935.0, "jenis": "Normal", "alasan": "Killing", "objek": "Pod/jaeger-867b8ffbcf-z5dfm", "jumlah": 1, "pesan": "Stopping container jaeger"}
+{"t_unix": 1797311935.0, "jenis": "Normal", "alasan": "SuccessfulDelete", "objek": "ReplicaSet/jaeger-867b8ffbcf", "jumlah": 1, "pesan": "Deleted pod: jaeger-867b8ffbcf-z5dfm"}
+{"t_unix": 1797311935.0, "jenis": "Normal", "alasan": "Scheduled", "objek": "Pod/jaeger-86dc454cd8-5qqvs", "jumlah": 1, "pesan": "Successfully assigned social-net/jaeger-86dc454cd8-5qqvs to mylab99-worker"}
+{"t_unix": 1797311935.0, "jenis": "Normal", "alasan": "Pulled", "objek": "Pod/jaeger-86dc454cd8-5qqvs", "jumlah": 1, "pesan": "Container image \"docker.io/jaegertracing/all-in-one:1.57.0\" already present on machine and can be accessed by the pod"}
+{"t_unix": 1797311935.0, "jenis": "Normal", "alasan": "Created", "objek": "Pod/jaeger-86dc454cd8-5qqvs", "jumlah": 1, "pesan": "Container created"}
+{"t_unix": 1797311935.0, "jenis": "Normal", "alasan": "Started", "objek": "Pod/jaeger-86dc454cd8-5qqvs", "jumlah": 1, "pesan": "Container started"}
+{"t_unix": 1797311935.0, "jenis": "Normal", "alasan": "SuccessfulCreate", "objek": "ReplicaSet/jaeger-86dc454cd8", "jumlah": 1, "pesan": "Created pod: jaeger-86dc454cd8-5qqvs"}
+{"t_unix": 1797311935.0, "jenis": "Normal", "alasan": "ScalingReplicaSet", "objek": "Deployment/jaeger", "jumlah": 1, "pesan": "Scaled up replica set jaeger-86dc454cd8 from 0 to 1"}
+{"t_unix": 1797311935.0, "jenis": "Normal", "alasan": "ScalingReplicaSet", "objek": "Deployment/jaeger", "jumlah": 1, "pesan": "Scaled down replica set jaeger-867b8ffbcf from 1 to 0"}
+{"t_unix": 1797311935.0, "jenis": "Normal", "alasan": "Scheduled", "objek": "Pod/post-storage-memcached-865dfd8867-g8hsk", "jumlah": 1, "pesan": "Successfully assigned social-net/post-storage-memcached-865dfd8867-g8hsk to mylab99-worker"}
+{"t_unix": 1797311935.0, "jenis": "Normal", "alasan": "SuccessfulCreate", "objek": "ReplicaSet/post-storage-memcached-865dfd8867", "jumlah": 1, "pesan": "Created pod: post-storage-memcached-865dfd8867-g8hsk"}
+{"t_unix": 1797311935.0, "jenis": "Normal", "alasan": "ScalingReplicaSet", "objek": "Deployment/post-storage-memcached", "jumlah": 1, "pesan": "Scaled up replica set post-storage-memcached-865dfd8867 from 0 to 1"}
+{"t_unix": 1797311935.0, "jenis": "Normal", "alasan": "Scheduled", "objek": "Pod/post-storage-mongodb-7864554d89-fm5hf", "jumlah": 1, "pesan": "Successfully assigned social-net/post-storage-mongodb-7864554d89-fm5hf to mylab99-worker"}
+{"t_unix": 1797311935.0, "jenis": "Normal", "alasan": "Pulled", "objek": "Pod/post-storage-mongodb-7864554d89-fm5hf", "jumlah": 1, "pesan": "Container image \"docker.io/library/mongo:4.4.6\" already present on machine and can be accessed by the pod"}
+{"t_unix": 1797311935.0, "jenis": "Normal", "alasan": "Created", "objek": "Pod/post-storage-mongodb-7864554d89-fm5hf", "jumlah": 1, "pesan": "Container created"}
+{"t_unix": 1797311935.0, "jenis": "Normal", "alasan": "Started", "objek": "Pod/post-storage-mongodb-7864554d89-fm5hf", "jumlah": 1, "pesan": "Container started"}
+{"t_unix": 1797311935.0, "jenis": "Normal", "alasan": "SuccessfulCreate", "objek": "ReplicaSet/post-storage-mongodb-7864554d89", "jumlah": 1, "pesan": "Created pod: post-storage-mongodb-7864554d89-fm5hf"}
+{"t_unix": 1797311935.0, "jenis": "Normal", "alasan": "ScalingReplicaSet", "objek": "Deployment/post-storage-mongodb", "jumlah": 1, "pesan": "Scaled up replica set post-storage-mongodb-7864554d89 from 0 to 1"}
+{"t_unix": 1797311935.0, "jenis": "Normal", "alasan": "Scheduled", "objek": "Pod/user-timeline-mongodb-7ff7cc957b-gnqq5", "jumlah": 1, "pesan": "Successfully assigned social-net/user-timeline-mongodb-7ff7cc957b-gnqq5 to mylab99-worker"}
+{"t_unix": 1797311935.0, "jenis": "Normal", "alasan": "SuccessfulCreate", "objek": "ReplicaSet/user-timeline-mongodb-7ff7cc957b", "jumlah": 1, "pesan": "Created pod: user-timeline-mongodb-7ff7cc957b-gnqq5"}
+{"t_unix": 1797311935.0, "jenis": "Normal", "alasan": "ScalingReplicaSet", "objek": "Deployment/user-timeline-mongodb", "jumlah": 1, "pesan": "Scaled up replica set user-timeline-mongodb-7ff7cc957b from 0 to 1"}
+{"t_unix": 1797311935.0, "jenis": "Normal", "alasan": "Scheduled", "objek": "Pod/user-timeline-redis-6b9b45b77c-rw8gb", "jumlah": 1, "pesan": "Successfully assigned social-net/user-timeline-redis-6b9b45b77c-rw8gb to mylab99-worker"}
+{"t_unix": 1797311935.0, "jenis": "Normal", "alasan": "SuccessfulCreate", "objek": "ReplicaSet/user-timeline-redis-6b9b45b77c", "jumlah": 1, "pesan": "Created pod: user-timeline-redis-6b9b45b77c-rw8gb"}
+{"t_unix": 1797311935.0, "jenis": "Normal", "alasan": "ScalingReplicaSet", "objek": "Deployment/user-timeline-redis", "jumlah": 1, "pesan": "Scaled up replica set user-timeline-redis-6b9b45b77c from 0 to 1"}
+{"t_unix": 1797311936.0, "jenis": "Normal", "alasan": "Scheduled", "objek": "Pod/home-timeline-redis-79b8b9695b-zcs6c", "jumlah": 1, "pesan": "Successfully assigned social-net/home-timeline-redis-79b8b9695b-zcs6c to mylab99-worker"}
+{"t_unix": 1797311936.0, "jenis": "Normal", "alasan": "Pulled", "objek": "Pod/home-timeline-redis-79b8b9695b-zcs6c", "jumlah": 1, "pesan": "Container image \"docker.io/library/redis:6.2.4\" already present on machine and can be accessed by the pod"}
+{"t_unix": 1797311936.0, "jenis": "Normal", "alasan": "Created", "objek": "Pod/home-timeline-redis-79b8b9695b-zcs6c", "jumlah": 1, "pesan": "Container created"}
+{"t_unix": 1797311936.0, "jenis": "Normal", "alasan": "Started", "objek": "Pod/home-timeline-redis-79b8b9695b-zcs6c", "jumlah": 1, "pesan": "Container started"}
+{"t_unix": 1797311936.0, "jenis": "Normal", "alasan": "SuccessfulCreate", "objek": "ReplicaSet/home-timeline-redis-79b8b9695b", "jumlah": 1, "pesan": "Created pod: home-timeline-redis-79b8b9695b-zcs6c"}
+{"t_unix": 1797311936.0, "jenis": "Normal", "alasan": "ScalingReplicaSet", "objek": "Deployment/home-timeline-redis", "jumlah": 1, "pesan": "Scaled up replica set home-timeline-redis-79b8b9695b from 0 to 1"}
+{"t_unix": 1797311936.0, "jenis": "Normal", "alasan": "Killing", "objek": "Pod/post-storage-memcached-684df4c5fb-fn5w8", "jumlah": 1, "pesan": "Stopping container post-storage-memcached"}
+{"t_unix": 1797311936.0, "jenis": "Normal", "alasan": "SuccessfulDelete", "objek": "ReplicaSet/post-storage-memcached-684df4c5fb", "jumlah": 1, "pesan": "Deleted pod: post-storage-memcached-684df4c5fb-fn5w8"}
+{"t_unix": 1797311936.0, "jenis": "Normal", "alasan": "Pulled", "objek": "Pod/post-storage-memcached-865dfd8867-g8hsk", "jumlah": 1, "pesan": "Container image \"docker.io/library/memcached:1.6.7\" already present on machine and can be accessed by the pod"}
+{"t_unix": 1797311936.0, "jenis": "Normal", "alasan": "Created", "objek": "Pod/post-storage-memcached-865dfd8867-g8hsk", "jumlah": 1, "pesan": "Container created"}
+{"t_unix": 1797311936.0, "jenis": "Normal", "alasan": "Started", "objek": "Pod/post-storage-memcached-865dfd8867-g8hsk", "jumlah": 1, "pesan": "Container started"}
+{"t_unix": 1797311936.0, "jenis": "Normal", "alasan": "ScalingReplicaSet", "objek": "Deployment/post-storage-memcached", "jumlah": 1, "pesan": "Scaled down replica set post-storage-memcached-684df4c5fb from 1 to 0"}
+{"t_unix": 1797311936.0, "jenis": "Normal", "alasan": "Killing", "objek": "Pod/post-storage-mongodb-d9454ddd4-5xwdd", "jumlah": 1, "pesan": "Stopping container post-storage-mongodb"}
+{"t_unix": 1797311936.0, "jenis": "Normal", "alasan": "SuccessfulDelete", "objek": "ReplicaSet/post-storage-mongodb-d9454ddd4", "jumlah": 1, "pesan": "Deleted pod: post-storage-mongodb-d9454ddd4-5xwdd"}
+{"t_unix": 1797311936.0, "jenis": "Normal", "alasan": "ScalingReplicaSet", "objek": "Deployment/post-storage-mongodb", "jumlah": 1, "pesan": "Scaled down replica set post-storage-mongodb-d9454ddd4 from 1 to 0"}
+{"t_unix": 1797311936.0, "jenis": "Normal", "alasan": "Scheduled", "objek": "Pod/url-shorten-memcached-6dd868dfc8-zncvz", "jumlah": 1, "pesan": "Successfully assigned social-net/url-shorten-memcached-6dd868dfc8-zncvz to mylab99-worker"}
+{"t_unix": 1797311936.0, "jenis": "Normal", "alasan": "SuccessfulCreate", "objek": "ReplicaSet/url-shorten-memcached-6dd868dfc8", "jumlah": 1, "pesan": "Created pod: url-shorten-memcached-6dd868dfc8-zncvz"}
+{"t_unix": 1797311936.0, "jenis": "Normal", "alasan": "ScalingReplicaSet", "objek": "Deployment/url-shorten-memcached", "jumlah": 1, "pesan": "Scaled up replica set url-shorten-memcached-6dd868dfc8 from 0 to 1"}
+{"t_unix": 1797311936.0, "jenis": "Normal", "alasan": "Scheduled", "objek": "Pod/url-shorten-mongodb-544b875d95-qm2bk", "jumlah": 1, "pesan": "Successfully assigned social-net/url-shorten-mongodb-544b875d95-qm2bk to mylab99-worker2"}
+{"t_unix": 1797311936.0, "jenis": "Normal", "alasan": "SuccessfulCreate", "objek": "ReplicaSet/url-shorten-mongodb-544b875d95", "jumlah": 1, "pesan": "Created pod: url-shorten-mongodb-544b875d95-qm2bk"}
+{"t_unix": 1797311936.0, "jenis": "Normal", "alasan": "ScalingReplicaSet", "objek": "Deployment/url-shorten-mongodb", "jumlah": 1, "pesan": "Scaled up replica set url-shorten-mongodb-544b875d95 from 0 to 1"}
+{"t_unix": 1797311936.0, "jenis": "Normal", "alasan": "Killing", "objek": "Pod/user-timeline-mongodb-65d6f4c45f-tfg5s", "jumlah": 1, "pesan": "Stopping container user-timeline-mongodb"}
+{"t_unix": 1797311936.0, "jenis": "Normal", "alasan": "SuccessfulDelete", "objek": "ReplicaSet/user-timeline-mongodb-65d6f4c45f", "jumlah": 1, "pesan": "Deleted pod: user-timeline-mongodb-65d6f4c45f-tfg5s"}
+{"t_unix": 1797311936.0, "jenis": "Normal", "alasan": "Pulled", "objek": "Pod/user-timeline-mongodb-7ff7cc957b-gnqq5", "jumlah": 1, "pesan": "Container image \"docker.io/library/mongo:4.4.6\" already present on machine and can be accessed by the pod"}
+{"t_unix": 1797311936.0, "jenis": "Normal", "alasan": "Created", "objek": "Pod/user-timeline-mongodb-7ff7cc957b-gnqq5", "jumlah": 1, "pesan": "Container created"}
+{"t_unix": 1797311936.0, "jenis": "Normal", "alasan": "Started", "objek": "Pod/user-timeline-mongodb-7ff7cc957b-gnqq5", "jumlah": 1, "pesan": "Container started"}
+{"t_unix": 1797311936.0, "jenis": "Normal", "alasan": "ScalingReplicaSet", "objek": "Deployment/user-timeline-mongodb", "jumlah": 1, "pesan": "Scaled down replica set user-timeline-mongodb-65d6f4c45f from 1 to 0"}
+{"t_unix": 1797311936.0, "jenis": "Normal", "alasan": "Killing", "objek": "Pod/user-timeline-redis-6b86cf955-gzq7m", "jumlah": 1, "pesan": "Stopping container user-timeline-redis"}
+{"t_unix": 1797311936.0, "jenis": "Normal", "alasan": "SuccessfulDelete", "objek": "ReplicaSet/user-timeline-redis-6b86cf955", "jumlah": 1, "pesan": "Deleted pod: user-timeline-redis-6b86cf955-gzq7m"}
+{"t_unix": 1797311936.0, "jenis": "Normal", "alasan": "Pulled", "objek": "Pod/user-timeline-redis-6b9b45b77c-rw8gb", "jumlah": 1, "pesan": "Container image \"docker.io/library/redis:6.2.4\" already present on machine and can be accessed by the pod"}
+{"t_unix": 1797311936.0, "jenis": "Normal", "alasan": "Created", "objek": "Pod/user-timeline-redis-6b9b45b77c-rw8gb", "jumlah": 1, "pesan": "Container created"}
+{"t_unix": 1797311936.0, "jenis": "Normal", "alasan": "Started", "objek": "Pod/user-timeline-redis-6b9b45b77c-rw8gb", "jumlah": 1, "pesan": "Container started"}
+{"t_unix": 1797311936.0, "jenis": "Normal", "alasan": "ScalingReplicaSet", "objek": "Deployment/user-timeline-redis", "jumlah": 1, "pesan": "Scaled down replica set user-timeline-redis-6b86cf955 from 1 to 0"}
+{"t_unix": 1797311937.0, "jenis": "Normal", "alasan": "Killing", "objek": "Pod/home-timeline-redis-5f5898f44c-95xlf", "jumlah": 1, "pesan": "Stopping container home-timeline-redis"}
+{"t_unix": 1797311937.0, "jenis": "Normal", "alasan": "SuccessfulDelete", "objek": "ReplicaSet/home-timeline-redis-5f5898f44c", "jumlah": 1, "pesan": "Deleted pod: home-timeline-redis-5f5898f44c-95xlf"}
+{"t_unix": 1797311937.0, "jenis": "Normal", "alasan": "ScalingReplicaSet", "objek": "Deployment/home-timeline-redis", "jumlah": 1, "pesan": "Scaled down replica set home-timeline-redis-5f5898f44c from 1 to 0"}
+{"t_unix": 1797311937.0, "jenis": "Normal", "alasan": "Pulled", "objek": "Pod/url-shorten-memcached-6dd868dfc8-zncvz", "jumlah": 1, "pesan": "Container image \"docker.io/library/memcached:1.6.7\" already present on machine and can be accessed by the pod"}
+{"t_unix": 1797311937.0, "jenis": "Normal", "alasan": "Created", "objek": "Pod/url-shorten-memcached-6dd868dfc8-zncvz", "jumlah": 1, "pesan": "Container created"}
+{"t_unix": 1797311937.0, "jenis": "Normal", "alasan": "Started", "objek": "Pod/url-shorten-memcached-6dd868dfc8-zncvz", "jumlah": 1, "pesan": "Container started"}
+{"t_unix": 1797311937.0, "jenis": "Normal", "alasan": "Killing", "objek": "Pod/url-shorten-memcached-b78b8b499-mr5t2", "jumlah": 1, "pesan": "Stopping container url-shorten-memcached"}
+{"t_unix": 1797311937.0, "jenis": "Normal", "alasan": "SuccessfulDelete", "objek": "ReplicaSet/url-shorten-memcached-b78b8b499", "jumlah": 1, "pesan": "Deleted pod: url-shorten-memcached-b78b8b499-mr5t2"}
+{"t_unix": 1797311937.0, "jenis": "Normal", "alasan": "ScalingReplicaSet", "objek": "Deployment/url-shorten-memcached", "jumlah": 1, "pesan": "Scaled down replica set url-shorten-memcached-b78b8b499 from 1 to 0"}
+{"t_unix": 1797311937.0, "jenis": "Normal", "alasan": "Pulled", "objek": "Pod/url-shorten-mongodb-544b875d95-qm2bk", "jumlah": 1, "pesan": "Container image \"docker.io/library/mongo:4.4.6\" already present on machine and can be accessed by the pod"}
+{"t_unix": 1797311937.0, "jenis": "Normal", "alasan": "Created", "objek": "Pod/url-shorten-mongodb-544b875d95-qm2bk", "jumlah": 1, "pesan": "Container created"}
+{"t_unix": 1797311937.0, "jenis": "Normal", "alasan": "Started", "objek": "Pod/url-shorten-mongodb-544b875d95-qm2bk", "jumlah": 1, "pesan": "Container started"}
+{"t_unix": 1797311937.0, "jenis": "Normal", "alasan": "Killing", "objek": "Pod/url-shorten-mongodb-f658d4bc8-jchkf", "jumlah": 1, "pesan": "Stopping container url-shorten-mongodb"}
+{"t_unix": 1797311937.0, "jenis": "Normal", "alasan": "SuccessfulDelete", "objek": "ReplicaSet/url-shorten-mongodb-f658d4bc8", "jumlah": 1, "pesan": "Deleted pod: url-shorten-mongodb-f658d4bc8-jchkf"}
+{"t_unix": 1797311937.0, "jenis": "Normal", "alasan": "ScalingReplicaSet", "objek": "Deployment/url-shorten-mongodb", "jumlah": 1, "pesan": "Scaled down replica set url-shorten-mongodb-f658d4bc8 from 1 to 0"}
+{"t_unix": 1797311938.0, "jenis": "Normal", "alasan": "Scheduled", "objek": "Pod/compose-post-service-7f55c99588-gx974", "jumlah": 1, "pesan": "Successfully assigned social-net/compose-post-service-7f55c99588-gx974 to mylab99-worker2"}
+{"t_unix": 1797311938.0, "jenis": "Normal", "alasan": "SuccessfulCreate", "objek": "ReplicaSet/compose-post-service-7f55c99588", "jumlah": 1, "pesan": "Created pod: compose-post-service-7f55c99588-gx974"}
+{"t_unix": 1797311938.0, "jenis": "Normal", "alasan": "ScalingReplicaSet", "objek": "Deployment/compose-post-service", "jumlah": 1, "pesan": "Scaled up replica set compose-post-service-7f55c99588 from 0 to 1"}
+{"t_unix": 1797311938.0, "jenis": "Normal", "alasan": "Scheduled", "objek": "Pod/home-timeline-service-756c57cf58-nsm7p", "jumlah": 1, "pesan": "Successfully assigned social-net/home-timeline-service-756c57cf58-nsm7p to mylab99-worker2"}
+{"t_unix": 1797311938.0, "jenis": "Normal", "alasan": "SuccessfulCreate", "objek": "ReplicaSet/home-timeline-service-756c57cf58", "jumlah": 1, "pesan": "Created pod: home-timeline-service-756c57cf58-nsm7p"}
+{"t_unix": 1797311938.0, "jenis": "Normal", "alasan": "ScalingReplicaSet", "objek": "Deployment/home-timeline-service", "jumlah": 1, "pesan": "Scaled up replica set home-timeline-service-756c57cf58 from 0 to 1"}
+{"t_unix": 1797311939.0, "jenis": "Normal", "alasan": "Killing", "objek": "Pod/compose-post-service-5b78bbbb66-4fvfn", "jumlah": 1, "pesan": "Stopping container compose-post-service"}
+{"t_unix": 1797311939.0, "jenis": "Normal", "alasan": "SuccessfulDelete", "objek": "ReplicaSet/compose-post-service-5b78bbbb66", "jumlah": 1, "pesan": "Deleted pod: compose-post-service-5b78bbbb66-4fvfn"}
+{"t_unix": 1797311939.0, "jenis": "Normal", "alasan": "Pulled", "objek": "Pod/compose-post-service-7f55c99588-gx974", "jumlah": 1, "pesan": "Container image \"docker.io/library/social-network-inj:6ecb097\" already present on machine and can be accessed by the pod"}
+{"t_unix": 1797311939.0, "jenis": "Normal", "alasan": "Created", "objek": "Pod/compose-post-service-7f55c99588-gx974", "jumlah": 1, "pesan": "Container created"}
+{"t_unix": 1797311939.0, "jenis": "Normal", "alasan": "Started", "objek": "Pod/compose-post-service-7f55c99588-gx974", "jumlah": 1, "pesan": "Container started"}
+{"t_unix": 1797311939.0, "jenis": "Normal", "alasan": "ScalingReplicaSet", "objek": "Deployment/compose-post-service", "jumlah": 1, "pesan": "Scaled down replica set compose-post-service-5b78bbbb66 from 1 to 0"}
+{"t_unix": 1797311939.0, "jenis": "Normal", "alasan": "Pulled", "objek": "Pod/home-timeline-service-756c57cf58-nsm7p", "jumlah": 1, "pesan": "Container image \"docker.io/library/social-network-inj:6ecb097\" already present on machine and can be accessed by the pod"}
+{"t_unix": 1797311939.0, "jenis": "Normal", "alasan": "Created", "objek": "Pod/home-timeline-service-756c57cf58-nsm7p", "jumlah": 1, "pesan": "Container created"}
+{"t_unix": 1797311939.0, "jenis": "Normal", "alasan": "Started", "objek": "Pod/home-timeline-service-756c57cf58-nsm7p", "jumlah": 1, "pesan": "Container started"}
+{"t_unix": 1797311939.0, "jenis": "Normal", "alasan": "Scheduled", "objek": "Pod/media-service-5f74965f4f-ksxql", "jumlah": 1, "pesan": "Successfully assigned social-net/media-service-5f74965f4f-ksxql to mylab99-worker"}
+{"t_unix": 1797311939.0, "jenis": "Normal", "alasan": "Pulled", "objek": "Pod/media-service-5f74965f4f-ksxql", "jumlah": 1, "pesan": "Container image \"docker.io/library/social-network-inj:6ecb097\" already present on machine and can be accessed by the pod"}
+{"t_unix": 1797311939.0, "jenis": "Normal", "alasan": "Created", "objek": "Pod/media-service-5f74965f4f-ksxql", "jumlah": 1, "pesan": "Container created"}
+{"t_unix": 1797311939.0, "jenis": "Normal", "alasan": "Started", "objek": "Pod/media-service-5f74965f4f-ksxql", "jumlah": 1, "pesan": "Container started"}
+{"t_unix": 1797311939.0, "jenis": "Normal", "alasan": "SuccessfulCreate", "objek": "ReplicaSet/media-service-5f74965f4f", "jumlah": 1, "pesan": "Created pod: media-service-5f74965f4f-ksxql"}
+{"t_unix": 1797311939.0, "jenis": "Normal", "alasan": "ScalingReplicaSet", "objek": "Deployment/media-service", "jumlah": 1, "pesan": "Scaled up replica set media-service-5f74965f4f from 0 to 1"}
+{"t_unix": 1797311939.0, "jenis": "Normal", "alasan": "Scheduled", "objek": "Pod/post-storage-service-7b6dc59588-pg4td", "jumlah": 1, "pesan": "Successfully assigned social-net/post-storage-service-7b6dc59588-pg4td to mylab99-worker"}
+{"t_unix": 1797311939.0, "jenis": "Normal", "alasan": "Pulled", "objek": "Pod/post-storage-service-7b6dc59588-pg4td", "jumlah": 1, "pesan": "Container image \"docker.io/library/social-network-inj:6ecb097\" already present on machine and can be accessed by the pod"}
+{"t_unix": 1797311939.0, "jenis": "Normal", "alasan": "SuccessfulCreate", "objek": "ReplicaSet/post-storage-service-7b6dc59588", "jumlah": 1, "pesan": "Created pod: post-storage-service-7b6dc59588-pg4td"}
+{"t_unix": 1797311939.0, "jenis": "Normal", "alasan": "ScalingReplicaSet", "objek": "Deployment/post-storage-service", "jumlah": 1, "pesan": "Scaled up replica set post-storage-service-7b6dc59588 from 0 to 1"}
+{"t_unix": 1797311939.0, "jenis": "Normal", "alasan": "Scheduled", "objek": "Pod/social-graph-service-6fcd69c4b-58vc9", "jumlah": 1, "pesan": "Successfully assigned social-net/social-graph-service-6fcd69c4b-58vc9 to mylab99-worker2"}
+{"t_unix": 1797311939.0, "jenis": "Normal", "alasan": "SuccessfulCreate", "objek": "ReplicaSet/social-graph-service-6fcd69c4b", "jumlah": 1, "pesan": "Created pod: social-graph-service-6fcd69c4b-58vc9"}
+{"t_unix": 1797311939.0, "jenis": "Normal", "alasan": "ScalingReplicaSet", "objek": "Deployment/social-graph-service", "jumlah": 1, "pesan": "Scaled up replica set social-graph-service-6fcd69c4b from 0 to 1"}
+{"t_unix": 1797311939.0, "jenis": "Normal", "alasan": "Scheduled", "objek": "Pod/text-service-55d9945cc4-gs2vr", "jumlah": 1, "pesan": "Successfully assigned social-net/text-service-55d9945cc4-gs2vr to mylab99-worker"}
+{"t_unix": 1797311939.0, "jenis": "Normal", "alasan": "SuccessfulCreate", "objek": "ReplicaSet/text-service-55d9945cc4", "jumlah": 1, "pesan": "Created pod: text-service-55d9945cc4-gs2vr"}
+{"t_unix": 1797311939.0, "jenis": "Normal", "alasan": "ScalingReplicaSet", "objek": "Deployment/text-service", "jumlah": 1, "pesan": "Scaled up replica set text-service-55d9945cc4 from 0 to 1"}
+{"t_unix": 1797311940.0, "jenis": "Normal", "alasan": "Killing", "objek": "Pod/home-timeline-service-7844c8bf84-hm8zk", "jumlah": 1, "pesan": "Stopping container home-timeline-service"}
+{"t_unix": 1797311940.0, "jenis": "Normal", "alasan": "SuccessfulDelete", "objek": "ReplicaSet/home-timeline-service-7844c8bf84", "jumlah": 1, "pesan": "Deleted pod: home-timeline-service-7844c8bf84-hm8zk"}
+{"t_unix": 1797311940.0, "jenis": "Normal", "alasan": "ScalingReplicaSet", "objek": "Deployment/home-timeline-service", "jumlah": 1, "pesan": "Scaled down replica set home-timeline-service-7844c8bf84 from 1 to 0"}
+{"t_unix": 1797311940.0, "jenis": "Normal", "alasan": "Killing", "objek": "Pod/media-service-5cc6cc58d4-4gdrf", "jumlah": 1, "pesan": "Stopping container media-service"}
+{"t_unix": 1797311940.0, "jenis": "Normal", "alasan": "SuccessfulDelete", "objek": "ReplicaSet/media-service-5cc6cc58d4", "jumlah": 1, "pesan": "Deleted pod: media-service-5cc6cc58d4-4gdrf"}
+{"t_unix": 1797311940.0, "jenis": "Normal", "alasan": "ScalingReplicaSet", "objek": "Deployment/media-service", "jumlah": 1, "pesan": "Scaled down replica set media-service-5cc6cc58d4 from 1 to 0"}
+{"t_unix": 1797311940.0, "jenis": "Normal", "alasan": "Created", "objek": "Pod/post-storage-service-7b6dc59588-pg4td", "jumlah": 1, "pesan": "Container created"}
+{"t_unix": 1797311940.0, "jenis": "Normal", "alasan": "Started", "objek": "Pod/post-storage-service-7b6dc59588-pg4td", "jumlah": 1, "pesan": "Container started"}
+{"t_unix": 1797311940.0, "jenis": "Normal", "alasan": "Pulled", "objek": "Pod/social-graph-service-6fcd69c4b-58vc9", "jumlah": 1, "pesan": "Container image \"docker.io/library/social-network-inj:6ecb097\" already present on machine and can be accessed by the pod"}
+{"t_unix": 1797311940.0, "jenis": "Normal", "alasan": "Created", "objek": "Pod/social-graph-service-6fcd69c4b-58vc9", "jumlah": 1, "pesan": "Container created"}
+{"t_unix": 1797311940.0, "jenis": "Normal", "alasan": "Started", "objek": "Pod/social-graph-service-6fcd69c4b-58vc9", "jumlah": 1, "pesan": "Container started"}
+{"t_unix": 1797311940.0, "jenis": "Normal", "alasan": "Killing", "objek": "Pod/social-graph-service-77467c9dbc-kvpvr", "jumlah": 1, "pesan": "Stopping container social-graph-service"}
+{"t_unix": 1797311940.0, "jenis": "Normal", "alasan": "SuccessfulDelete", "objek": "ReplicaSet/social-graph-service-77467c9dbc", "jumlah": 1, "pesan": "Deleted pod: social-graph-service-77467c9dbc-kvpvr"}
+{"t_unix": 1797311940.0, "jenis": "Normal", "alasan": "ScalingReplicaSet", "objek": "Deployment/social-graph-service", "jumlah": 1, "pesan": "Scaled down replica set social-graph-service-77467c9dbc from 1 to 0"}
+{"t_unix": 1797311940.0, "jenis": "Normal", "alasan": "Pulled", "objek": "Pod/text-service-55d9945cc4-gs2vr", "jumlah": 1, "pesan": "Container image \"docker.io/library/social-network-inj:6ecb097\" already present on machine and can be accessed by the pod"}
+{"t_unix": 1797311940.0, "jenis": "Normal", "alasan": "Created", "objek": "Pod/text-service-55d9945cc4-gs2vr", "jumlah": 1, "pesan": "Container created"}
+{"t_unix": 1797311940.0, "jenis": "Normal", "alasan": "Started", "objek": "Pod/text-service-55d9945cc4-gs2vr", "jumlah": 1, "pesan": "Container started"}
+{"t_unix": 1797311940.0, "jenis": "Normal", "alasan": "Scheduled", "objek": "Pod/unique-id-service-5f6d9b9958-s6sfw", "jumlah": 1, "pesan": "Successfully assigned social-net/unique-id-service-5f6d9b9958-s6sfw to mylab99-worker2"}
+{"t_unix": 1797311940.0, "jenis": "Normal", "alasan": "Pulled", "objek": "Pod/unique-id-service-5f6d9b9958-s6sfw", "jumlah": 1, "pesan": "Container image \"docker.io/library/social-network-inj:6ecb097-jam\" already present on machine and can be accessed by the pod"}
+{"t_unix": 1797311940.0, "jenis": "Normal", "alasan": "Created", "objek": "Pod/unique-id-service-5f6d9b9958-s6sfw", "jumlah": 1, "pesan": "Container created"}
+{"t_unix": 1797311940.0, "jenis": "Normal", "alasan": "SuccessfulCreate", "objek": "ReplicaSet/unique-id-service-5f6d9b9958", "jumlah": 1, "pesan": "Created pod: unique-id-service-5f6d9b9958-s6sfw"}
+{"t_unix": 1797311940.0, "jenis": "Normal", "alasan": "ScalingReplicaSet", "objek": "Deployment/unique-id-service", "jumlah": 1, "pesan": "Scaled up replica set unique-id-service-5f6d9b9958 from 0 to 1"}
+{"t_unix": 1797311940.0, "jenis": "Normal", "alasan": "Scheduled", "objek": "Pod/url-shorten-service-54d447d97b-n88mv", "jumlah": 1, "pesan": "Successfully assigned social-net/url-shorten-service-54d447d97b-n88mv to mylab99-worker2"}
+{"t_unix": 1797311940.0, "jenis": "Normal", "alasan": "SuccessfulCreate", "objek": "ReplicaSet/url-shorten-service-54d447d97b", "jumlah": 1, "pesan": "Created pod: url-shorten-service-54d447d97b-n88mv"}
+{"t_unix": 1797311940.0, "jenis": "Normal", "alasan": "ScalingReplicaSet", "objek": "Deployment/url-shorten-service", "jumlah": 1, "pesan": "Scaled up replica set url-shorten-service-54d447d97b from 0 to 1"}
+{"t_unix": 1797311941.0, "jenis": "Normal", "alasan": "Killing", "objek": "Pod/post-storage-service-854bbb5b9c-wvbjw", "jumlah": 1, "pesan": "Stopping container post-storage-service"}
+{"t_unix": 1797311941.0, "jenis": "Normal", "alasan": "SuccessfulDelete", "objek": "ReplicaSet/post-storage-service-854bbb5b9c", "jumlah": 1, "pesan": "Deleted pod: post-storage-service-854bbb5b9c-wvbjw"}
+{"t_unix": 1797311941.0, "jenis": "Normal", "alasan": "ScalingReplicaSet", "objek": "Deployment/post-storage-service", "jumlah": 1, "pesan": "Scaled down replica set post-storage-service-854bbb5b9c from 1 to 0"}
+{"t_unix": 1797311941.0, "jenis": "Normal", "alasan": "Killing", "objek": "Pod/text-service-555585994f-kv9zd", "jumlah": 1, "pesan": "Stopping container text-service"}
+{"t_unix": 1797311941.0, "jenis": "Normal", "alasan": "SuccessfulDelete", "objek": "ReplicaSet/text-service-555585994f", "jumlah": 1, "pesan": "Deleted pod: text-service-555585994f-kv9zd"}
+{"t_unix": 1797311941.0, "jenis": "Normal", "alasan": "ScalingReplicaSet", "objek": "Deployment/text-service", "jumlah": 1, "pesan": "Scaled down replica set text-service-555585994f from 1 to 0"}
+{"t_unix": 1797311941.0, "jenis": "Normal", "alasan": "Started", "objek": "Pod/unique-id-service-5f6d9b9958-s6sfw", "jumlah": 1, "pesan": "Container started"}
+{"t_unix": 1797311941.0, "jenis": "Normal", "alasan": "Killing", "objek": "Pod/unique-id-service-6bd7476856-2w7nb", "jumlah": 1, "pesan": "Stopping container unique-id-service"}
+{"t_unix": 1797311941.0, "jenis": "Normal", "alasan": "SuccessfulDelete", "objek": "ReplicaSet/unique-id-service-6bd7476856", "jumlah": 1, "pesan": "Deleted pod: unique-id-service-6bd7476856-2w7nb"}
+{"t_unix": 1797311941.0, "jenis": "Normal", "alasan": "ScalingReplicaSet", "objek": "Deployment/unique-id-service", "jumlah": 1, "pesan": "Scaled down replica set unique-id-service-6bd7476856 from 1 to 0"}
+{"t_unix": 1797311941.0, "jenis": "Normal", "alasan": "Pulled", "objek": "Pod/url-shorten-service-54d447d97b-n88mv", "jumlah": 1, "pesan": "Container image \"docker.io/library/social-network-inj:6ecb097\" already present on machine and can be accessed by the pod"}
+{"t_unix": 1797311941.0, "jenis": "Normal", "alasan": "Created", "objek": "Pod/url-shorten-service-54d447d97b-n88mv", "jumlah": 1, "pesan": "Container created"}
+{"t_unix": 1797311941.0, "jenis": "Normal", "alasan": "Started", "objek": "Pod/url-shorten-service-54d447d97b-n88mv", "jumlah": 1, "pesan": "Container started"}
+{"t_unix": 1797311941.0, "jenis": "Normal", "alasan": "Scheduled", "objek": "Pod/user-mention-service-6cc4fbb55-2m6v4", "jumlah": 1, "pesan": "Successfully assigned social-net/user-mention-service-6cc4fbb55-2m6v4 to mylab99-worker3"}
+{"t_unix": 1797311941.0, "jenis": "Normal", "alasan": "Pulled", "objek": "Pod/user-mention-service-6cc4fbb55-2m6v4", "jumlah": 1, "pesan": "Container image \"docker.io/library/social-network-inj:6ecb097\" already present on machine and can be accessed by the pod"}
+{"t_unix": 1797311941.0, "jenis": "Normal", "alasan": "Created", "objek": "Pod/user-mention-service-6cc4fbb55-2m6v4", "jumlah": 1, "pesan": "Container created"}
+{"t_unix": 1797311941.0, "jenis": "Normal", "alasan": "Started", "objek": "Pod/user-mention-service-6cc4fbb55-2m6v4", "jumlah": 1, "pesan": "Container started"}
+{"t_unix": 1797311941.0, "jenis": "Normal", "alasan": "SuccessfulCreate", "objek": "ReplicaSet/user-mention-service-6cc4fbb55", "jumlah": 1, "pesan": "Created pod: user-mention-service-6cc4fbb55-2m6v4"}
+{"t_unix": 1797311941.0, "jenis": "Normal", "alasan": "ScalingReplicaSet", "objek": "Deployment/user-mention-service", "jumlah": 1, "pesan": "Scaled up replica set user-mention-service-6cc4fbb55 from 0 to 1"}
+{"t_unix": 1797311941.0, "jenis": "Normal", "alasan": "Scheduled", "objek": "Pod/user-service-76cf94b87f-nmfgw", "jumlah": 1, "pesan": "Successfully assigned social-net/user-service-76cf94b87f-nmfgw to mylab99-worker3"}
+{"t_unix": 1797311941.0, "jenis": "Normal", "alasan": "Pulled", "objek": "Pod/user-service-76cf94b87f-nmfgw", "jumlah": 1, "pesan": "Container image \"docker.io/library/social-network-inj:6ecb097\" already present on machine and can be accessed by the pod"}
+{"t_unix": 1797311941.0, "jenis": "Normal", "alasan": "SuccessfulCreate", "objek": "ReplicaSet/user-service-76cf94b87f", "jumlah": 1, "pesan": "Created pod: user-service-76cf94b87f-nmfgw"}
+{"t_unix": 1797311941.0, "jenis": "Normal", "alasan": "ScalingReplicaSet", "objek": "Deployment/user-service", "jumlah": 1, "pesan": "Scaled up replica set user-service-76cf94b87f from 0 to 1"}
+{"t_unix": 1797311941.0, "jenis": "Normal", "alasan": "Scheduled", "objek": "Pod/user-timeline-service-6f7565b986-lfj7x", "jumlah": 1, "pesan": "Successfully assigned social-net/user-timeline-service-6f7565b986-lfj7x to mylab99-worker3"}
+{"t_unix": 1797311941.0, "jenis": "Normal", "alasan": "SuccessfulCreate", "objek": "ReplicaSet/user-timeline-service-6f7565b986", "jumlah": 1, "pesan": "Created pod: user-timeline-service-6f7565b986-lfj7x"}
+{"t_unix": 1797311941.0, "jenis": "Normal", "alasan": "ScalingReplicaSet", "objek": "Deployment/user-timeline-service", "jumlah": 1, "pesan": "Scaled up replica set user-timeline-service-6f7565b986 from 0 to 1"}
+{"t_unix": 1797311942.0, "jenis": "Normal", "alasan": "Killing", "objek": "Pod/url-shorten-service-d9cf948c-sj88l", "jumlah": 1, "pesan": "Stopping container url-shorten-service"}
+{"t_unix": 1797311942.0, "jenis": "Normal", "alasan": "SuccessfulDelete", "objek": "ReplicaSet/url-shorten-service-d9cf948c", "jumlah": 1, "pesan": "Deleted pod: url-shorten-service-d9cf948c-sj88l"}
+{"t_unix": 1797311942.0, "jenis": "Normal", "alasan": "ScalingReplicaSet", "objek": "Deployment/url-shorten-service", "jumlah": 1, "pesan": "Scaled down replica set url-shorten-service-d9cf948c from 1 to 0"}
+{"t_unix": 1797311942.0, "jenis": "Normal", "alasan": "Killing", "objek": "Pod/user-mention-service-6c9d4b4d8b-qgblw", "jumlah": 1, "pesan": "Stopping container user-mention-service"}
+{"t_unix": 1797311942.0, "jenis": "Normal", "alasan": "SuccessfulDelete", "objek": "ReplicaSet/user-mention-service-6c9d4b4d8b", "jumlah": 1, "pesan": "Deleted pod: user-mention-service-6c9d4b4d8b-qgblw"}
+{"t_unix": 1797311942.0, "jenis": "Normal", "alasan": "ScalingReplicaSet", "objek": "Deployment/user-mention-service", "jumlah": 1, "pesan": "Scaled down replica set user-mention-service-6c9d4b4d8b from 1 to 0"}
+{"t_unix": 1797311942.0, "jenis": "Normal", "alasan": "Killing", "objek": "Pod/user-service-66d6ff8cb4-hrm6w", "jumlah": 1, "pesan": "Stopping container user-service"}
+{"t_unix": 1797311942.0, "jenis": "Normal", "alasan": "SuccessfulDelete", "objek": "ReplicaSet/user-service-66d6ff8cb4", "jumlah": 1, "pesan": "Deleted pod: user-service-66d6ff8cb4-hrm6w"}
+{"t_unix": 1797311942.0, "jenis": "Normal", "alasan": "Created", "objek": "Pod/user-service-76cf94b87f-nmfgw", "jumlah": 1, "pesan": "Container created"}
+{"t_unix": 1797311942.0, "jenis": "Normal", "alasan": "Started", "objek": "Pod/user-service-76cf94b87f-nmfgw", "jumlah": 1, "pesan": "Container started"}
+{"t_unix": 1797311942.0, "jenis": "Normal", "alasan": "ScalingReplicaSet", "objek": "Deployment/user-service", "jumlah": 1, "pesan": "Scaled down replica set user-service-66d6ff8cb4 from 1 to 0"}
+{"t_unix": 1797311942.0, "jenis": "Normal", "alasan": "Pulled", "objek": "Pod/user-timeline-service-6f7565b986-lfj7x", "jumlah": 1, "pesan": "Container image \"docker.io/library/social-network-inj:6ecb097\" already present on machine and can be accessed by the pod"}
+{"t_unix": 1797311942.0, "jenis": "Normal", "alasan": "Created", "objek": "Pod/user-timeline-service-6f7565b986-lfj7x", "jumlah": 1, "pesan": "Container created"}
+{"t_unix": 1797311942.0, "jenis": "Normal", "alasan": "Started", "objek": "Pod/user-timeline-service-6f7565b986-lfj7x", "jumlah": 1, "pesan": "Container started"}
+{"t_unix": 1797311942.0, "jenis": "Normal", "alasan": "Killing", "objek": "Pod/user-timeline-service-86b7f48877-spsrr", "jumlah": 1, "pesan": "Stopping container user-timeline-service"}
+{"t_unix": 1797311942.0, "jenis": "Normal", "alasan": "SuccessfulDelete", "objek": "ReplicaSet/user-timeline-service-86b7f48877", "jumlah": 1, "pesan": "Deleted pod: user-timeline-service-86b7f48877-spsrr"}
+{"t_unix": 1797311942.0, "jenis": "Normal", "alasan": "ScalingReplicaSet", "objek": "Deployment/user-timeline-service", "jumlah": 1, "pesan": "Scaled down replica set user-timeline-service-86b7f48877 from 1 to 0"}
+{"t_unix": 1797311943.0, "jenis": "Normal", "alasan": "Scheduled", "objek": "Pod/nginx-thrift-7f65b8d4fb-dqwnl", "jumlah": 1, "pesan": "Successfully assigned social-net/nginx-thrift-7f65b8d4fb-dqwnl to mylab99-worker2"}
+{"t_unix": 1797311943.0, "jenis": "Normal", "alasan": "SuccessfulCreate", "objek": "ReplicaSet/nginx-thrift-7f65b8d4fb", "jumlah": 1, "pesan": "Created pod: nginx-thrift-7f65b8d4fb-dqwnl"}
+{"t_unix": 1797311943.0, "jenis": "Normal", "alasan": "ScalingReplicaSet", "objek": "Deployment/nginx-thrift", "jumlah": 1, "pesan": "Scaled up replica set nginx-thrift-7f65b8d4fb from 0 to 1"}
+{"t_unix": 1797311944.0, "jenis": "Normal", "alasan": "Pulled", "objek": "Pod/nginx-thrift-7f65b8d4fb-dqwnl", "jumlah": 1, "pesan": "Container image \"docker.io/library/social-network-berkas:6ecb097\" already present on machine and can be accessed by the pod"}
+{"t_unix": 1797311944.0, "jenis": "Normal", "alasan": "Created", "objek": "Pod/nginx-thrift-7f65b8d4fb-dqwnl", "jumlah": 1, "pesan": "Container created"}
+{"t_unix": 1797311944.0, "jenis": "Normal", "alasan": "Started", "objek": "Pod/nginx-thrift-7f65b8d4fb-dqwnl", "jumlah": 1, "pesan": "Container started"}
+{"t_unix": 1797311944.0, "jenis": "Normal", "alasan": "Pulled", "objek": "Pod/nginx-thrift-7f65b8d4fb-dqwnl", "jumlah": 1, "pesan": "Container image \"docker.io/yg397/openresty-thrift:xenial\" already present on machine and can be accessed by the pod"}
+{"t_unix": 1797311944.0, "jenis": "Normal", "alasan": "Created", "objek": "Pod/nginx-thrift-7f65b8d4fb-dqwnl", "jumlah": 1, "pesan": "Container created"}
+{"t_unix": 1797311945.0, "jenis": "Normal", "alasan": "Killing", "objek": "Pod/nginx-thrift-74d946cc97-xcr29", "jumlah": 1, "pesan": "Stopping container nginx-thrift"}
+{"t_unix": 1797311945.0, "jenis": "Normal", "alasan": "SuccessfulDelete", "objek": "ReplicaSet/nginx-thrift-74d946cc97", "jumlah": 1, "pesan": "Deleted pod: nginx-thrift-74d946cc97-xcr29"}
+{"t_unix": 1797311945.0, "jenis": "Normal", "alasan": "Started", "objek": "Pod/nginx-thrift-7f65b8d4fb-dqwnl", "jumlah": 1, "pesan": "Container started"}
+{"t_unix": 1797311945.0, "jenis": "Normal", "alasan": "ScalingReplicaSet", "objek": "Deployment/nginx-thrift", "jumlah": 1, "pesan": "Scaled down replica set nginx-thrift-74d946cc97 from 1 to 0"}

@@ -1,0 +1,14 @@
+id,skenario,mulai_unix,selesai_unix,kode_wrk,restart_sebelum,restart_sesudah,sehat
+media-cpu-2at60--1,media:cpu:2@60,1797295174,1797295400,0,31,31,ok
+media-cpu-2at60--2,media:cpu:2@60,1797295532,1797295758,0,31,31,ok
+media-cpu-1at50--1,media:cpu:1@50,1797295890,1797296116,0,31,31,ok
+media-cpu-2--2,media:cpu:2,1797296249,1797296475,0,31,31,ok
+user-mention-cpu-2--1,user-mention:cpu:2,1797296606,1797296832,0,31,31,ok
+text-net-5--1,text:net:5,1797296965,1797297191,0,31,31,ok
+text-cpu-2--1,text:cpu:2,1797297324,1797297550,0,31,31,ok
+nol--1,nol,1797297683,1797297909,0,31,31,ok
+text-cpu-2at60--1,text:cpu:2@60,1797298042,1797298268,0,31,31,ok
+media-cpu-2at80--1,media:cpu:2@80,1797298401,1797298629,0,31,31,ok
+media-cpu-4--1,media:cpu:4,1797298766,1797298992,0,31,31,ok
+media-cpu-1--1,media:cpu:1,1797299125,1797299351,0,31,31,ok
+media-cpu-2--1,media:cpu:2,1797299483,1797299710,0,31,31,ok

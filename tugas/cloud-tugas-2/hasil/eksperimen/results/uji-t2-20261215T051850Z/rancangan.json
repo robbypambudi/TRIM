@@ -1,0 +1,21 @@
+{
+ "rancangan": "/home/ds/cloud-experimental-environment/tugas/cloud-tugas-2/hasil/eksperimen/rancangan-utama.csv",
+ "rancangan_sha256": "39f6d7e815e0661f38e438fde6f2ba1bd34f67fc5525102e863d5faa5b076112",
+ "seed": "20261216",
+ "git_commit": "737040f84c75943f8847bf4e9b14acf16ffb5f3c",
+ "git_dirty_berkas": 28,
+ "izinkan_dirty": true,
+ "parameter": {
+  "RPS": "200",
+  "SESUDAH": "120",
+  "SLO_MS": "12.35",
+  "CI_MIN": "4.0",
+  "THR_MIN": "0.5"
+ },
+ "pilih": "^b01-media-cpu-2-s100$",
+ "maks_run": "1",
+ "dibuat_utc": "2026-12-15T05:18:50Z",
+ "host": "RPL-3080TI",
+ "kernel": "6.18.58.1-microsoft-standard-WSL2",
+ "python": "3.14.4"
+}

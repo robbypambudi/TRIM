@@ -1,0 +1,5 @@
+DAFTAR=1.0|nol|nol-s100--1 0.1|nol|nol-s010--1 1.0|media:cpu:2|media-cpu-2-s100--1 0.1|media:cpu:2|media-cpu-2-s010--1 1.0|user:cpu:2|user-cpu-2-s100--1 0.1|user:cpu:2|user-cpu-2-s010--1
+RPS=200 SESUDAH=120 git=737040f84c75943f8847bf4e9b14acf16ffb5f3c dirty=1
+mulai=2026-12-15T01:55:54Z
+selesai=2026-12-15T02:38:01Z
+sampling Jaeger -> 0.1 (nginx: "param":0.1)
