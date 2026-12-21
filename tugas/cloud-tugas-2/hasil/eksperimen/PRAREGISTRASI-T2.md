@@ -249,7 +249,8 @@ Analisis berikut boleh dilakukan, tetapi harus diberi label **eksploratif** di n
 
 | Tanggal | Perubahan | Data utama sudah dilihat? | Alasan |
 |---|---|---|---|
-| — | — | — | — |
+| 2026-12-15 | Catatan proses: *runner* berhenti sekali sesudah run urutan 1 karena sinyal stop dari koordinator, lalu dilanjutkan (*resume*) 05:49 UTC. Run urutan 1 lengkap dan sah. | Tidak | Kesalahan operasional; tidak mengubah rancangan atau analisis |
+| 2026-12-21 | Catatan proses: eksperimen dijeda 2026-12-15 13:33 UTC sesudah 67 run (blok 1–3 lengkap, blok 4 sebagian) atas permintaan pengguna. Run urutan 68 (`b04-media-cpu-2-s010`) terputus dan tidak tercatat; berkas parsialnya dipindah ke `results/.../_terputus/` dan run diulang dengan ID yang sama. Cluster dihidupkan ulang, `reset-social.sh`, cek kesehatan dan Jaeger lolos sebelum *resume*. Jeda ±6 hari antarblok ditangani oleh rancangan blok replikasi; efek blok dilaporkan sebagai analisis eksploratif. | Tidak (hanya kolom kualitas: kode wrk2, restart, sehat, porsi span dibuang) | Jeda permintaan pengguna; rancangan dan analisis tidak berubah |
 
 Daftar periksa koordinator sebelum penguncian:
 - [x] Isi hash commit dan *seed*.
